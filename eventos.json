@@ -1262,7 +1262,7 @@
   "g": "M",
   "country": "Mundial",
   "league": "Liga MX",
-  "detail": "—",
+  "detail": "QF-volta",
   "match": "Club América x Monterrey",
   "ch": [
    {
@@ -1343,6 +1343,24 @@
   "v": 2,
   "espn": "Udinese x Fiorentina",
   "pl": "soccer/ita.1|20261129|401875031|c"
+ },
+ {
+  "date": "2026-11-29",
+  "t": "08:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Campeonato Checo",
+  "detail": "—",
+  "match": "Slavia Praga x Banik",
+  "ch": [
+   {
+    "n": "Canalgolbrasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgolbrasil"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2026-11-29",
@@ -1561,6 +1579,26 @@
   "v": 2,
   "espn": "Sassuolo x Napoli",
   "pl": "soccer/ita.1|20261129|401874992|c"
+ },
+ {
+  "date": "2026-11-29",
+  "t": "11:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Campeonato Sueco",
+  "detail": "—",
+  "match": "Vasteras x Hammarby",
+  "ch": [
+   {
+    "n": "Canalgolbrasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgolbrasil"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/swe.1|20261129|401842897|c",
+  "espn": "Västerås SK x Hammarby IF"
  },
  {
   "date": "2026-11-29",
@@ -1900,6 +1938,24 @@
   "v": 2,
   "espn": "AS Roma x Monza",
   "pl": "soccer/ita.1|20261129|401874769|c"
+ },
+ {
+  "date": "2026-11-29",
+  "t": "14:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Campeonato Checo",
+  "detail": "—",
+  "match": "Zlín x Sparta Praga",
+  "ch": [
+   {
+    "n": "Canalgolbrasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgolbrasil"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2026-11-29",
@@ -2768,6 +2824,30 @@
  },
  {
   "date": "2026-11-30",
+  "t": "00:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Liga MX",
+  "detail": "QF-volta",
+  "match": "Cruz Azul x León",
+  "ch": [
+   {
+    "n": "SportyNet (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   {
+    "n": "SportyNet",
+    "y": "free"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/mex.1|20261129|401932000|c",
+  "espn": "Cruz Azul x León"
+ },
+ {
+  "date": "2026-11-30",
   "t": "07:00",
   "sport": "Futebol",
   "g": "M",
@@ -2802,13 +2882,54 @@
  },
  {
   "date": "2026-11-30",
+  "t": "10:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Copa do Mundo FIFA Sub-17",
+  "detail": "16 avos",
+  "match": "Brasil x Moçambique",
+  "ch": [
+   {
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
+   },
+   {
+    "n": "SporTV",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "sel": 1
+ },
+ {
+  "date": "2026-11-30",
+  "t": "11:00",
+  "sport": "Futebol",
+  "g": "F",
+  "country": "Brasil",
+  "league": "Copinha Feminina",
+  "detail": "—",
+  "match": "Vitória x Criciúma",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-11-30",
   "t": "13:00",
   "sport": "Futebol",
   "g": "M",
   "country": "Europa (demais)",
   "league": "Campeonato Turco",
   "detail": "—",
-  "match": "Goztepe x Trabzonspor",
+  "match": "Göztepe x Trabzonspor",
   "ch": [
    {
     "n": "ESPN 4",
@@ -2819,9 +2940,28 @@
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/tur.1|20261130|401888239|c",
   "espn": "Goztepe x Trabzonspor"
+ },
+ {
+  "date": "2026-11-30",
+  "t": "13:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Campeonato Russo",
+  "detail": "—",
+  "match": "Fakel x Spartal Moscow",
+  "ch": [
+   {
+    "n": "XSports",
+    "y": "free"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/rus.1|20261130|401879792|c",
+  "espn": "Fakel Voronezh x Spartak Moscow"
  },
  {
   "date": "2026-11-30",
@@ -2852,7 +2992,8 @@
   "ch": [
    {
     "n": "ESPN Brasil (YouTube)",
-    "y": "free"
+    "y": "free",
+    "u": "https://www.youtube.com/@espnbrasil"
    },
    {
     "n": "Disney+",
@@ -2882,9 +3023,45 @@
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/tur.1|20261130|401888237|c",
   "espn": "Besiktas x Galatasaray"
+ },
+ {
+  "date": "2026-11-30",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "F",
+  "country": "Brasil",
+  "league": "Copinha Feminina",
+  "detail": "—",
+  "match": "São Paulo x Fluminense",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-11-30",
+  "t": "16:00",
+  "sport": "Futebol",
+  "g": "F",
+  "country": "Brasil",
+  "league": "Copinha Feminina",
+  "detail": "—",
+  "match": "Grêmio x Aliança-GO",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2026-11-30",
@@ -2897,8 +3074,9 @@
   "match": "Cagliari x Milan",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    },
    {
     "n": "Disney+",
@@ -2941,8 +3119,9 @@
   "match": "Espanyol x Getafe",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
   "v": 2,
@@ -2976,7 +3155,7 @@
   "sport": "Futebol",
   "g": "M",
   "country": "Europa (demais)",
-  "league": "Campeonato Português",
+  "league": "Liga Portugal",
   "detail": "—",
   "match": "Benfica x Famalicão",
   "ch": [
@@ -2989,7 +3168,7 @@
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/por.1|20261130|401885386|c",
   "espn": "Benfica x FC Famalicao"
  },
@@ -2999,22 +3178,131 @@
   "sport": "Futebol",
   "g": "M",
   "country": "Europa (demais)",
-  "league": "Campeonato Português",
+  "league": "Liga Portugal",
   "detail": "—",
   "match": "Casa Pia x Braga",
   "ch": [
    {
     "n": "ESPN Brasil (YouTube)",
-    "y": "free"
+    "y": "free",
+    "u": "https://www.youtube.com/@espnbrasil"
    },
    {
     "n": "Disney+",
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/por.1|20261130|401885391|c",
   "espn": "Casa Pia x Braga"
+ },
+ {
+  "date": "2026-11-30",
+  "t": "18:00",
+  "sport": "Futebol",
+  "g": "F",
+  "country": "Brasil",
+  "league": "Copinha Feminina",
+  "detail": "—",
+  "match": "Vasco da Gama x Tarumã-AM",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-11-30",
+  "t": "19:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Taça Fares Lopes",
+  "detail": "Semifinal",
+  "match": "Vila Real x Tirol",
+  "ch": [
+   {
+    "n": "Metrópoles Esportes (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@MetropolesEsportes"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-11-30",
+  "t": "20:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Paulistão Sub-20",
+  "detail": "FINAL-volta",
+  "match": "Palmeiras x Corinthians",
+  "ch": [
+   {
+    "n": "TNT Sports BR (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@TNTSportsBR"
+   },
+   {
+    "n": "Ulisses Costa TV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@UlissesCostaTV"
+   },
+   {
+    "n": "Energia97 (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@energia97"
+   },
+   {
+    "n": "XSports",
+    "y": "free"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-11-30",
+  "t": "20:00",
+  "sport": "Futebol",
+  "g": "F",
+  "country": "Brasil",
+  "league": "Copinha Feminina",
+  "detail": "—",
+  "match": "Ferroviária x Centro Olímpico",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-11-30",
+  "t": "20:00",
+  "sport": "Futebol",
+  "g": "F",
+  "country": "Brasil",
+  "league": "Copinha Feminina",
+  "detail": "—",
+  "match": "Palmeiras x Flamengo",
+  "ch": [
+   {
+    "n": "Tv Brasil",
+    "y": "free"
+   },
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2026-11-30",
