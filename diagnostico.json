@@ -22,8 +22,8 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 28/11 05:08 BRT — janela 2026-11-28 a 2026-12-04",
-   "  ✓ mantosdofutebol: 120 evento(s)",
+   "Coleta 28/11 13:59 BRT — janela 2026-11-28 a 2026-12-04",
+   "  ✓ mantosdofutebol: 101 evento(s)",
    "  ✓ goal (2º guia): 89 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 78 evento(s)",
    "  ! horário: as fontes discordam em 2 jogo(s) — 28/11 Vitória de Guimarães x Estrela Amadora: guia 17:00, 2º guia 17:30 → vale 17:00; 29/11 Boca Juniors x Gimnasia La Plata: guia 20:30, 2º guia 20:00 → vale 20:30",
@@ -42,15 +42,15 @@
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
     "dias": [
      {
-      "cabecalho": "Sexta – 27/11",
-      "data": "2026-11-27",
-      "jogos": 19
+      "cabecalho": "Sábado – 28/11",
+      "data": "2026-11-28",
+      "jogos": 30
      }
     ],
     "jogos_sem_cabecalho": 0,
     "jogos_sem_canal": 0,
     "jogos_sem_competicao": 0,
-    "futsal_descartados": 0,
+    "futsal_descartados": 1,
     "linhas_emendadas": [],
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
@@ -82,7 +82,7 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 595313,
+   "bytes": 595257,
    "tabelas": 5,
    "dias": [
     {
@@ -142,12 +142,12 @@
   "placar": {
    "lista_geral": {
     "2026-11-27": 88,
-    "2026-11-28": 240,
-    "2026-11-29": 152,
-    "2026-11-30": 29,
-    "2026-12-01": 85,
+    "2026-11-28": 239,
+    "2026-11-29": 153,
+    "2026-11-30": 37,
+    "2026-12-01": 93,
     "2026-12-02": 72,
-    "2026-12-03": 25,
+    "2026-12-03": 26,
     "2026-12-04": 53,
     "2026-12-05": 1
    },
