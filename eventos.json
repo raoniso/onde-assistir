@@ -2278,6 +2278,43 @@
  },
  {
   "date": "2026-12-01",
+  "t": "11:00",
+  "sport": "Futebol",
+  "g": "F",
+  "country": "Brasil",
+  "league": "Copinha Feminina",
+  "detail": "—",
+  "match": "Atlético-MG x Ação",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-12-01",
+  "t": "12:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Copa do Mundo FIFA Sub-17",
+  "detail": "16 avos",
+  "match": "França x Uganda",
+  "ch": [
+   {
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
+   }
+  ],
+  "v": 1,
+  "sel": 1
+ },
+ {
+  "date": "2026-12-01",
   "t": "14:00",
   "sport": "Futebol",
   "g": "M",
@@ -2301,13 +2338,187 @@
  },
  {
   "date": "2026-12-01",
+  "t": "14:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Alemanha",
+  "league": "Copa da Alemanha",
+  "detail": "OF",
+  "match": "Sttutgart x Dynamo Dresden",
+  "ch": [
+   {
+    "n": "ESPN 4",
+    "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-12-01",
+  "t": "14:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Alemanha",
+  "league": "Copa da Alemanha",
+  "detail": "OF",
+  "match": "Holstein Kiel x Colônia",
+  "ch": [
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-12-01",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "Copa do Rei",
+  "detail": "—",
+  "match": "Antequera x Levante",
+  "ch": [
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.copa_del_rey|20261201|401936411|c",
+  "espn": "Antequera CF x Levante"
+ },
+ {
+  "date": "2026-12-01",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "Copa do Rei",
+  "detail": "—",
+  "match": "Reus x Racing Santander",
+  "ch": [
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.copa_del_rey|20261201|401936401|c",
+  "espn": "Reus FC Reddis x Racing Santander"
+ },
+ {
+  "date": "2026-12-01",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "F",
+  "country": "Brasil",
+  "league": "Copinha Feminina",
+  "detail": "—",
+  "match": "Corinthians x Red Bull Bragantino",
+  "ch": [
+   {
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-12-01",
+  "t": "15:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "Copa do Rei",
+  "detail": "—",
+  "match": "Huesca x Girona",
+  "ch": [
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.copa_del_rey|20261201|401936417|c",
+  "espn": "Huesca x Girona"
+ },
+ {
+  "date": "2026-12-01",
+  "t": "16:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "Copa do Rei",
+  "detail": "—",
+  "match": "Albacete x Las Palmas",
+  "ch": [
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.copa_del_rey|20261201|401936424|c",
+  "espn": "Albacete x Las Palmas"
+ },
+ {
+  "date": "2026-12-01",
+  "t": "16:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "Copa do Rei",
+  "detail": "—",
+  "match": "Ponferradina x FC Andorra",
+  "ch": [
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.copa_del_rey|20261201|401936422|c",
+  "espn": "Ponferradina x FC Andorra"
+ },
+ {
+  "date": "2026-12-01",
   "t": "16:45",
   "sport": "Futebol",
   "g": "M",
   "country": "Alemanha",
   "league": "Copa da Alemanha",
-  "detail": "oitavas de final",
-  "match": "Borussia Monchengladbach x Darmstadt",
+  "detail": "OF",
+  "match": "Bayern de Munique x Hertha de Berlin",
+  "ch": [
+   {
+    "n": "ESPN",
+    "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ger.dfb_pokal|20261201|401932935|c",
+  "espn": "Bayern Munich x Hertha Berlin"
+ },
+ {
+  "date": "2026-12-01",
+  "t": "16:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Alemanha",
+  "league": "Copa da Alemanha",
+  "detail": "OF",
+  "match": "Borussia Mönchengladbach x Darmstadt",
   "ch": [
    {
     "n": "Disney+",
@@ -2325,8 +2536,76 @@
   "g": "M",
   "country": "Inglaterra",
   "league": "Premier League",
-  "detail": "Tabela oficial",
+  "detail": "—",
   "match": "Coventry City x Ipswich Town",
+  "ch": [
+   {
+    "n": "ESPN 4",
+    "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 2,
+  "espn": "Coventry City x Ipswich Town",
+  "pl": "soccer/eng.1|20261201|401879221|c"
+ },
+ {
+  "date": "2026-12-01",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Itália",
+  "league": "Copa Itália",
+  "detail": "OF",
+  "match": "Inter de Milão x Genoa",
+  "ch": [
+   {
+    "n": "SportyNet (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   {
+    "n": "SportyNet",
+    "y": "free"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-12-01",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "Copa do Rei",
+  "detail": "—",
+  "match": "Extremadura x Real Bétis",
+  "ch": [
+   {
+    "n": "ESPN 2",
+    "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.copa_del_rey|20261201|401936406|c",
+  "espn": "CD Extremadura x Real Betis"
+ },
+ {
+  "date": "2026-12-01",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "Copa do Rei",
+  "detail": "—",
+  "match": "Cartagena x Elche",
   "ch": [
    {
     "n": "Disney+",
@@ -2334,7 +2613,137 @@
    }
   ],
   "v": 1,
-  "pl": "soccer/eng.1|20261201|401879221|c"
+  "pl": "soccer/esp.copa_del_rey|20261201|401936408|c",
+  "espn": "FC Cartagena x Elche"
+ },
+ {
+  "date": "2026-12-01",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "Copa do Rei",
+  "detail": "—",
+  "match": "CE Europa x Rayo Vallecano",
+  "ch": [
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.copa_del_rey|20261201|401936400|c",
+  "espn": "CE Europa x Rayo Vallecano"
+ },
+ {
+  "date": "2026-12-01",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "Copa do Rei",
+  "detail": "—",
+  "match": "Numancia x Athletic Bilbao",
+  "ch": [
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-12-01",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "Copa do Rei",
+  "detail": "—",
+  "match": "Torrelavega x Alavés",
+  "ch": [
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.copa_del_rey|20261201|401936397|c",
+  "espn": "Gimnástica Torrelavega x Alavés"
+ },
+ {
+  "date": "2026-12-01",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "F",
+  "country": "Brasil",
+  "league": "Copinha Feminina",
+  "detail": "—",
+  "match": "Internacional x Sport Recife",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-12-01",
+  "t": "19:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "CONCACAF Caribbean Cup",
+  "detail": "—",
+  "match": "Sando x Violette",
+  "ch": [
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-12-01",
+  "t": "21:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "CONCACAF Caribbean Cup",
+  "detail": "—",
+  "match": "Portmore x Mount Pleasant",
+  "ch": [
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-12-01",
+  "t": "21:00",
+  "sport": "Futebol",
+  "g": "F",
+  "country": "Brasil",
+  "league": "Copinha Feminina",
+  "detail": "—",
+  "match": "Santos x Botafogo",
+  "ch": [
+   {
+    "n": "Tv Brasil",
+    "y": "free"
+   },
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2026-12-01",
