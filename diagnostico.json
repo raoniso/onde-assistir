@@ -2,14 +2,14 @@
  "fontes": {
   "espn_tabelas_por_liga": {
    "Champions League": 0,
-   "Copa do Brasil": 0,
-   "Brasileirão Série A": 16,
+   "Copa do Brasil": 1,
+   "Brasileirão Série A": 10,
    "Brasileirão Série B": 0,
    "Copa Libertadores": 0,
    "Copa Sul-Americana": 0,
-   "Premier League": 23,
+   "Premier League": 20,
    "La Liga": 12,
-   "Bundesliga": 10,
+   "Bundesliga": 9,
    "Campeonato Italiano": 10,
    "Campeonato Francês": 9,
    "Amistoso": 0,
@@ -19,21 +19,19 @@
   },
   "tenis": {
    "ATP": 0,
-   "WTA": 0
+   "WTA": 2
   },
   "log": [
-   "Coleta 29/11 18:51 BRT — janela 2026-11-29 a 2026-12-05",
-   "  ✓ mantosdofutebol: 63 evento(s)",
-   "  ✓ goal (2º guia): 49 evento(s)",
-   "  ↺ mantos: 32 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 80 evento(s)",
-   "  ! horário: as fontes discordam em 1 jogo(s) — 29/11 Boca Juniors x Gimnasia La Plata: guia 20:30, 2º guia 20:00 → vale 20:30",
-   "  ✓ ESPN NBA: 42 evento(s)",
-   "  ✓ ESPN NFL: 12 evento(s)",
-   "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 174 jogo(s) com endereço na ESPN, 35 sem",
-   "  ! data: 8 jogo(s) com a data divergente — Cruz Azul x León: a fonte lista em 29/11 23:55; a ESPN, em 30/11 00:00 → vale a ESPN; Kashiwa Reysol x Cong An Ha Noi: a fonte lista em 30/11 07:00; a ESPN, em 01/12 07:00 → vale a ESPN; Vissel Kobe x Newcastle Jets: a fonte lista em 30/11 07:00; a ESPN, em 01/12 07:00 → vale a ESPN",
-   "TOTAL: 209 eventos → eventos.json",
+   "Coleta 30/11 00:33 BRT — janela 2026-11-30 a 2026-12-06",
+   "  ✓ mantosdofutebol: 40 evento(s)",
+   "  ✓ goal (2º guia): 19 evento(s)",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 71 evento(s)",
+   "  ✓ ESPN NBA: 40 evento(s)",
+   "  ✓ ESPN NFL: 14 evento(s)",
+   "  ✓ ESPN tênis: 2 evento(s)",
+   "  ✓ placar: 148 jogo(s) com endereço na ESPN, 25 sem",
+   "  ! data: 7 jogo(s) com a data divergente — Kashiwa Reysol x Cong An Ha Noi: a fonte lista em 30/11 07:00; a ESPN, em 01/12 07:00 → vale a ESPN; Vissel Kobe x Newcastle Jets: a fonte lista em 30/11 07:00; a ESPN, em 01/12 07:00 → vale a ESPN; Beijing Guoan x Ratchaburi: a fonte lista em 30/11 09:15; a ESPN, em 01/12 09:15 → vale a ESPN",
+   "TOTAL: 173 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -43,9 +41,9 @@
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
     "dias": [
      {
-      "cabecalho": "Domingo – 29/11",
-      "data": "2026-11-29",
-      "jogos": 23
+      "cabecalho": "Segunda – 30/11",
+      "data": "2026-11-30",
+      "jogos": 17
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -60,11 +58,6 @@
    {
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
-     {
-      "cabecalho": "Segunda – 30/11",
-      "data": "2026-11-30",
-      "jogos": 17
-     },
      {
       "cabecalho": "Terça – 01/12",
       "data": "2026-12-01",
@@ -81,52 +74,11 @@
     "linhas_de_jogo_nao_lidas": []
    }
   ],
-  "encerrados_mantidos": {
-   "mantos": [
-    "00:10 Club América x Monterrey",
-    "00:30 Portland Timbers x FC Dallas",
-    "01:55 Japão x Brasil",
-    "08:30 Udinese x Fiorentina",
-    "08:45 Slavia Praga x Banik",
-    "09:00 Everton x Liverpool",
-    "09:00 Swansea City x Cardiff City",
-    "09:15 Rostov x Krasnodar",
-    "09:30 Eintracht Brausnchweig x Wolfsburg",
-    "09:30 Greuther Fürth x Arminia Bielefeld",
-    "09:30 Magdeburg x Energie Cottbus",
-    "10:00 Valencia x Osasuna",
-    "10:30 Feyenoord x Ajax",
-    "11:00 Auxerre x Olympique de Marseille",
-    "11:00 Sassuolo x Napoli",
-    "11:00 Vasteras x Hammarby",
-    "11:05 Brighton x Newcastle",
-    "11:05 Sunderland x Tottenham",
-    "11:05 Fulham x Bournemouth",
-    "11:05 Crystal Palace x Hull City",
-    "11:30 Freiburg x RB Leipzig",
-    "11:30 Krylya Sovetov x Dynamo Moscow",
-    "12:00 Antwerp x Anderlecht",
-    "12:00 Copenhague x Midtjylland",
-    "12:15 Deportivo A Coruña x Barcelona",
-    "13:00 Fenerbahçe x Erzurumspor",
-    "13:15 Toulouse x Rennes",
-    "13:15 Sampdoria x Cremonese",
-    "13:30 Arsenal x Manchester City",
-    "13:30 Hoffenheim x Augsburg",
-    "14:00 Roma x Monza",
-    "14:00 Zlín x Sparta Praga"
-   ]
-  },
   "goal": {
    "http": 200,
-   "bytes": 446304,
-   "tabelas": 4,
+   "bytes": 333329,
+   "tabelas": 3,
    "dias": [
-    {
-     "titulo": "Jogos de domingo, 29 de novembro de 2026",
-     "data": "2026-11-29",
-     "jogos": 30
-    },
     {
      "titulo": "Jogos de segunda, 30 de novembro de 2026",
      "data": "2026-11-30",
@@ -140,7 +92,7 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 37,
+   "nos_dois": 7,
    "so_no_segundo": [
     "11-30 07:00 Kashiwa Reysol x Cong An Ha Noi [Champions League da Ásia]",
     "11-30 07:00 Pohang Steelers x Xangai Port [Champions League da Ásia]",
@@ -157,29 +109,26 @@
    ],
    "horario_diferente": []
   },
-  "horario_divergente": [
-   "29/11 Boca Juniors x Gimnasia La Plata: guia 20:30, 2º guia 20:00 → vale 20:30"
-  ],
+  "horario_divergente": [],
   "nba_broadcasts": [
-   "Miami Heat x Cleveland Cavaliers :: DAZN CLE | DAZN CLE",
-   "Los Angeles Lakers x Memphis Grizzlies :: SPECTRUM SPORTS NET | SPECTRUM SPORTS NET + | DAZN MEM | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET + | DAZN MEM",
-   "Boston Celtics x San Antonio Spurs :: NBA TV | DAZN SAS | NBA TV | DAZN SAS",
-   "Phoenix Suns x Utah Jazz :: SUNS LIVE | ARIZONA'S FAMILY 3TV | KJZZ-TV | JAZZ+ | SUNS LIVE | KJZZ-TV | JAZZ+ | ARIZONA'S FAMILY 3TV"
+   "Washington Wizards x Charlotte Hornets :: MNMT | MNMT",
+   "Denver Nuggets x Detroit Pistons :: (vazio)",
+   "Oklahoma City Thunder x Brooklyn Nets :: KSBI | THUNDER APP | DAZN (YES) | KSBI | DAZN (YES) | THUNDER APP",
+   "Los Angeles Lakers x Houston Rockets :: NBCSN | NBCSN"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-11-28": 236,
-    "2026-11-29": 150,
-    "2026-11-30": 37,
+    "2026-11-29": 144,
+    "2026-11-30": 38,
     "2026-12-01": 93,
-    "2026-12-02": 81,
-    "2026-12-03": 27,
-    "2026-12-04": 54,
-    "2026-12-05": 164
+    "2026-12-02": 76,
+    "2026-12-03": 28,
+    "2026-12-04": 56,
+    "2026-12-05": 166,
+    "2026-12-06": 106
    },
    "data_divergente": [
-    "Cruz Azul x León: a fonte lista em 29/11 23:55; a ESPN, em 30/11 00:00 → vale a ESPN",
     "Kashiwa Reysol x Cong An Ha Noi: a fonte lista em 30/11 07:00; a ESPN, em 01/12 07:00 → vale a ESPN",
     "Vissel Kobe x Newcastle Jets: a fonte lista em 30/11 07:00; a ESPN, em 01/12 07:00 → vale a ESPN",
     "Beijing Guoan x Ratchaburi: a fonte lista em 30/11 09:15; a ESPN, em 01/12 09:15 → vale a ESPN",
@@ -188,20 +137,10 @@
     "Borussia Monchengladbach x Darmstadt: listado em 30/11 e em 01/12; a ESPN confirma 01/12 → sai o de 30/11",
     "Coventry City x Ipswich Town: listado em 30/11 e em 01/12; a ESPN confirma 01/12 → sai o de 30/11"
    ],
-   "com": 174,
-   "sem": 35,
+   "com": 148,
+   "sem": 25,
    "da_memoria": 0,
    "sem_placar": [
-    "29/11 01:55 Japão x Brasil [Amistoso Feminino]",
-    "29/11 08:45 Slavia Praga x Banik [Campeonato Checo]",
-    "29/11 12:00 Copenhague x Midtjylland [Campeonato Dinamarquês]",
-    "29/11 13:00 Fenerbahçe x Erzurumspor [Campeonato Turco]",
-    "29/11 14:00 Zlín x Sparta Praga [Campeonato Checo]",
-    "29/11 15:00 Joinville x Marcílio Dias [Copa Santa Catarina]",
-    "29/11 16:00 Central x Petrolina [Campeonato Pernambucano]",
-    "29/11 16:00 Íbis x América-PE [Campeonato Pernambucano]",
-    "29/11 17:00 Serra Branca x Treze [Copa Paraíba]",
-    "29/11 17:00 Icasa x Ceará B [Taça Fares Lopes]",
     "30/11 07:00 Pohang Steelers x Xangai Port [Champions League da Ásia]",
     "30/11 09:15 Johor Darul x Daejeon Citizen [Champions League da Ásia]",
     "30/11 10:00 Brasil x Moçambique [Copa do Mundo FIFA Sub-17]",
