@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0A0D13">
 <meta name="color-scheme" content="dark">
-<meta name="versao-da-tela" content="2026-11-21-c">
+<meta name="versao-da-tela" content="2026-12-01-a">
 <title>Onde Assistir — Guia de Transmissões</title>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
@@ -131,12 +131,21 @@
   .etq b{font-weight:400; font-size:17px; line-height:1; opacity:.85}
   .ligados .texto, .nada .texto{min-height:30px; padding:0 6px}
   .ligados .texto::after, .nada .texto::after{content:''; position:absolute; inset:-7px 0}
-  .incluir{display:flex; flex-wrap:wrap; align-items:center; gap:8px 6px; margin:10px 2px 0}      /* feminino, base e divisões inferiores: fora da lista até ligar */
-  .inc{height:30px; padding:0 10px; border-radius:8px; border:1px dashed #3A465E; color:var(--texto2); font-weight:500; font-size:13px; display:inline-flex; align-items:center; gap:5px; white-space:nowrap}
-  .inc::after{content:''; position:absolute; inset:-8px 0}                     /* alvo de toque de 44 px (parte de dentro da borda) */
-  .inc b{font-weight:700; color:var(--texto)}                                  /* "+4": quantos jogos o botão traz */
-  .inc.sel{border-style:solid; border-color:var(--verde); background:var(--verde-fundo); color:var(--verde-texto); font-weight:600}
-  .inc.sel b{color:inherit}
+  /* preferidos: os campeonatos de acesso rápido, na primeira linha da lista. Acendem e apagam como os atalhos do topo;
+     ficam juntos numa faixa só para os quatro nomes caberem inteiros na largura de um iPhone */
+  .prefs{display:flex; margin-top:10px}
+  .pref{flex:1 0 auto; height:34px; padding:0 6px; margin-left:-1px; border:1px solid var(--linha2); color:var(--texto2); font-weight:600; font-size:12.5px;
+        display:inline-flex; align-items:center; justify-content:center; white-space:nowrap}
+  .pref:first-child{margin-left:0; border-radius:10px 0 0 10px}
+  .pref:last-child{border-radius:0 10px 10px 0}
+  .pref::after{content:''; position:absolute; inset:-6px 0}                    /* alvo de toque de 44 px (parte de dentro da borda) */
+  .pref.sel{z-index:1; background:var(--verde-fundo); border-color:var(--verde); color:var(--verde-texto)}
+  .pref:focus-visible{z-index:2}
+  @media (max-width:380px){ .pref{font-size:12px} }
+  @media (min-width:400px){ .pref{font-size:13px} }
+  @media (min-width:480px){ .pref{font-size:14px} }
+  .prefs.duas{display:grid; grid-template-columns:1fr 1fr; gap:6px}             /* tela estreita demais para os quatro numa linha: dois em cima, dois embaixo */
+  .prefs.duas .pref{margin:0; border-radius:10px; font-size:13px}
   .legenda{display:flex; align-items:center; gap:8px; margin:14px 4px 0; color:var(--texto3); font-size:12.5px}
   .legenda .canal{height:22px; padding:0 8px; font-size:12px}
   .dica, .vazio{margin-top:12px; padding:14px; border:1px solid var(--linha); border-radius:14px; background:var(--faixa); font-size:14px; color:var(--texto2)}
@@ -3515,7 +3524,7 @@ const DB = [
  }
 ];
 /*DB-END*/
-const GENERATED_AT = '01/12 04:04'; /* preenchido pelo script Python */
+const GENERATED_AT = '01/12 12:57'; /* preenchido pelo script Python */
 
 const el = id => document.getElementById(id);
 /* todo texto que vem dos dados passa por aqui antes de virar HTML */
@@ -3882,12 +3891,14 @@ function linkDoCanal(c){
       O padrão é só hoje; a escolha não fica guardada.
    2. "Incluir": por padrão a lista traz o masculino e os times principais.
       Feminino, base (Sub-20...) e divisões inferiores do futebol ficam de fora
-      até a pessoa ligar; os botões ficam na primeira tela, com a contagem.
+      até a pessoa ligar, na folha de filtros ("Incluir na lista"). Nada disso
+      entra sozinho; o que estiver ligado aparece escrito no topo da lista.
    3. "O que mostrar": esportes, campeonatos e times marcados SOMAM (marcou NBA
       e Futebol, aparecem os dois; um nunca anula o outro). Sem nada marcado,
-      mostra tudo. Os atalhos da primeira tela e a lista da folha são o mesmo
-      controle. Marcar a parte tira o todo, e vice-versa ("Futebol" e
-      "Brasileirão", "NBA" e "Lakers"), para todo toque mudar a lista.
+      mostra tudo. Os atalhos do topo (esportes), os preferidos da primeira
+      linha da lista (campeonatos) e a lista da folha são o mesmo controle.
+      Marcar a parte tira o todo, e vice-versa ("Futebol" e "Brasileirão",
+      "NBA" e "Lakers"), para todo toque mudar a lista.
    4. "Canais": com canal marcado, ficam só os jogos que passam nele.
    O que está ligado aparece escrito no topo da lista.
    "Meu time" é outra coisa e fica à parte: só marca o calendário. */
@@ -3908,8 +3919,8 @@ const CANAIS = [
   {id:'nflgp',     nome:'NFL Game Pass',   rx:/game pass/i},
   {id:'outros',    nome:'Outros canais'},                             /* pago que não é nenhum dos de cima */
 ];
-/* o que fica de fora por padrão: [chave, nome na primeira tela, nome na folha] */
-const INCLUIR = [['feminino','Feminino','Futebol feminino'], ['base','Base','Base (Sub-20, Sub-17…)'], ['inferiores','Div. inferiores','Divisões inferiores']];
+/* o que fica de fora por padrão e só entra ligando na folha de filtros: [chave, nome curto (no topo da lista, quando ligado), nome na folha] */
+const INCLUIR = [['feminino','Feminino','Futebol feminino'], ['base','Base','Base (Sub-20, Sub-17…)'], ['inferiores','Divisões inferiores','Divisões inferiores']];
 const ESPORTES = [
   ['Futebol', e => e.sport === 'Futebol'],
   ['NFL',     e => /\bnfl\b/i.test(e.league)],
@@ -3929,8 +3940,10 @@ const LIGAS = [
   ['Copa do Brasil',      /copa do brasil/i],
   ['Libertadores',        /libertadores/i],
   ['Sul-Americana',       /sul.?americana/i],
-  ['Champions League',    /^(?!.*\b(afc|caf|ofc|concacaf)\b).*champions league|liga dos campe/i],
-  ['Premier League',      /premier league|^(campeonato )?ingl[êe]s$/i],
+  /* só a da UEFA: as de outros continentes (Ásia, África, Oceania, CONCACAF, árabe) têm o mesmo nome e não entram */
+  ['Champions League',    /^(?!.*(?:\b(?:afc|caf|ofc|concacaf)\b|[áa]sia|asi[áa]tic|[áa]frica|oceania|[áa]rabe|\belite\b|\btwo\b|league 2\b)).*(?:champions league|liga dos campe[õo]es)/i],
+  /* só a inglesa: "Canadian Premier League", "Premier League Russa", "Premier League 2" não entram */
+  ['Premier League',      /^(?:english )?premier league(?: inglesa| da inglaterra)?(?:\s*[-–—:]|\s*\((?:ing|eng)|\s+\d{4}\b|\s*$)|^(?:campeonato )?ingl[êe]s$/i],
   ['La Liga',             /la ?liga(?!\s*2)|^(campeonato )?espanhol$/i],
   ['Bundesliga',          /bundesliga|^(campeonato )?alem[ãa]o$/i],
   ['Italiano',            /^(campeonato )?italiano$|^s[ée]rie a italiana$/i],
@@ -3939,6 +3952,9 @@ const LIGAS = [
 /* nome do item (esporte ou campeonato) -> regra que diz se o jogo é dele */
 const REGRA = new Map(ESPORTES.concat(LIGAS.map(([n, r]) => [n, typeof r === 'function' ? r : e => e.sport === 'Futebol' && r.test(e.league)])));
 const ehLiga = n => LIGAS.some(l => l[0] === n);
+/* Preferidos: a seleção rápida da primeira linha da lista. [nome no botão, item que ele liga e desliga (um dos campeonatos acima)] */
+const PREFERIDOS = [['Brasileirão','Brasileirão Série A'], ['Libertadores','Libertadores'], ['Premier League','Premier League'], ['Champions','Champions League']];
+const NA_TELA = new Set(RAPIDOS.concat(PREFERIDOS.map(p => p[1])));      /* itens com botão na primeira tela: aceso, o botão já diz que o item está ligado */
 /* Times: o mesmo clube aparece com nomes diferentes conforme a fonte (o guia
    escreve "PSG", a tabela oficial "Paris Saint-Germain"). Cada linha junta as
    grafias de um time; o primeiro nome é o que aparece para escolher. */
@@ -4016,10 +4032,13 @@ const canalBate = (c, id) => !aConfirmar(c) && (id==='gratis' ? gratis(c) : id==
    (O robô usa a mesma noção de "base" em categoria(), no atualizar_dados.py.) */
 const RE_SUB   = /\bsub.?\d{1,2}\b|\bu-?\d{2}\b/i;
 const RE_SUB_LIGA = /juvenil|\bj[úu]nior(es)?\b|aspirantes|\bbase\b|\bcopinha\b/i;
-const RE_LOWER = /s[ée]rie [bcd]\b|s[ée]rie a[23]\b|[2-9][ªº°]? ?divis|(segunda|terceira|quarta) divis|\bchampionship\b|league (one|two)\b|2\. ?bundesliga|la ?liga 2|ligue 2|liga 2\b/i;
+const RE_LOWER = /s[ée]rie [bcd]\b|s[ée]rie a[23]\b|[2-9][ªº°]? ?divis|(segunda|terceira|quarta) divis|league (one|two)\b|2\. ?bundesliga|la ?liga 2|ligue 2|liga 2\b/i;
+/* "Championship" é divisão inferior quando é o nome do campeonato (a 2ª divisão inglesa ou escocesa). Torneio que só
+   leva a palavra no nome ("CONCACAF Championship", de seleções) não é. */
+const RE_CHAMPIONSHIP = /^(?:efl |sky bet |english |scottish )?championship\b(?! tour)/i;
 const RE_RESERVA = /\s(B|II)(\s+x\s|\s*$)/;   /* times B: "Ceará B x ...", "... x Bayern II" */
 function ehBase(e){ return RE_SUB.test(e.match + ' ' + e.league + ' ' + (e.detail||'')) || RE_SUB_LIGA.test(e.league); }
-function ehInferior(e){ return e.sport === 'Futebol' && (RE_LOWER.test(e.league + ' ' + (e.detail||'')) || RE_RESERVA.test(e.match)); }
+function ehInferior(e){ return e.sport === 'Futebol' && (RE_LOWER.test(e.league + ' ' + (e.detail||'')) || RE_CHAMPIONSHIP.test(e.league) || RE_RESERVA.test(e.match)); }
 function ladosDe(e){
   const out = [];
   for(const txt of [e.match, e.espn]){
@@ -4083,7 +4102,7 @@ function marcarTime(nome){             /* time no "o que mostrar" */
 /* o que está ligado, item por item: [tipo, valor, como aparece] */
 const etiquetasOQue = () => estado.mostrar.map(v => ['item', v, v]).concat(estado.filtroTimes.map(v => ['time', v, v]));
 const etiquetasCanal = () => estado.canais.map(v => { const c = CANAIS.find(x => x.id===v) || {}; return ['canal', v, c.curto || c.nome || v]; });
-const LISTA_DO_TIPO = { item:'mostrar', time:'filtroTimes', canal:'canais' };
+const LISTA_DO_TIPO = { item:'mostrar', time:'filtroTimes', canal:'canais', incluir:'incluir' };
 const quantosFiltros = () => estado.mostrar.length + estado.filtroTimes.length + estado.canais.length;
 const temFiltro = () => quantosFiltros() > 0;
 const esseFiltro = () => quantosFiltros()===1 ? 'esse filtro' : 'esses filtros';
@@ -4204,25 +4223,30 @@ function htmlDica(){
   return `<div class="dica"><p><b>Tem um time ou uma seleção?</b> Escolha em “Meu time” e os dias em que ele joga ficam marcados com um ponto amarelo no calendário.</p>
     <div class="acoes"><button type="button" class="botao" data-acao="abrir-time">Escolher meu time</button><button type="button" class="botao fantasma" data-acao="dispensar-dica">Agora não</button></div></div>`;
 }
-/* O que está ligado, escrito no topo da lista. Os atalhos acesos lá em cima já dizem
-   parte; a faixa aparece quando há algo que eles não mostram, e aí lista tudo. */
+/* Preferidos: os campeonatos de acesso rápido, na primeira linha da lista. Cada botão liga e
+   desliga o mesmo item da folha de filtros ("Campeonatos de futebol") e soma com o resto,
+   como os atalhos do topo. Quem lê a tela ouve o nome inteiro ("Champions League"). */
+function htmlPreferidos(){
+  return `<div class="prefs" role="group" aria-label="Campeonatos preferidos">${PREFERIDOS.map(([nome, item]) => {
+    const ligado = estado.mostrar.includes(item), resto = item.startsWith(nome) ? item.slice(nome.length) : '';
+    return `<button type="button" class="pref${ligado?' sel':''}" data-acao="rapido" data-valor="${esc(item)}" aria-pressed="${ligado}">${esc(nome)}${resto ? `<span class="so-leitor">${esc(resto)}</span>` : ''}</button>`;
+  }).join('')}</div>`;
+}
+const etiqueta = ([tipo, valor, nome], rotulo) => `<button type="button" class="etq" data-acao="tira-filtro" data-tipo="${tipo}" data-valor="${esc(valor)}" aria-label="${esc(rotulo || 'Tirar ' + nome)}">${esc(nome)}<b aria-hidden="true">×</b></button>`;
+/* O que está ligado, escrito no topo da lista. Os botões acesos da primeira tela (atalhos
+   e preferidos) já dizem parte; a faixa aparece quando há algo que eles não mostram, e aí
+   lista tudo. */
 function htmlLigados(){
   const oq = etiquetasOQue(), cs = etiquetasCanal();
-  if(!cs.length && !estado.filtroTimes.length && estado.mostrar.every(n => RAPIDOS.includes(n))) return '';
-  const etq = ([tipo, valor, nome]) => `<button type="button" class="etq" data-acao="tira-filtro" data-tipo="${tipo}" data-valor="${esc(valor)}" aria-label="Tirar ${esc(nome)}">${esc(nome)}<b aria-hidden="true">×</b></button>`;
-  return `<div class="ligados" role="group" aria-label="Filtros ligados"><span>${oq.length ? 'Mostrando só' : 'Mostrando só o que passa em'}</span>${oq.map(etq).join('')}${oq.length && cs.length ? '<span>em</span>' : ''}${cs.map(etq).join('')}<button type="button" class="texto" data-acao="limpar">Limpar</button></div>`;
+  if(!cs.length && !estado.filtroTimes.length && estado.mostrar.every(n => NA_TELA.has(n))) return '';
+  return `<div class="ligados" role="group" aria-label="Filtros ligados"><span>${oq.length ? 'Mostrando só' : 'Mostrando só o que passa em'}</span>${oq.map(x => etiqueta(x)).join('')}${oq.length && cs.length ? '<span>em</span>' : ''}${cs.map(x => etiqueta(x)).join('')}<button type="button" class="texto" data-acao="limpar">Limpar</button></div>`;
 }
-/* "Incluir", na primeira tela: o que fica de fora por padrão, com quantos jogos dos
-   dias acesos cada botão traria (dos que combinam com os filtros) */
-function htmlIncluir(datas){
-  if(!LIMPOS.some(e => datas.includes(e.date))) return '';
-  const n = { feminino:0, base:0, inferiores:0 };
-  for(const e of LIMPOS) if(datas.includes(e.date) && combina(e)){ const f = faltaIncluir(e); if(f.length === 1) n[f[0]]++; }
-  const onde = datas.length > 1 ? 'nestes dias' : 'neste dia';
-  return `<div class="incluir" role="group" aria-label="Incluir na lista">${INCLUIR.map(([k, nome]) => {
-    const ligado = inc(k), q = ligado ? 0 : n[k];
-    return `<button type="button" class="inc${ligado?' sel':''}" data-acao="incluir" data-valor="${k}" aria-pressed="${ligado}"><span class="so-leitor">Incluir: </span><b aria-hidden="true">${ligado ? '✓' : '+' + (q || '')}</b>${esc(nome)}${q ? `<span class="so-leitor">, ${plural(q,'jogo','jogos')} ${onde}</span>` : ''}</button>`;
-  }).join('')}</div>`;
+/* "Incluir" (feminino, base, divisões inferiores) liga-se na folha de filtros. O que estiver
+   ligado também fica escrito aqui, com o × para desligar. */
+function htmlTambem(){
+  const ligados = INCLUIR.filter(x => inc(x[0]));
+  if(!ligados.length) return '';
+  return `<div class="ligados tambem" role="group" aria-label="Incluídos na lista"><span>Incluindo também</span>${ligados.map(([k, nome]) => etiqueta(['incluir', k, nome], 'Tirar da lista: ' + nome)).join('')}</div>`;
 }
 /* fim da lista: a legenda do verde, quando há canal grátis na tela */
 const htmlLegenda = temGratis => temGratis ? '<p class="legenda"><span class="canal gratis" aria-hidden="true">Canal</span> em verde passa de graça, na TV aberta ou no YouTube.</p>' : '';
@@ -4240,15 +4264,16 @@ function semJogos(dia, noDia, dias, varios){
       ? vazio('A programação deste dia ainda não saiu.', 'Os canais de futebol costumam ser confirmados uns 2 dias antes. NBA, NFL e as tabelas oficiais entram com até 7 dias.')
       : vazio('Nenhum jogo neste dia.', 'As fontes não listam jogos para esta data.');
   }
-  const deFora = fora ? `${plural(fora,'jogo','jogos')} do feminino, de base ou de divisões inferiores ${fora===1 ? 'fica' : 'ficam'} de fora: é só incluir, nos botões acima.` : '';
-  if(!temFiltro()) return vazio('Nenhum jogo dos times principais neste dia.', deFora);
+  const deFora = fora ? `${plural(fora,'jogo','jogos')} do feminino, de base ou de divisões inferiores ${fora===1 ? 'fica' : 'ficam'} de fora. Para ver, ligue em Filtros, em “Incluir na lista”.` : '';
+  const abrir = fora ? '<button type="button" class="botao fantasma" data-acao="abrir-filtros" aria-haspopup="dialog">Abrir filtros</button>' : '';
+  if(!temFiltro()) return vazio('Nenhum jogo dos times principais neste dia.', deFora, abrir);
   const um = quantosFiltros()===1, comEle = um ? 'Com ele' : 'Com eles';
   const outros = dias.map((d,i) => [d, i, LIMPOS.filter(e => e.date===d && passa(e)).length]).filter(x => x[2] > 0);
   const semCanal = temOQue() && estado.canais.length && noDia.some(e => combinaOQue(e) && faltaIncluir(e).length===0);
   return vazio(semCanal ? 'Neste dia, nada do que está marcado passa nos canais escolhidos.' : `Nenhum jogo neste dia com ${esseFiltro()}.`,
                (deFora ? deFora + ' ' : '') + (outros.length ? `${comEle}, há jogo em:` : `${comEle}, não há jogo nos próximos 7 dias.`),
                outros.map(([d,i,n]) => `<button type="button" class="botao fantasma" data-acao="ir-dia" data-i="${i}">${nomeDoDia(d,i,true)}, ${diaMes(d)} (${n})</button>`).join('')
-               + `<button type="button" class="botao" data-acao="limpar">${um ? 'Limpar filtro' : 'Limpar filtros'}</button>`);
+               + abrir + `<button type="button" class="botao" data-acao="limpar">${um ? 'Limpar filtro' : 'Limpar filtros'}</button>`);
 }
 /* um dia da lista -> {html, n: jogos na lista, gratis: há canal grátis} */
 function htmlDia(dia, i, agora, dias, varios){
@@ -4277,7 +4302,7 @@ function htmlDia(dia, i, agora, dias, varios){
 /* a lista: os dias acesos no calendário, um depois do outro */
 function htmlLista(agora, dias){
   const varios = diasSel.length > 1;
-  let html = htmlDica() + htmlLigados() + htmlIncluir(diasSel.map(i => dias[i])), temGratis = false;
+  let html = htmlPreferidos() + htmlDica() + htmlLigados() + htmlTambem(), temGratis = false;
   for(const i of diasSel){
     const d = htmlDia(dias[i], i, agora, dias, varios);
     if(varios) html += `<h2 class="diatit" id="dia-${dias[i]}">${nomeDoDia(dias[i], i, true)}, ${diaMes(dias[i])}${d.n ? ` <span>${plural(d.n,'jogo','jogos')}</span>` : ''}</h2>`;
@@ -4323,10 +4348,13 @@ function desenharFrescor(agora){
   if(el('quando').textContent !== txt) el('quando').textContent = txt;
   el('frescor').classList.toggle('velho', velho);
 }
-/* a altura do topo fixo (para o título do dia grudar logo abaixo) e se a fileira de atalhos rola */
+/* a altura do topo fixo (para o título do dia grudar logo abaixo), se a fileira de atalhos rola
+   e se os preferidos cabem numa linha (não cabendo, ficam dois em cima e dois embaixo) */
 function medir(){
   document.documentElement.style.setProperty('--topo', el('topo').offsetHeight + 'px');
   const r = el('rapidos'); r.classList.remove('rola'); r.classList.toggle('rola', r.scrollWidth > r.clientWidth + 1);      /* mede sem a folga que a própria classe põe */
+  const p = el('lista').querySelector('.prefs');
+  if(p){ p.classList.remove('duas'); p.classList.toggle('duas', p.scrollWidth > p.clientWidth + 1); }                      /* mede sempre na forma de uma linha */
 }
 function desenhar(){
   const agora = relogio();
@@ -4398,14 +4426,14 @@ function desenharFolha(){
     <div class="opcoes">${ESPORTES.map(x => op('item', x[0], x[0], estado.mostrar.includes(x[0]))).join('')}</div>
     <h3>Campeonatos de futebol</h3>
     <div class="opcoes">${LIGAS.map(l => op('item', l[0], l[0], estado.mostrar.includes(l[0]))).join('')}</div>
+    <h3>Incluir na lista</h3>
+    <p>No futebol, estes jogos ficam de fora da lista até você ligar aqui.</p>
+    <div class="opcoes">${INCLUIR.map(x => op('incluir', x[0], x[2], inc(x[0]))).join('')}</div>
     <h3>Times</h3>
     ${campoDeTime('filtroTimes')}
     <h3>Canais</h3>
     <p>Com canal marcado, ficam só os jogos que passam nele.</p>
     <div class="opcoes">${CANAIS.map(c => op('canal', c.id, c.nome, estado.canais.includes(c.id))).join('')}</div>
-    <h3>Incluir na lista</h3>
-    <p>No futebol, ficam de fora até você ligar.</p>
-    <div class="opcoes">${INCLUIR.map(x => op('incluir', x[0], x[2], inc(x[0]))).join('')}</div>
     <div class="pe-folha"><button type="button" class="texto" data-acao="limpar-folha">Limpar filtros</button></div>`;
 }
 /* depois de um toque na folha: acerta o que ficou marcado (marcar a parte tira o todo)
@@ -4474,7 +4502,6 @@ document.addEventListener('click', ev => {
     case 'ir-dia':         diasSel = [+d.i >= 0 && +d.i <= 6 ? +d.i : 0]; desenhar(); window.scrollTo(0,0); fetchScores(); break;      /* "há jogo em: ..." troca de dia */
     case 'bloco':          if(BLOCOS.includes(d.valor)){ alternar(estado.recolhidos, d.valor); salvar(); desenhar(); } break;
     case 'rapido':         if(d.valor === 'Tudo') limparFiltros(); else marcarItem(d.valor); salvar(); desenhar(); window.scrollTo(0,0); if(d.valor === 'Tudo') mostrarEscolhidos(); fetchScores(); break;   /* o atalho tocado já está à vista: a fileira não pula */
-    case 'incluir':        alternar(estado.incluir, d.valor); salvar(); desenhar(); fetchScores(); break;
     case 'abrir-filtros':  abrirFolha('filtros'); break;
     case 'abrir-time':     abrirFolha('time'); break;
     case 'fechar-folha':   fecharFolha(); break;
@@ -4516,6 +4543,9 @@ document.addEventListener('keydown', ev => {
 });
 el('busca').addEventListener('submit', ev => { ev.preventDefault(); el('q').blur(); });
 window.addEventListener('resize', medir);
+/* a fonte da página chega depois do primeiro desenho e muda a largura dos botões: mede de novo */
+if(document.fonts && document.fonts.ready) document.fonts.ready.then(medir).catch(() => {});
+if(document.fonts && document.fonts.addEventListener) document.fonts.addEventListener('loadingdone', medir);
 
 /* App instalado na tela de início fica dias em segundo plano: ao voltar (e a
    cada minuto, se aberto), confere se o dia virou e se os dados envelheceram. */
