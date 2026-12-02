@@ -31,7 +31,7 @@
 }
 *{box-sizing:border-box}
 body{background:var(--bg); color:var(--fg); margin:0; font-family:Inter,system-ui,sans-serif; line-height:1.5}
-.wrap{max-width:680px; margin:0 auto; padding:26px 16px 60px}
+.wrap{max-width:680px; margin:0 auto; padding:calc(18px + env(safe-area-inset-top, 0px)) 16px calc(50px + env(safe-area-inset-bottom, 0px))}
 h1{font-family:"Space Grotesk",sans-serif; font-size:clamp(1.5rem,5vw,2rem); margin:0 0 4px}
 .sub{color:var(--muted); margin:0 0 20px; font-size:.95rem}
 label.lbl{font-size:.8rem; font-weight:600; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); display:block; margin-bottom:6px}
@@ -39,6 +39,8 @@ textarea{width:100%; min-height:110px; padding:12px 14px; border-radius:12px; bo
 textarea:focus{outline:2px solid var(--accent); border-color:transparent}
 .hint{font-size:.8rem; color:var(--muted); margin:6px 0 14px}
 button.go{background:var(--accent); color:#fff; border:0; border-radius:10px; padding:12px 22px; font:700 1rem "Space Grotesk",sans-serif; cursor:pointer}
+.row{display:flex; gap:10px; flex-wrap:wrap}
+button.ghost{background:var(--card); color:var(--fg); border:1.5px solid var(--line); border-radius:10px; padding:12px 18px; font:600 1rem Inter,sans-serif; cursor:pointer}
 .plan{margin-top:26px; display:flex; flex-direction:column; gap:12px}
 .seg{background:var(--card); border:1px solid var(--line); border-left:5px solid var(--seg,var(--muted)); border-radius:12px; padding:14px 16px}
 .seg h3{margin:0 0 6px; font-family:"Space Grotesk",sans-serif; font-size:1rem}
@@ -65,7 +67,7 @@ footer{margin-top:28px; font-size:.8rem; color:var(--muted); border-top:1px soli
 15x500m / 1:20
 3km leve</textarea>
   <div class="hint">Formatos que ela entende: <b>3km leve</b> · <b>15x500m / 1:20</b> · <b>10x300 1'10</b> · <b>6x80m strides</b> · <b>8km tempo</b> · <b>longão 18km</b> · <b>5km progressivo</b></div>
-  <button class="go" id="calc">Calcular execução</button>
+  <div class="row"><button class="go" id="calc">Calcular execução</button><button class="ghost" id="paste">&#128203; Colar</button></div>
 
   <div class="plan" id="out"></div>
 
@@ -173,6 +175,7 @@ footer{margin-top:28px; font-size:.8rem; color:var(--muted); border-top:1px soli
 
   function render(){
     saveA();
+    try{ localStorage.setItem('lastW', $('inp').value); }catch(e){}
     var A=anchors();
     var out=$('out'); out.innerHTML='';
     var lines=$('inp').value.split(/\n|;/);
@@ -199,10 +202,17 @@ footer{margin-top:28px; font-size:.8rem; color:var(--muted); border-top:1px soli
     if(!any){ out.innerHTML='<div class="err">Cola o treino na caixa acima, uma etapa por linha.</div>'; }
   }
 
-  $('calc').addEventListener('click', render);
+  $('calc').addEventListener('click', function(){ render(); var o=$('out'); if(o.firstChild){ o.scrollIntoView({behavior:'smooth', block:'start'}); } });
+  $('paste').addEventListener('click', function(){
+    if(navigator.clipboard && navigator.clipboard.readText){
+      navigator.clipboard.readText().then(function(t){ if(t){ $('inp').value=t; render(); } }).catch(function(){ $('inp').focus(); });
+    } else { $('inp').focus(); }
+  });
+  var deb; $('inp').addEventListener('input', function(){ clearTimeout(deb); deb=setTimeout(render, 400); });
   ['aThr','aThrHr','aZ2','aMax'].forEach(function(id){ $(id).addEventListener('change', render); });
+  try{ var lw=localStorage.getItem('lastW'); if(lw && lw.trim()) $('inp').value=lw; }catch(e){}
   loadA();
-  render(); // abre já com o exemplo de hoje calculado
+  render(); // abre com o ultimo treino (ou o exemplo)
 })();
 </script>
 
