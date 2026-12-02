@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#d6362b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Calc Treinos">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>Calculadora de Treinos</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --bg:#f6f5f2; --card:#ffffff; --fg:#1b1c1e; --muted:#6c6d72; --line:#e2e0da;
+  --accent:#d6362b; --accent-soft:#fdecea;
+  --easy:#3d7ab8; --easy-soft:#e8f1f9;
+  --hard:#b8552a; --hard-soft:#faeee6;
+  --thr:#1d7a4f; --thr-soft:#e5f3ec;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#141416; --card:#1f1f23; --fg:#efeeec; --muted:#a2a3aa; --line:#33343a;
+    --accent:#ef5e52; --accent-soft:#3a201e;
+    --easy:#6aa5d8; --easy-soft:#1d2a36;
+    --hard:#d98a5e; --hard-soft:#33241a;
+    --thr:#4cc08a; --thr-soft:#1c2f26;
+  }
+}
+*{box-sizing:border-box}
+body{background:var(--bg); color:var(--fg); margin:0; font-family:Inter,system-ui,sans-serif; line-height:1.5}
+.wrap{max-width:680px; margin:0 auto; padding:26px 16px 60px}
+h1{font-family:"Space Grotesk",sans-serif; font-size:clamp(1.5rem,5vw,2rem); margin:0 0 4px}
+.sub{color:var(--muted); margin:0 0 20px; font-size:.95rem}
+label.lbl{font-size:.8rem; font-weight:600; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); display:block; margin-bottom:6px}
+textarea{width:100%; min-height:110px; padding:12px 14px; border-radius:12px; border:1.5px solid var(--line); background:var(--card); color:var(--fg); font:500 1rem/1.5 Inter,sans-serif; resize:vertical}
+textarea:focus{outline:2px solid var(--accent); border-color:transparent}
+.hint{font-size:.8rem; color:var(--muted); margin:6px 0 14px}
+button.go{background:var(--accent); color:#fff; border:0; border-radius:10px; padding:12px 22px; font:700 1rem "Space Grotesk",sans-serif; cursor:pointer}
+.plan{margin-top:26px; display:flex; flex-direction:column; gap:12px}
+.seg{background:var(--card); border:1px solid var(--line); border-left:5px solid var(--seg,var(--muted)); border-radius:12px; padding:14px 16px}
+.seg h3{margin:0 0 6px; font-family:"Space Grotesk",sans-serif; font-size:1rem}
+.seg .big{font-size:1.25rem; font-weight:700; font-variant-numeric:tabular-nums; margin:2px 0}
+.seg p{margin:4px 0 0; font-size:.88rem; color:var(--muted)}
+.chip{display:inline-block; font-size:.7rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; padding:2px 9px; border-radius:999px; background:var(--chipbg,var(--line)); color:var(--chipfg,var(--muted)); margin-bottom:6px}
+.err{background:var(--accent-soft); color:var(--accent); border-radius:10px; padding:10px 14px; font-size:.9rem}
+details{margin-top:30px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px}
+summary{font-family:"Space Grotesk",sans-serif; font-weight:700; cursor:pointer}
+.anchors{display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:12px; margin-top:14px}
+.anchors label{font-size:.78rem; color:var(--muted); display:flex; flex-direction:column; gap:4px; min-width:0}
+.anchors input{padding:8px 10px; border-radius:8px; border:1.5px solid var(--line); background:var(--bg); color:var(--fg); font:600 .95rem Inter,sans-serif; width:100%}
+.note{font-size:.78rem; color:var(--muted); margin-top:10px}
+footer{margin-top:28px; font-size:.8rem; color:var(--muted); border-top:1px solid var(--line); padding-top:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Calculadora de Treinos</h1>
+  <p class="sub">Cole o treino do treinador, linha por linha. A execução sai calibrada pela sua ergoespirometria (26/11/2026) — e as âncoras são editáveis lá embaixo pro dia do reteste.</p>
+
+  <label class="lbl" for="inp">Treino proposto</label>
+  <textarea id="inp">3km leve
+15x500m / 1:20
+3km leve</textarea>
+  <div class="hint">Formatos que ela entende: <b>3km leve</b> · <b>15x500m / 1:20</b> · <b>10x300 1'10</b> · <b>6x80m strides</b> · <b>8km tempo</b> · <b>longão 18km</b> · <b>5km progressivo</b></div>
+  <button class="go" id="calc">Calcular execução</button>
+
+  <div class="plan" id="out"></div>
+
+  <details>
+    <summary>Âncoras do exame (editar no reteste)</summary>
+    <div class="anchors">
+      <label>Pace limiar (PCR) <input id="aThr" value="4:17"></label>
+      <label>FC limiar (PCR) <input id="aThrHr" value="156" inputmode="numeric"></label>
+      <label>Teto Z2 (FC) <input id="aZ2" value="143" inputmode="numeric"></label>
+      <label>FC máx <input id="aMax" value="178" inputmode="numeric"></label>
+    </div>
+    <div class="note">Tudo deriva do pace de limiar: 10K ≈ limiar −6s · 5K ≈ limiar −20s · 3K ≈ limiar −30s. Valores salvos neste aparelho.</div>
+  </details>
+
+  <footer>Regras fixas: tiro se executa por pace (FC atrasa); rodagem se executa por FC (teto Z2), pace livre — no calor ele cai e está certo. Se o pace desabar &gt;5s/tiro no mesmo esforço, encerra a série.</footer>
+</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+
+  function paceToSec(t){ var m=/^(\d{1,2})[:'](\d{2})$/.exec((t||'').trim()); return m? (+m[1])*60+(+m[2]) : null; }
+  function fmtSec(s){ s=Math.round(s); return Math.floor(s/60)+':'+('0'+(s%60)).slice(-2); }
+  function fmtPace(s){ return fmtSec(s)+'/km'; }
+
+  function loadA(){ try{ var a=JSON.parse(localStorage.getItem('anchors')||'null'); if(a){ $('aThr').value=a.thr; $('aThrHr').value=a.thrHr; $('aZ2').value=a.z2; $('aMax').value=a.max; } }catch(e){} }
+  function saveA(){ try{ localStorage.setItem('anchors', JSON.stringify({thr:$('aThr').value, thrHr:$('aThrHr').value, z2:$('aZ2').value, max:$('aMax').value})); }catch(e){} }
+
+  function anchors(){
+    var thr=paceToSec($('aThr').value)||257;
+    return {
+      thr:thr, thrHr:+$('aThrHr').value||156, z2:+$('aZ2').value||143, max:+$('aMax').value||178,
+      p10k:[thr-10,thr-4], p5k:[thr-24,thr-14], p3k:[thr-34,thr-26]
+    };
+  }
+
+  function restSec(line){
+    var m=/(?:\/|descanso|rec\.?|int\.?)?\s*(\d{1,2})\s*[:'′]\s*(\d{2})\s*(?:$|de|descanso|rec)/i.exec(line) || /\/\s*(\d{1,2})[:'](\d{2})/.exec(line);
+    if(m) return (+m[1])*60+(+m[2]);
+    var s=/(\d+)\s*(?:s|seg|segundos)\b/i.exec(line); if(s) return +s[1];
+    var mn=/(\d+)\s*(?:min|minutos?)\b/i.exec(line); if(mn) return +mn[1]*60;
+    return null;
+  }
+
+  function parseLine(line, A){
+    var L=line.trim(); if(!L) return null;
+    var low=L.toLowerCase();
+
+    // tiros: NxDIST
+    var r=/(\d{1,2})\s*[x×]\s*(\d+(?:[.,]\d+)?)\s*(km|m)?/i.exec(L);
+    if(r){
+      var n=+r[1], d=parseFloat(r[2].replace(',','.'));
+      if((r[3]||'m').toLowerCase()==='km' || (!r[3] && d<=5)) d=d*1000;
+      var rest=restSec(L);
+      if(d<=120){
+        return {type:'hard', title:L, main:'Acelerações progressivas até ~90% do máximo',
+          sub:'Sem pace-alvo: acelera suave nos primeiros 20m, forte no meio, desacelera no fim. Volta andando. Técnica > velocidade.',
+          chip:'Strides'};
+      }
+      var band, label, note;
+      var vol=n*d, shortRest=(rest!==null && rest<=95);
+      if(d<=250){ band=A.p3k; label='ritmo de 3K';
+        note='Curto e forte. Recuperação '+(rest?fmtSec(rest):'indicada pelo treinador')+' — anda/trota, não para.'; }
+      else if(d<=700){
+        if(vol>=6000 || (shortRest && vol>=4500)){ band=A.p10k; label='ritmo de 10K'; }
+        else if(vol>=3000){ band=[A.p5k[0]+4,A.p10k[1]-2]; label='entre 5K e 10K'; }
+        else { band=A.p5k; label='ritmo de 5K'; }
+        note='Série longa'+(shortRest?' com descanso curto':'')+': o estímulo vem do acúmulo, não da velocidade. Começa no fim lento da faixa, fecha no rápido.';
+      }
+      else if(d<=1400){
+        if(rest===null || rest>=120){ band=[A.p5k[0],A.p5k[1]+4]; label='ritmo de 3-5K (VO2max)'; }
+        else { band=A.p10k; label='ritmo de 10K'; }
+        note='Clássico de VO2max: últimas repetições devem custar, não quebrar.';
+      }
+      else { band=[A.thr,A.thr+8]; label='ritmo de limiar'; note='Repetição longa: segura no limiar, nada de heroísmo.'; }
+      var tLo=band[0]*d/1000, tHi=band[1]*d/1000;
+      return {type:'hard', title:L,
+        main:fmtPace(band[0])+'–'+fmtPace(band[1])+' · '+Math.round(d)+'m em '+fmtSec(tLo)+'–'+fmtSec(tHi),
+        sub:label.charAt(0).toUpperCase()+label.slice(1)+'. '+note+' FC é retrovisor no tiro — executa por pace.',
+        chip:n+'× '+Math.round(d)+'m'};
+    }
+
+    // contínuos
+    var km=/(\d+(?:[.,]\d+)?)\s*km/i.exec(L);
+    var dist=km?parseFloat(km[1].replace(',','.')):null;
+    if(/progressivo/.test(low)){
+      return {type:'thr', title:L, main:'Começa '+fmtPace(A.thr+60)+' → termina '+fmtPace(A.thr+5),
+        sub:'Progressão contínua: metade final acelerando aos poucos; último km no limiar, não além.', chip:'Progressivo'};
+    }
+    if(/(tempo|limiar|ritmo forte|forte|contínuo forte)/.test(low) && dist){
+      var b = dist<=5 ? [A.thr,A.thr+8] : [A.thr+5,A.thr+15];
+      return {type:'thr', title:L, main:fmtPace(b[0])+'–'+fmtPace(b[1])+' · FC teto ~'+A.thrHr,
+        sub:'Bloco de limiar: desconforto sustentável, respiração profunda mas ritmada. Se a FC passar de '+A.thrHr+' e seguir subindo, afrouxa 5s.', chip:'Tempo'};
+    }
+    if(/(longo|longão)/.test(low) || (dist && dist>=15 && /leve|solto/.test(low))){
+      return {type:'easy', title:L, main:'FC ≤ '+A.z2+' do início ao fim',
+        sub:'Longão é teto de FC, não de pace. Calor/subida = pace cai e está certo. Abastece a partir de 1h.', chip:(dist?dist+' km':'Longão')};
+    }
+    if(/(leve|regenerat|solto|aquec|desaquec|trote|fácil|facil)/.test(low) || dist){
+      return {type:'easy', title:L, main:'FC ≤ '+A.z2+' — pace livre',
+        sub:'Referência em dia fresco: ~'+fmtPace(A.thr+55)+'–'+fmtPace(A.thr+95)+'. No calor vai ser mais lento e está certo. Critério: conversar frases inteiras.', chip:(dist?dist+' km leve':'Leve')};
+    }
+    return {type:'err', title:L};
+  }
+
+  function render(){
+    saveA();
+    var A=anchors();
+    var out=$('out'); out.innerHTML='';
+    var lines=$('inp').value.split(/\n|;/);
+    var any=false;
+    lines.forEach(function(line){
+      var s=parseLine(line,A); if(!s) return; any=true;
+      if(s.type==='err'){
+        var e=document.createElement('div'); e.className='err';
+        e.textContent='Não entendi "'+s.title+'" — escreve tipo "3km leve", "8x400m / 1:00" ou "6km tempo".';
+        out.appendChild(e); return;
+      }
+      var card=document.createElement('div'); card.className='seg';
+      var colors={easy:['--easy','--easy-soft'], hard:['--hard','--hard-soft'], thr:['--thr','--thr-soft']}[s.type];
+      card.style.setProperty('--seg','var('+colors[0]+')');
+      var chip=document.createElement('span'); chip.className='chip';
+      chip.style.setProperty('--chipbg','var('+colors[1]+')'); chip.style.setProperty('--chipfg','var('+colors[0]+')');
+      chip.textContent=s.chip;
+      var h=document.createElement('h3'); h.textContent=s.title;
+      var big=document.createElement('div'); big.className='big'; big.textContent=s.main;
+      var p=document.createElement('p'); p.textContent=s.sub;
+      card.appendChild(chip); card.appendChild(h); card.appendChild(big); card.appendChild(p);
+      out.appendChild(card);
+    });
+    if(!any){ out.innerHTML='<div class="err">Cola o treino na caixa acima, uma etapa por linha.</div>'; }
+  }
+
+  $('calc').addEventListener('click', render);
+  ['aThr','aThrHr','aZ2','aMax'].forEach(function(id){ $(id).addEventListener('change', render); });
+  loadA();
+  render(); // abre já com o exemplo de hoje calculado
+})();
+</script>
+
+<script>
+if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js'); }
+</script>
+</body>
+</html>
