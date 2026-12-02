@@ -1,13 +1,13 @@
 {
  "fontes": {
   "espn_tabelas_por_liga": {
-   "Champions League": 0,
+   "Champions League": 9,
    "Copa do Brasil": 1,
    "Brasileirão Série A": 10,
    "Brasileirão Série B": 0,
    "Copa Libertadores": 0,
    "Copa Sul-Americana": 0,
-   "Premier League": 20,
+   "Premier League": 19,
    "La Liga": 12,
    "Bundesliga": 9,
    "Campeonato Italiano": 10,
@@ -19,19 +19,20 @@
   },
   "tenis": {
    "ATP": 0,
-   "WTA": 0
+   "WTA": 3
   },
   "log": [
-   "Coleta 01/12 12:57 BRT — janela 2026-12-01 a 2026-12-07",
-   "  ✓ mantosdofutebol: 68 evento(s)",
-   "  ✓ goal (2º guia): 25 evento(s)",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 71 evento(s)",
-   "  ✓ ESPN NBA: 38 evento(s)",
+   "Coleta 02/12 01:44 BRT — janela 2026-12-02 a 2026-12-08",
+   "  ✓ mantosdofutebol: 60 evento(s)",
+   "  ✓ goal (2º guia): 54 evento(s)",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 79 evento(s)",
+   "  ! horário: as fontes discordam em 2 jogo(s) — 02/12 SJ Earthquakes x Houston Dynamo: guia 23:55, 2º guia 00:00 → vale 23:55; 03/12 Monterrey x Chivas Guadalajara: guia 23:55, 2º guia 00:00 → vale 23:55",
+   "  ✓ ESPN NBA: 32 evento(s)",
    "  ✓ ESPN NFL: 14 evento(s)",
-   "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 159 jogo(s) com endereço na ESPN, 12 sem",
-   "  ! data: 1 jogo(s) com a data divergente — SJ Earthquakes x Houston Dynamo: a fonte lista em 02/12 23:55; a ESPN, em 03/12 00:00 → vale a ESPN",
-   "TOTAL: 171 eventos → eventos.json",
+   "  ✓ ESPN tênis: 3 evento(s)",
+   "  ✓ placar: 171 jogo(s) com endereço na ESPN, 4 sem",
+   "  ! data: 2 jogo(s) com a data divergente — SJ Earthquakes x Houston Dynamo: a fonte lista em 02/12 23:55; a ESPN, em 03/12 00:00 → vale a ESPN; Monterrey x Chivas Guadalajara: a fonte lista em 03/12 23:55; a ESPN, em 04/12 00:00 → vale a ESPN",
+   "TOTAL: 175 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -41,9 +42,9 @@
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
     "dias": [
      {
-      "cabecalho": "Terça – 01/12",
-      "data": "2026-12-01",
-      "jogos": 23
+      "cabecalho": "Quarta – 02/12",
+      "data": "2026-12-02",
+      "jogos": 47
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -59,9 +60,9 @@
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
      {
-      "cabecalho": "Quarta – 02/12",
-      "data": "2026-12-02",
-      "jogos": 45
+      "cabecalho": "Quinta – 03/12",
+      "data": "2026-12-03",
+      "jogos": 13
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -76,13 +77,23 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 397348,
-   "tabelas": 3,
+   "bytes": 461441,
+   "tabelas": 4,
    "dias": [
     {
      "titulo": "Jogos de quarta, 2 de dezembro de 2026",
      "data": "2026-12-02",
-     "jogos": 25
+     "jogos": 35
+    },
+    {
+     "titulo": "Jogos de quinta, 3 de dezembro de 2026",
+     "data": "2026-12-03",
+     "jogos": 7
+    },
+    {
+     "titulo": "Jogos de sexta, 4 de dezembro de 2026",
+     "data": "2026-12-04",
+     "jogos": 12
     }
    ],
    "linhas_nao_lidas": []
@@ -92,50 +103,61 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 24,
+   "nos_dois": 41,
    "so_no_segundo": [
-    "12-02 09:15 Port x Kashima Antlers [Champions League da Ásia]"
+    "12-02 09:15 Port x Kashima Antlers [Champions League da Ásia]",
+    "12-04 09:55 Al Khaleej x Al Ittihad [Campeonato Saudita]",
+    "12-04 12:15 Al Ahli x Al Faisaly [Campeonato Saudita]",
+    "12-04 14:00 Galatasaray x Rizespor [Campeonato Turco]",
+    "12-04 14:30 Al Nassr x Al Qadsiah [Campeonato Saudita]",
+    "12-04 16:30 Bayern de Munique x Paderborn [Campeonato Alemão]",
+    "12-04 16:45 Bologna x Roma [Campeonato Italiano]",
+    "12-04 16:45 Toulouse x PSG [Campeonato Francês]",
+    "12-04 17:00 Deportivo Alavés x Espanyol [Campeonato Espanhol]",
+    "12-04 17:00 Sheffield United x West Ham [Campeonato Inglês (segunda divisão)]",
+    "12-04 17:00 Espanha x Venezuela [Amistoso Feminino]",
+    "12-04 17:15 Sporting x Marítimo [Campeonato Português]",
+    "12-04 18:15 Alemanha x Peru [Amistoso Feminino]"
    ],
-   "horario_diferente": []
+   "horario_diferente": [
+    "2026-12-02 SJ Earthquakes x Houston Dynamo: principal 23:55 x segundo 00:00",
+    "2026-12-03 Monterrey x Chivas Guadalajara: principal 23:55 x segundo 00:00"
+   ]
   },
-  "horario_divergente": [],
+  "horario_divergente": [
+   "02/12 SJ Earthquakes x Houston Dynamo: guia 23:55, 2º guia 00:00 → vale 23:55",
+   "03/12 Monterrey x Chivas Guadalajara: guia 23:55, 2º guia 00:00 → vale 23:55"
+  ],
   "nba_broadcasts": [
-   "New Orleans Pelicans x Sacramento Kings :: GCSEN | PELICANS.COM | GCSEN | PELICANS.COM",
-   "Indiana Pacers x Cleveland Cavaliers :: DAZN CLE | DAZN IND | DAZN CLE | DAZN IND",
-   "Memphis Grizzlies x Philadelphia 76ers :: DAZN MEM | DAZN MEM",
-   "Atlanta Hawks x Miami Heat :: (vazio)"
+   "Utah Jazz x Golden State Warriors :: KJZZ-TV | JAZZ+ | KJZZ-TV | JAZZ+",
+   "Minnesota Timberwolves x Portland Trail Blazers :: NBC | KUNP 16 | BLAZERVISION | DAZN MIN | NBC | KUNP 16 | BLAZERVISION | DAZN MIN",
+   "Memphis Grizzlies x Detroit Pistons :: DAZN MEM | DAZN MEM",
+   "Denver Nuggets x Philadelphia 76ers :: NBA TV | NBA TV"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-11-30": 37,
     "2026-12-01": 93,
     "2026-12-02": 78,
     "2026-12-03": 34,
     "2026-12-04": 59,
-    "2026-12-05": 170,
+    "2026-12-05": 171,
     "2026-12-06": 112,
-    "2026-12-07": 27
+    "2026-12-07": 27,
+    "2026-12-08": 54
    },
    "data_divergente": [
-    "SJ Earthquakes x Houston Dynamo: a fonte lista em 02/12 23:55; a ESPN, em 03/12 00:00 → vale a ESPN"
+    "SJ Earthquakes x Houston Dynamo: a fonte lista em 02/12 23:55; a ESPN, em 03/12 00:00 → vale a ESPN",
+    "Monterrey x Chivas Guadalajara: a fonte lista em 03/12 23:55; a ESPN, em 04/12 00:00 → vale a ESPN"
    ],
-   "com": 159,
-   "sem": 12,
+   "com": 171,
+   "sem": 4,
    "da_memoria": 0,
    "sem_placar": [
-    "01/12 11:00 Atlético-MG x Ação [Copinha Feminina]",
-    "01/12 12:30 França x Uganda [Copa do Mundo FIFA Sub-17]",
-    "01/12 14:00 Sttutgart x Dynamo Dresden [Copa da Alemanha]",
-    "01/12 14:00 Holstein Kiel x Colônia [Copa da Alemanha]",
-    "01/12 15:00 Corinthians x Red Bull Bragantino [Copinha Feminina]",
-    "01/12 17:00 Inter de Milão x Genoa [Copa Itália]",
-    "01/12 17:00 Numancia x Athletic Bilbao [Copa do Rei]",
-    "01/12 17:00 Internacional x Sport Recife [Copinha Feminina]",
-    "01/12 19:00 Sando x Violette [CONCACAF Caribbean Cup]",
-    "01/12 21:00 Portmore x Mount Pleasant [CONCACAF Caribbean Cup]",
-    "01/12 21:00 Santos x Botafogo [Copinha Feminina]",
-    "02/12 22:30 St. Louis City x Los Angeles FC [MLS]"
+    "02/12 22:30 St. Louis City x Los Angeles FC [MLS]",
+    "03/12 12:00 Brasil x Marrocos [Copa do Mundo FIFA Sub-17]",
+    "04/12 17:00 Espanha x Venezuela [Amistoso Feminino]",
+    "04/12 18:15 Alemanha x Peru [Amistoso Feminino]"
    ]
   }
  },
