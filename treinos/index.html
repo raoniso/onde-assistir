@@ -13,7 +13,6 @@
 <title>Calculadora de Treinos</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap">
 <style>
-/* Layout: ferramenta de coluna única — entrada em cima, plano calculado embaixo, âncoras do exame editáveis no rodapé */
 :root{
   --bg:#f6f5f2; --card:#ffffff; --fg:#1b1c1e; --muted:#6c6d72; --line:#e2e0da;
   --accent:#d6362b; --accent-soft:#fdecea;
@@ -22,53 +21,30 @@
   --thr:#1d7a4f; --thr-soft:#e5f3ec;
 }
 @media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
+  :root{
     --bg:#141416; --card:#1f1f23; --fg:#efeeec; --muted:#a2a3aa; --line:#33343a;
     --accent:#ef5e52; --accent-soft:#3a201e;
     --easy:#6aa5d8; --easy-soft:#1d2a36;
     --hard:#d98a5e; --hard-soft:#33241a;
     --thr:#4cc08a; --thr-soft:#1c2f26;
-    color-scheme:dark;
   }
-}
-:root[data-theme="dark"]{
-  --bg:#141416; --card:#1f1f23; --fg:#efeeec; --muted:#a2a3aa; --line:#33343a;
-  --accent:#ef5e52; --accent-soft:#3a201e;
-  --easy:#6aa5d8; --easy-soft:#1d2a36;
-  --hard:#d98a5e; --hard-soft:#33241a;
-  --thr:#4cc08a; --thr-soft:#1c2f26;
-  color-scheme:dark;
 }
 *{box-sizing:border-box}
 body{background:var(--bg); color:var(--fg); margin:0; font-family:Inter,system-ui,sans-serif; line-height:1.5}
-.wrap{max-width:680px; margin:0 auto;
-  padding-left:max(16px, env(safe-area-inset-left, 0px));
-  padding-right:max(16px, env(safe-area-inset-right, 0px));
-  padding-block:26px 60px;}
-h1{font-family:"Space Grotesk",sans-serif; font-size:clamp(1.5rem,5vw,2rem); margin:0 0 4px; text-wrap:balance}
+.wrap{max-width:680px; margin:0 auto; padding:26px 16px 60px}
+h1{font-family:"Space Grotesk",sans-serif; font-size:clamp(1.5rem,5vw,2rem); margin:0 0 4px}
 .sub{color:var(--muted); margin:0 0 20px; font-size:.95rem}
 label.lbl{font-size:.8rem; font-weight:600; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); display:block; margin-bottom:6px}
-textarea{
-  width:100%; min-height:110px; padding:12px 14px; border-radius:12px;
-  border:1.5px solid var(--line); background:var(--card); color:var(--fg);
-  font:500 1rem/1.5 Inter,sans-serif; resize:vertical;
-}
+textarea{width:100%; min-height:110px; padding:12px 14px; border-radius:12px; border:1.5px solid var(--line); background:var(--card); color:var(--fg); font:500 1rem/1.5 Inter,sans-serif; resize:vertical}
 textarea:focus{outline:2px solid var(--accent); border-color:transparent}
 .hint{font-size:.8rem; color:var(--muted); margin:6px 0 14px}
-button.go{
-  background:var(--accent); color:#fff; border:0; border-radius:10px;
-  padding:12px 22px; font:700 1rem "Space Grotesk",sans-serif; cursor:pointer;
-}
+button.go{background:var(--accent); color:#fff; border:0; border-radius:10px; padding:12px 22px; font:700 1rem "Space Grotesk",sans-serif; cursor:pointer}
 .plan{margin-top:26px; display:flex; flex-direction:column; gap:12px}
-.seg{
-  background:var(--card); border:1px solid var(--line); border-left:5px solid var(--seg,var(--muted));
-  border-radius:12px; padding:14px 16px;
-}
+.seg{background:var(--card); border:1px solid var(--line); border-left:5px solid var(--seg,var(--muted)); border-radius:12px; padding:14px 16px}
 .seg h3{margin:0 0 6px; font-family:"Space Grotesk",sans-serif; font-size:1rem}
 .seg .big{font-size:1.25rem; font-weight:700; font-variant-numeric:tabular-nums; margin:2px 0}
 .seg p{margin:4px 0 0; font-size:.88rem; color:var(--muted)}
-.chip{display:inline-block; font-size:.7rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase;
-  padding:2px 9px; border-radius:999px; background:var(--chipbg,var(--line)); color:var(--chipfg,var(--muted)); margin-bottom:6px}
+.chip{display:inline-block; font-size:.7rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; padding:2px 9px; border-radius:999px; background:var(--chipbg,var(--line)); color:var(--chipfg,var(--muted)); margin-bottom:6px}
 .err{background:var(--accent-soft); color:var(--accent); border-radius:10px; padding:10px 14px; font-size:.9rem}
 details{margin-top:30px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px}
 summary{font-family:"Space Grotesk",sans-serif; font-weight:700; cursor:pointer}
@@ -80,7 +56,6 @@ footer{margin-top:28px; font-size:.8rem; color:var(--muted); border-top:1px soli
 </style>
 </head>
 <body>
-
 <div class="wrap">
   <h1>Calculadora de Treinos</h1>
   <p class="sub">Cole o treino do treinador, linha por linha. A execução sai calibrada pela sua ergoespirometria (26/11/2026) — e as âncoras são editáveis lá embaixo pro dia do reteste.</p>
