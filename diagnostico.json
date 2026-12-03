@@ -1,14 +1,14 @@
 {
  "fontes": {
   "espn_tabelas_por_liga": {
-   "Champions League": 9,
+   "Champions League": 18,
    "Copa do Brasil": 1,
-   "Brasileirão Série A": 10,
+   "Brasileirão Série A": 0,
    "Brasileirão Série B": 0,
    "Copa Libertadores": 0,
    "Copa Sul-Americana": 0,
-   "Premier League": 19,
-   "La Liga": 12,
+   "Premier League": 11,
+   "La Liga": 11,
    "Bundesliga": 9,
    "Campeonato Italiano": 10,
    "Campeonato Francês": 9,
@@ -19,20 +19,20 @@
   },
   "tenis": {
    "ATP": 0,
-   "WTA": 3
+   "WTA": 2
   },
   "log": [
-   "Coleta 02/12 01:44 BRT — janela 2026-12-02 a 2026-12-08",
-   "  ✓ mantosdofutebol: 60 evento(s)",
+   "Coleta 03/12 02:19 BRT — janela 2026-12-03 a 2026-12-09",
+   "  ✓ mantosdofutebol: 50 evento(s)",
    "  ✓ goal (2º guia): 54 evento(s)",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 79 evento(s)",
-   "  ! horário: as fontes discordam em 2 jogo(s) — 02/12 SJ Earthquakes x Houston Dynamo: guia 23:55, 2º guia 00:00 → vale 23:55; 03/12 Monterrey x Chivas Guadalajara: guia 23:55, 2º guia 00:00 → vale 23:55",
-   "  ✓ ESPN NBA: 32 evento(s)",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 69 evento(s)",
+   "  ! horário: as fontes discordam em 1 jogo(s) — 03/12 Monterrey x Chivas Guadalajara: guia 23:55, 2º guia 00:00 → vale 23:55",
+   "  ✓ ESPN NBA: 20 evento(s)",
    "  ✓ ESPN NFL: 14 evento(s)",
-   "  ✓ ESPN tênis: 3 evento(s)",
-   "  ✓ placar: 171 jogo(s) com endereço na ESPN, 4 sem",
-   "  ! data: 2 jogo(s) com a data divergente — SJ Earthquakes x Houston Dynamo: a fonte lista em 02/12 23:55; a ESPN, em 03/12 00:00 → vale a ESPN; Monterrey x Chivas Guadalajara: a fonte lista em 03/12 23:55; a ESPN, em 04/12 00:00 → vale a ESPN",
-   "TOTAL: 175 eventos → eventos.json",
+   "  ✓ ESPN tênis: 2 evento(s)",
+   "  ✓ placar: 132 jogo(s) com endereço na ESPN, 11 sem",
+   "  ! data: 2 jogo(s) com a data divergente — Monterrey x Chivas Guadalajara: a fonte lista em 03/12 23:55; a ESPN, em 04/12 00:00 → vale a ESPN; Cruz Azul x Toluca: a fonte lista em 05/12 00:00; a ESPN, em 06/12 00:00 → vale a ESPN",
+   "TOTAL: 143 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -44,7 +44,7 @@
      {
       "cabecalho": "Quarta – 02/12",
       "data": "2026-12-02",
-      "jogos": 47
+      "jogos": 16
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -62,7 +62,12 @@
      {
       "cabecalho": "Quinta – 03/12",
       "data": "2026-12-03",
-      "jogos": 13
+      "jogos": 14
+     },
+     {
+      "cabecalho": "Sexta – 04/12",
+      "data": "2026-12-04",
+      "jogos": 20
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -77,14 +82,9 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 461441,
+   "bytes": 463910,
    "tabelas": 4,
    "dias": [
-    {
-     "titulo": "Jogos de quarta, 2 de dezembro de 2026",
-     "data": "2026-12-02",
-     "jogos": 35
-    },
     {
      "titulo": "Jogos de quinta, 3 de dezembro de 2026",
      "data": "2026-12-03",
@@ -94,6 +94,11 @@
      "titulo": "Jogos de sexta, 4 de dezembro de 2026",
      "data": "2026-12-04",
      "jogos": 12
+    },
+    {
+     "titulo": "Jogos de sábado, 5 de dezembro de 2026",
+     "data": "2026-12-05",
+     "jogos": 35
     }
    ],
    "linhas_nao_lidas": []
@@ -103,61 +108,68 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 41,
+   "nos_dois": 19,
    "so_no_segundo": [
-    "12-02 09:15 Port x Kashima Antlers [Champions League da Ásia]",
-    "12-04 09:55 Al Khaleej x Al Ittihad [Campeonato Saudita]",
-    "12-04 12:15 Al Ahli x Al Faisaly [Campeonato Saudita]",
-    "12-04 14:00 Galatasaray x Rizespor [Campeonato Turco]",
-    "12-04 14:30 Al Nassr x Al Qadsiah [Campeonato Saudita]",
-    "12-04 16:30 Bayern de Munique x Paderborn [Campeonato Alemão]",
-    "12-04 16:45 Bologna x Roma [Campeonato Italiano]",
-    "12-04 16:45 Toulouse x PSG [Campeonato Francês]",
-    "12-04 17:00 Deportivo Alavés x Espanyol [Campeonato Espanhol]",
-    "12-04 17:00 Sheffield United x West Ham [Campeonato Inglês (segunda divisão)]",
-    "12-04 17:00 Espanha x Venezuela [Amistoso Feminino]",
-    "12-04 17:15 Sporting x Marítimo [Campeonato Português]",
-    "12-04 18:15 Alemanha x Peru [Amistoso Feminino]"
+    "12-05 03:00 Japão x Brasil [Amistoso Feminino]",
+    "12-05 09:30 Chelsea x Liverpool [Campeonato Inglês]",
+    "12-05 10:00 Racing Santander x Deportivo A Coruña [Campeonato Espanhol]",
+    "12-05 11:00 Monza x Como [Campeonato Italiano]",
+    "12-05 11:30 Bayer Leverkusen x Borussia Monchengladbach [Campeonato Alemão]",
+    "12-05 11:30 RB Leipzig x Mainz 05 [Campeonato Alemão]",
+    "12-05 11:30 Augsburg x Colônia [Campeonato Alemão]",
+    "12-05 11:30 Freiburg x Hoffenheim [Campeonato Alemão]",
+    "12-05 11:30 Union Berlin x Hamburgo [Campeonato Alemão]",
+    "12-05 12:00 Bournemouth x Hull City [Campeonato Inglês]",
+    "12-05 12:00 Manchester United x Coventry City [Campeonato Inglês]",
+    "12-05 12:00 Aston Villa x Crystal Palace [Campeonato Inglês]",
+    "12-05 12:00 Leeds United x Ipswich Town [Campeonato Inglês]",
+    "12-05 12:00 Suécia x Escócia [Eliminatórias Europeias - Copa Feminina]",
+    "12-05 12:15 Rayo Vallecano x Levante [Campeonato Espanhol]"
    ],
    "horario_diferente": [
-    "2026-12-02 SJ Earthquakes x Houston Dynamo: principal 23:55 x segundo 00:00",
     "2026-12-03 Monterrey x Chivas Guadalajara: principal 23:55 x segundo 00:00"
    ]
   },
   "horario_divergente": [
-   "02/12 SJ Earthquakes x Houston Dynamo: guia 23:55, 2º guia 00:00 → vale 23:55",
    "03/12 Monterrey x Chivas Guadalajara: guia 23:55, 2º guia 00:00 → vale 23:55"
   ],
   "nba_broadcasts": [
-   "Utah Jazz x Golden State Warriors :: KJZZ-TV | JAZZ+ | KJZZ-TV | JAZZ+",
-   "Minnesota Timberwolves x Portland Trail Blazers :: NBC | KUNP 16 | BLAZERVISION | DAZN MIN | NBC | KUNP 16 | BLAZERVISION | DAZN MIN",
-   "Memphis Grizzlies x Detroit Pistons :: DAZN MEM | DAZN MEM",
-   "Denver Nuggets x Philadelphia 76ers :: NBA TV | NBA TV"
+   "Minnesota Timberwolves x LA Clippers :: NBA TV | CLIPPERVISION | DAZN MIN | NBA TV | CLIPPERVISION | DAZN MIN",
+   "Washington Wizards x Miami Heat :: MNMT | MNMT",
+   "Cleveland Cavaliers x Chicago Bulls :: NBA TV | DAZN CLE | NBA TV | DAZN CLE",
+   "Utah Jazz x Portland Trail Blazers :: KUNP 16 | BLAZERVISION | KJZZ-TV | JAZZ+ | KUNP 16 | BLAZERVISION | KJZZ-TV | JAZZ+"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-01": 93,
-    "2026-12-02": 78,
+    "2026-12-02": 73,
     "2026-12-03": 34,
-    "2026-12-04": 59,
-    "2026-12-05": 171,
-    "2026-12-06": 112,
+    "2026-12-04": 63,
+    "2026-12-05": 175,
+    "2026-12-06": 113,
     "2026-12-07": 27,
-    "2026-12-08": 54
+    "2026-12-08": 55,
+    "2026-12-09": 47
    },
    "data_divergente": [
-    "SJ Earthquakes x Houston Dynamo: a fonte lista em 02/12 23:55; a ESPN, em 03/12 00:00 → vale a ESPN",
-    "Monterrey x Chivas Guadalajara: a fonte lista em 03/12 23:55; a ESPN, em 04/12 00:00 → vale a ESPN"
+    "Monterrey x Chivas Guadalajara: a fonte lista em 03/12 23:55; a ESPN, em 04/12 00:00 → vale a ESPN",
+    "Cruz Azul x Toluca: a fonte lista em 05/12 00:00; a ESPN, em 06/12 00:00 → vale a ESPN"
    ],
-   "com": 171,
-   "sem": 4,
+   "com": 132,
+   "sem": 11,
    "da_memoria": 0,
    "sem_placar": [
-    "02/12 22:30 St. Louis City x Los Angeles FC [MLS]",
+    "03/12 10:00 Itália x Bélgica [Copa do Mundo Sub-17]",
     "03/12 12:00 Brasil x Marrocos [Copa do Mundo FIFA Sub-17]",
+    "04/12 13:00 Pardubice x Slavia Praga [Campeonato Checo]",
+    "04/12 14:30 Energie Cottbus x Osnarbrück [2.Bundesliga]",
     "04/12 17:00 Espanha x Venezuela [Amistoso Feminino]",
-    "04/12 18:15 Alemanha x Peru [Amistoso Feminino]"
+    "04/12 18:15 Alemanha x Peru [Amistoso Feminino]",
+    "04/12 20:00 Palmeiras x Atlético-MG [Copa do Brasil Sub-20]",
+    "05/12 03:00 Japão x Brasil [Amistoso Feminino]",
+    "05/12 12:00 Suécia x Escócia [Eliminatórias Europeias - Copa Feminina]",
+    "05/12 12:30 Nacional da Madeira x Benfica [Campeonato Português]",
+    "05/12 14:30 Inglaterra x Ucrânia [Eliminatórias Europeias - Copa Feminina]"
    ]
   }
  },
