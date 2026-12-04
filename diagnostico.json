@@ -19,20 +19,21 @@
   },
   "tenis": {
    "ATP": 0,
-   "WTA": 2
+   "WTA": 4
   },
   "log": [
-   "Coleta 04/12 12:07 BRT — janela 2026-12-04 a 2026-12-10",
-   "  ✓ mantosdofutebol: 111 evento(s)",
-   "  ✓ goal (2º guia): 72 evento(s)",
+   "Coleta 04/12 19:38 BRT — janela 2026-12-04 a 2026-12-10",
+   "  ✓ mantosdofutebol: 109 evento(s)",
+   "  ✓ goal (2º guia): 95 evento(s)",
+   "  ↺ mantos: 2 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 68 evento(s)",
-   "  ! horário: as fontes discordam em 2 jogo(s) — 05/12 Braga x Arouca: guia 17:00, 2º guia 17:30 → vale 17:00; 05/12 Cruz Azul x Toluca: guia 23:55, 2º guia 00:00 → vale 23:55",
+   "  ! horário: as fontes discordam em 3 jogo(s) — 05/12 Braga x Arouca: guia 17:00, 2º guia 17:30 → vale 17:00; 05/12 Cruz Azul x Toluca: guia 23:55, 2º guia 00:00 → vale 23:55; 07/12 Sevilla x Málaga: 2º guia 16:00, tabela 17:00 → vale 17:00",
    "  ✓ ESPN NBA: 24 evento(s)",
    "  ✓ ESPN NFL: 14 evento(s)",
-   "  ✓ ESPN tênis: 2 evento(s)",
-   "  ✓ placar: 149 jogo(s) com endereço na ESPN, 23 sem",
+   "  ✓ ESPN tênis: 4 evento(s)",
+   "  ✓ placar: 161 jogo(s) com endereço na ESPN, 24 sem",
    "  ! data: 1 jogo(s) com a data divergente — Cruz Azul x Toluca: a fonte lista em 05/12 23:55; a ESPN, em 06/12 00:00 → vale a ESPN",
-   "TOTAL: 172 eventos → eventos.json",
+   "TOTAL: 185 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -44,7 +45,7 @@
      {
       "cabecalho": "Sexta – 04/12",
       "data": "2026-12-04",
-      "jogos": 22
+      "jogos": 20
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -80,10 +81,16 @@
     "linhas_de_jogo_nao_lidas": []
    }
   ],
+  "encerrados_mantidos": {
+   "mantos": [
+    "09:55 Al-Khaleej x Al-Ittihad",
+    "12:15 Al-Ahli x Al-Faysaly"
+   ]
+  },
   "goal": {
    "http": 200,
-   "bytes": 529207,
-   "tabelas": 4,
+   "bytes": 627681,
+   "tabelas": 6,
    "dias": [
     {
      "titulo": "Jogos de sexta, 4 de dezembro de 2026",
@@ -93,12 +100,22 @@
     {
      "titulo": "Jogos de sábado, 5 de dezembro de 2026",
      "data": "2026-12-05",
-     "jogos": 35
+     "jogos": 37
     },
     {
      "titulo": "Jogos de domingo, 6 de dezembro de 2026",
      "data": "2026-12-06",
      "jogos": 25
+    },
+    {
+     "titulo": "Jogos de segunda, 7 de dezembro de 2026",
+     "data": "2026-12-07",
+     "jogos": 9
+    },
+    {
+     "titulo": "Jogos de terça, 8 de dezembro de 2026",
+     "data": "2026-12-08",
+     "jogos": 12
     }
    ],
    "linhas_nao_lidas": []
@@ -108,15 +125,35 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 72,
-   "so_no_segundo": [],
+   "nos_dois": 73,
+   "so_no_segundo": [
+    "12-05 09:15 Al Fayha x Al Fateh [Campeonato Saudita]",
+    "12-07 10:45 Pakhtakor Tashkent x Tractor [Champions League da Ásia]",
+    "12-07 13:00 Al Qadsiah x Al Shamal [Champions League da Ásia]",
+    "12-07 13:00 Al Wasl x Al Ittihad [Champions League da Ásia]",
+    "12-07 14:30 Venezia x Sassuolo [Campeonato Italiano]",
+    "12-07 15:15 Al Hilal x Al Ain [Campeonato Saudita]",
+    "12-07 15:15 Al Sadd x Air Force SC [Champions League da Ásia]",
+    "12-07 15:15 Esteghlal x Neftchi Fargona [Champions League da Ásia]",
+    "12-07 16:00 Sevilla x Málaga [Campeonato Espanhol]",
+    "12-07 16:45 Fiorentina x Cagliari [Campeonato Italiano]",
+    "12-08 13:00 Al Gharafa x Al Nassr [Champions League da Ásia]",
+    "12-08 14:45 Villarreal x Sabah [Champions League]",
+    "12-08 14:45 Viking x Feyenoord [Champions League]",
+    "12-08 15:15 Al Ahli x Shabab Al Ahli [Champions League da Ásia]",
+    "12-08 17:00 Barcelona x Manchester City [Champions League]"
+   ],
    "horario_diferente": [
     "2026-12-05 Cruz Azul x Toluca: principal 23:55 x segundo 00:00"
    ]
   },
+  "horario_guia_x_espn": [
+   "2026-12-07 Sevilla x Málaga: guia 16:00 x ESPN 17:00"
+  ],
   "horario_divergente": [
    "05/12 Braga x Arouca: guia 17:00, 2º guia 17:30 → vale 17:00",
-   "05/12 Cruz Azul x Toluca: guia 23:55, 2º guia 00:00 → vale 23:55"
+   "05/12 Cruz Azul x Toluca: guia 23:55, 2º guia 00:00 → vale 23:55",
+   "07/12 Sevilla x Málaga: 2º guia 16:00, tabela 17:00 → vale 17:00"
   ],
   "nba_broadcasts": [
    "Utah Jazz x Portland Trail Blazers :: KUNP 16 | BLAZERVISION | KJZZ-TV | JAZZ+ | KUNP 16 | BLAZERVISION | KJZZ-TV | JAZZ+",
@@ -139,8 +176,8 @@
    "data_divergente": [
     "Cruz Azul x Toluca: a fonte lista em 05/12 23:55; a ESPN, em 06/12 00:00 → vale a ESPN"
    ],
-   "com": 149,
-   "sem": 23,
+   "com": 161,
+   "sem": 24,
    "da_memoria": 0,
    "sem_placar": [
     "04/12 13:00 Pardubice x Slavia Praga [Campeonato Checo]",
@@ -165,7 +202,8 @@
     "05/12 18:00 Icasa x Vila Real [Taça Fares Lopes]",
     "05/12 19:00 Fluminense x Corinthians [Copinha Feminina]",
     "06/12 13:00 Vojvodina x Novi Pazar [Campeonato Sérvio]",
-    "06/12 17:00 Treze x Serra Branca [Copa Paraíba]"
+    "06/12 17:00 Treze x Serra Branca [Copa Paraíba]",
+    "07/12 15:15 Al Sadd x Air Force SC [Champions League da Ásia]"
    ]
   }
  },
