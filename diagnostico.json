@@ -7,7 +7,7 @@
    "Brasileirão Série B": 0,
    "Copa Libertadores": 0,
    "Copa Sul-Americana": 0,
-   "Premier League": 11,
+   "Premier League": 10,
    "La Liga": 11,
    "Bundesliga": 9,
    "Campeonato Italiano": 10,
@@ -22,17 +22,17 @@
    "WTA": 2
   },
   "log": [
-   "Coleta 03/12 02:19 BRT — janela 2026-12-03 a 2026-12-09",
-   "  ✓ mantosdofutebol: 50 evento(s)",
-   "  ✓ goal (2º guia): 54 evento(s)",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 69 evento(s)",
-   "  ! horário: as fontes discordam em 1 jogo(s) — 03/12 Monterrey x Chivas Guadalajara: guia 23:55, 2º guia 00:00 → vale 23:55",
-   "  ✓ ESPN NBA: 20 evento(s)",
+   "Coleta 04/12 03:09 BRT — janela 2026-12-04 a 2026-12-10",
+   "  ✓ mantosdofutebol: 85 evento(s)",
+   "  ✓ goal (2º guia): 72 evento(s)",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 68 evento(s)",
+   "  ! horário: as fontes discordam em 1 jogo(s) — 05/12 Cruz Azul x Toluca: guia 23:55, 2º guia 00:00 → vale 23:55",
+   "  ✓ ESPN NBA: 24 evento(s)",
    "  ✓ ESPN NFL: 14 evento(s)",
    "  ✓ ESPN tênis: 2 evento(s)",
-   "  ✓ placar: 132 jogo(s) com endereço na ESPN, 11 sem",
-   "  ! data: 2 jogo(s) com a data divergente — Monterrey x Chivas Guadalajara: a fonte lista em 03/12 23:55; a ESPN, em 04/12 00:00 → vale a ESPN; Cruz Azul x Toluca: a fonte lista em 05/12 00:00; a ESPN, em 06/12 00:00 → vale a ESPN",
-   "TOTAL: 143 eventos → eventos.json",
+   "  ✓ placar: 143 jogo(s) com endereço na ESPN, 21 sem",
+   "  ! data: 1 jogo(s) com a data divergente — Cruz Azul x Toluca: a fonte lista em 05/12 23:55; a ESPN, em 06/12 00:00 → vale a ESPN",
+   "TOTAL: 164 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -42,9 +42,9 @@
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
     "dias": [
      {
-      "cabecalho": "Quarta – 02/12",
-      "data": "2026-12-02",
-      "jogos": 16
+      "cabecalho": "Quinta – 03/12",
+      "data": "2026-12-03",
+      "jogos": 8
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -60,20 +60,20 @@
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
      {
-      "cabecalho": "Quinta – 03/12",
-      "data": "2026-12-03",
-      "jogos": 14
-     },
-     {
       "cabecalho": "Sexta – 04/12",
       "data": "2026-12-04",
-      "jogos": 20
+      "jogos": 22
+     },
+     {
+      "cabecalho": "Sábado – 05/12",
+      "data": "2026-12-05",
+      "jogos": 55
      }
     ],
     "jogos_sem_cabecalho": 0,
     "jogos_sem_canal": 0,
     "jogos_sem_competicao": 0,
-    "futsal_descartados": 0,
+    "futsal_descartados": 1,
     "linhas_emendadas": [],
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
@@ -82,14 +82,9 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 463910,
+   "bytes": 528913,
    "tabelas": 4,
    "dias": [
-    {
-     "titulo": "Jogos de quinta, 3 de dezembro de 2026",
-     "data": "2026-12-03",
-     "jogos": 7
-    },
     {
      "titulo": "Jogos de sexta, 4 de dezembro de 2026",
      "data": "2026-12-04",
@@ -99,6 +94,11 @@
      "titulo": "Jogos de sábado, 5 de dezembro de 2026",
      "data": "2026-12-05",
      "jogos": 35
+    },
+    {
+     "titulo": "Jogos de domingo, 6 de dezembro de 2026",
+     "data": "2026-12-06",
+     "jogos": 25
     }
    ],
    "linhas_nao_lidas": []
@@ -108,68 +108,77 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 19,
+   "nos_dois": 46,
    "so_no_segundo": [
-    "12-05 03:00 Japão x Brasil [Amistoso Feminino]",
-    "12-05 09:30 Chelsea x Liverpool [Campeonato Inglês]",
-    "12-05 10:00 Racing Santander x Deportivo A Coruña [Campeonato Espanhol]",
-    "12-05 11:00 Monza x Como [Campeonato Italiano]",
-    "12-05 11:30 Bayer Leverkusen x Borussia Monchengladbach [Campeonato Alemão]",
-    "12-05 11:30 RB Leipzig x Mainz 05 [Campeonato Alemão]",
-    "12-05 11:30 Augsburg x Colônia [Campeonato Alemão]",
-    "12-05 11:30 Freiburg x Hoffenheim [Campeonato Alemão]",
-    "12-05 11:30 Union Berlin x Hamburgo [Campeonato Alemão]",
-    "12-05 12:00 Bournemouth x Hull City [Campeonato Inglês]",
-    "12-05 12:00 Manchester United x Coventry City [Campeonato Inglês]",
-    "12-05 12:00 Aston Villa x Crystal Palace [Campeonato Inglês]",
-    "12-05 12:00 Leeds United x Ipswich Town [Campeonato Inglês]",
-    "12-05 12:00 Suécia x Escócia [Eliminatórias Europeias - Copa Feminina]",
-    "12-05 12:15 Rayo Vallecano x Levante [Campeonato Espanhol]"
+    "12-05 17:30 Braga x Arouca [Campeonato Português]",
+    "12-06 08:30 Genoa x Torino [Campeonato Italiano]",
+    "12-06 10:00 Osasuna x Elche [Campeonato Espanhol]",
+    "12-06 10:00 Besiktas x Samsunspor [Campeonato Turco]",
+    "12-06 10:30 Ajax x Utrecht [Campeonato Holandês]",
+    "12-06 11:00 Everton x Fulham [Campeonato Inglês]",
+    "12-06 11:00 Newcastle United x Sunderland [Campeonato Inglês]",
+    "12-06 11:00 Lazio x Atalanta [Campeonato Italiano]",
+    "12-06 11:00 Troyes x Lyon [Campeonato Francês]",
+    "12-06 11:30 Schalke 04 x Borussia Dortmund [Campeonato Alemão]",
+    "12-06 12:15 Athletic Bilbao x Real Madrid [Campeonato Espanhol]",
+    "12-06 13:00 Trabzonspor x Corum [Campeonato Turco]",
+    "12-06 13:15 Rennes x Brest [Campeonato Francês]",
+    "12-06 13:30 Tottenham x Arsenal [Campeonato Inglês]",
+    "12-06 13:30 Elversberg x Stuttgart [Campeonato Alemão]"
    ],
    "horario_diferente": [
-    "2026-12-03 Monterrey x Chivas Guadalajara: principal 23:55 x segundo 00:00"
+    "2026-12-05 Cruz Azul x Toluca: principal 23:55 x segundo 00:00"
    ]
   },
   "horario_divergente": [
-   "03/12 Monterrey x Chivas Guadalajara: guia 23:55, 2º guia 00:00 → vale 23:55"
+   "05/12 Cruz Azul x Toluca: guia 23:55, 2º guia 00:00 → vale 23:55"
   ],
   "nba_broadcasts": [
-   "Minnesota Timberwolves x LA Clippers :: NBA TV | CLIPPERVISION | DAZN MIN | NBA TV | CLIPPERVISION | DAZN MIN",
-   "Washington Wizards x Miami Heat :: MNMT | MNMT",
-   "Cleveland Cavaliers x Chicago Bulls :: NBA TV | DAZN CLE | NBA TV | DAZN CLE",
-   "Utah Jazz x Portland Trail Blazers :: KUNP 16 | BLAZERVISION | KJZZ-TV | JAZZ+ | KUNP 16 | BLAZERVISION | KJZZ-TV | JAZZ+"
+   "Utah Jazz x Portland Trail Blazers :: KUNP 16 | BLAZERVISION | KJZZ-TV | JAZZ+ | KUNP 16 | BLAZERVISION | KJZZ-TV | JAZZ+",
+   "Philadelphia 76ers x Atlanta Hawks :: PRIME VIDEO | PRIME VIDEO",
+   "San Antonio Spurs x Dallas Mavericks :: PRIME VIDEO | DAZN SAS | PRIME VIDEO | DAZN SAS",
+   "Boston Celtics x Detroit Pistons :: PRIME VIDEO | PRIME VIDEO"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-02": 73,
-    "2026-12-03": 34,
+    "2026-12-03": 33,
     "2026-12-04": 63,
-    "2026-12-05": 175,
-    "2026-12-06": 113,
+    "2026-12-05": 174,
+    "2026-12-06": 114,
     "2026-12-07": 27,
     "2026-12-08": 55,
-    "2026-12-09": 47
+    "2026-12-09": 47,
+    "2026-12-10": 47
    },
    "data_divergente": [
-    "Monterrey x Chivas Guadalajara: a fonte lista em 03/12 23:55; a ESPN, em 04/12 00:00 → vale a ESPN",
-    "Cruz Azul x Toluca: a fonte lista em 05/12 00:00; a ESPN, em 06/12 00:00 → vale a ESPN"
+    "Cruz Azul x Toluca: a fonte lista em 05/12 23:55; a ESPN, em 06/12 00:00 → vale a ESPN"
    ],
-   "com": 132,
-   "sem": 11,
+   "com": 143,
+   "sem": 21,
    "da_memoria": 0,
    "sem_placar": [
-    "03/12 10:00 Itália x Bélgica [Copa do Mundo Sub-17]",
-    "03/12 12:00 Brasil x Marrocos [Copa do Mundo FIFA Sub-17]",
     "04/12 13:00 Pardubice x Slavia Praga [Campeonato Checo]",
     "04/12 14:30 Energie Cottbus x Osnarbrück [2.Bundesliga]",
     "04/12 17:00 Espanha x Venezuela [Amistoso Feminino]",
+    "04/12 17:00 Flamengo x Red Bull Bragantino [Copinha Feminina]",
     "04/12 18:15 Alemanha x Peru [Amistoso Feminino]",
     "04/12 20:00 Palmeiras x Atlético-MG [Copa do Brasil Sub-20]",
+    "04/12 21:00 Ferroviária x São Paulo [Copinha Feminina]",
     "05/12 03:00 Japão x Brasil [Amistoso Feminino]",
-    "05/12 12:00 Suécia x Escócia [Eliminatórias Europeias - Copa Feminina]",
-    "05/12 12:30 Nacional da Madeira x Benfica [Campeonato Português]",
-    "05/12 14:30 Inglaterra x Ucrânia [Eliminatórias Europeias - Copa Feminina]"
+    "05/12 10:00 Palmeiras x Red Bull Bragantino [Paulistão Sub-17]",
+    "05/12 12:00 Suécia x Escócia [Playoffs das Eliminatórias da Copa do Mundo Feminina 2027]",
+    "05/12 12:30 Nacional da Madeira x Benfica [Liga Portugal]",
+    "05/12 14:00 Sparta Praga x Mladá [Campeonato Checo]",
+    "05/12 14:00 Papua-Nova Guiné x Gana [Playoffs das Eliminatórias da Copa do Mundo Feminina 2027]",
+    "05/12 14:00 Taipé Chinês x Equador [Playoffs das Eliminatórias da Copa do Mundo Feminina 2027]",
+    "05/12 14:00 África do Sul x Uzbequistão [Playoffs das Eliminatórias da Copa do Mundo Feminina 2027]",
+    "05/12 14:30 Inglaterra x Ucrânia [Playoffs das Eliminatórias da Copa do Mundo Feminina 2027]",
+    "05/12 15:00 Internacional x Vasco da Gama [Copinha Feminina]",
+    "05/12 16:30 Zürich x Lugano [Liga Suíça]",
+    "05/12 16:30 Atenas x Colon-URU [2° Divisão Uruguaio]",
+    "05/12 18:00 Icasa x Vila Real [Taça Fares Lopes]",
+    "05/12 19:00 Fluminense x Corinthians [Copinha Feminina]"
    ]
   }
  },
