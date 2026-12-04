@@ -43,7 +43,7 @@
  },
  {
   "date": "2026-12-04",
-  "t": "12:00",
+  "t": "12:10",
   "sport": "Tênis",
   "g": "F",
   "country": "Mundial",
@@ -973,6 +973,11 @@
   "match": "Aston Villa x Crystal Palace",
   "ch": [
    {
+    "n": "ESPN Brasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@espnbrasil"
+   },
+   {
     "n": "Disney+",
     "y": "stream"
    }
@@ -1598,14 +1603,19 @@
  },
  {
   "date": "2026-12-05",
-  "t": "17:30",
+  "t": "17:00",
   "sport": "Futebol",
   "g": "M",
   "country": "Europa (demais)",
-  "league": "Campeonato Português",
+  "league": "Liga Portugal",
   "detail": "—",
   "match": "Braga x Arouca",
   "ch": [
+   {
+    "n": "ESPN Brasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@espnbrasil"
+   },
    {
     "n": "Disney+",
     "y": "stream"
@@ -1803,6 +1813,73 @@
  },
  {
   "date": "2026-12-06",
+  "t": "09:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Alemanha",
+  "league": "2.Bundesliga",
+  "detail": "—",
+  "match": "Darmstadt x Eintracht Braunschweig",
+  "ch": [
+   {
+    "n": "Jovempanesportes (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@jovempanesportes"
+   },
+   {
+    "n": "OneFootball",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ger.2|20261206|401885035|c",
+  "espn": "SV Darmstadt 98 x TSV Eintracht Braunschweig"
+ },
+ {
+  "date": "2026-12-06",
+  "t": "09:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Alemanha",
+  "league": "2.Bundesliga",
+  "detail": "—",
+  "match": "Wolfsburg x Magdeburg",
+  "ch": [
+   {
+    "n": "Romario T Voficial (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@RomarioTVoficial"
+   },
+   {
+    "n": "OneFootball",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ger.2|20261206|401885038|c",
+  "espn": "VfL Wolfsburg x 1. FC Magdeburg"
+ },
+ {
+  "date": "2026-12-06",
+  "t": "09:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Alemanha",
+  "league": "2.Bundesliga",
+  "detail": "—",
+  "match": "St. Pauli x Heidenheim",
+  "ch": [
+   {
+    "n": "OneFootball",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ger.2|20261206|401885037|c",
+  "espn": "St. Pauli x 1. FC Heidenheim 1846"
+ },
+ {
+  "date": "2026-12-06",
   "t": "10:00",
   "sport": "Futebol",
   "g": "M",
@@ -1812,8 +1889,9 @@
   "match": "Osasuna x Elche",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
   "v": 2,
@@ -1835,9 +1913,29 @@
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/tur.1|20261206|401888230|c",
   "espn": "Besiktas x Samsunspor"
+ },
+ {
+  "date": "2026-12-06",
+  "t": "10:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Campeonato Dinamarquês",
+  "detail": "—",
+  "match": "Midtjylland x Silkeborg",
+  "ch": [
+   {
+    "n": "Canalgolbrasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgolbrasil"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/den.1|20261206|401874733|c",
+  "espn": "FC Midtjylland x Silkeborg IF"
  },
  {
   "date": "2026-12-06",
@@ -1845,7 +1943,7 @@
   "sport": "Futebol",
   "g": "M",
   "country": "Europa (demais)",
-  "league": "Campeonato Holandês",
+  "league": "Eredivisie",
   "detail": "—",
   "match": "Ajax x Utrecht",
   "ch": [
@@ -1854,9 +1952,32 @@
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/ned.1|20261206|401875528|c",
   "espn": "Ajax Amsterdam x FC Utrecht"
+ },
+ {
+  "date": "2026-12-06",
+  "t": "11:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Inglaterra",
+  "league": "Premier League",
+  "detail": "—",
+  "match": "Newcastle x Sunderland",
+  "ch": [
+   {
+    "n": "ESPN",
+    "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 2,
+  "espn": "Newcastle United x Sunderland",
+  "pl": "soccer/eng.1|20261206|401878748|c"
  },
  {
   "date": "2026-12-06",
@@ -1880,29 +2001,6 @@
   "v": 2,
   "espn": "Everton x Fulham",
   "pl": "soccer/eng.1|20261206|401879212|c"
- },
- {
-  "date": "2026-12-06",
-  "t": "11:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Inglaterra",
-  "league": "Premier League",
-  "detail": "—",
-  "match": "Newcastle United x Sunderland",
-  "ch": [
-   {
-    "n": "ESPN 2",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "Newcastle United x Sunderland",
-  "pl": "soccer/eng.1|20261206|401878748|c"
  },
  {
   "date": "2026-12-06",
@@ -1938,13 +2036,38 @@
   "match": "Troyes x Lyon",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
   "v": 2,
   "espn": "Troyes x Lyon",
   "pl": "soccer/fra.1|20261206|401876377|c"
+ },
+ {
+  "date": "2026-12-06",
+  "t": "11:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Campeonato Russo",
+  "detail": "—",
+  "match": "Spartak Moscow x Dynamo Moscow",
+  "ch": [
+   {
+    "n": "Canalgolbrasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgolbrasil"
+   },
+   {
+    "n": "Bandsports",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/rus.1|20261206|401879791|c",
+  "espn": "Spartak Moscow x Dinamo Moscow"
  },
  {
   "date": "2026-12-06",
@@ -1957,19 +2080,16 @@
   "match": "Schalke 04 x Borussia Dortmund",
   "ch": [
    {
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
+   },
+   {
     "n": "XSports",
     "y": "free"
    },
    {
-    "n": "CazéTV",
-    "y": "free"
-   },
-   {
     "n": "SportyNet",
-    "y": "free"
-   },
-   {
-    "n": "SportyNet (YouTube)",
     "y": "free"
    },
    {
@@ -1992,8 +2112,9 @@
   "match": "Athletic Bilbao x Real Madrid",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
   "v": 2,
@@ -2008,7 +2129,7 @@
   "country": "Europa (demais)",
   "league": "Campeonato Turco",
   "detail": "—",
-  "match": "Trabzonspor x Corum",
+  "match": "Trabzonspor x Çorum",
   "ch": [
    {
     "n": "ESPN 4",
@@ -2019,9 +2140,27 @@
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/tur.1|20261206|401888366|c",
   "espn": "Trabzonspor x Çorum FK"
+ },
+ {
+  "date": "2026-12-06",
+  "t": "13:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Campeonato Sérvio",
+  "detail": "—",
+  "match": "Vojvodina x Novi Pazar",
+  "ch": [
+   {
+    "n": "Canalgolbrasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgolbrasil"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2026-12-06",
@@ -2034,8 +2173,9 @@
   "match": "Rennes x Brest",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
   "v": 2,
@@ -2073,15 +2213,17 @@
   "country": "Alemanha",
   "league": "Bundesliga",
   "detail": "—",
-  "match": "Elversberg x Stuttgart",
+  "match": "Elversberg x Sttutgart",
   "ch": [
    {
-    "n": "Canal GOAT",
-    "y": "free"
+    "n": "Canal GOAT (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgoatbr"
    },
    {
     "n": "SportyNet (YouTube)",
-    "y": "free"
+    "y": "free",
+    "u": "https://www.youtube.com/@SportyNetBrasil"
    },
    {
     "n": "OneFootball",
@@ -2103,11 +2245,12 @@
   "match": "Juventus x Udinese",
   "ch": [
    {
-    "n": "SportyNet",
-    "y": "free"
+    "n": "SportyNet (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@SportyNetBrasil"
    },
    {
-    "n": "SportyNet (YouTube)",
+    "n": "SportyNet",
     "y": "free"
    },
    {
@@ -2126,15 +2269,15 @@
   "g": "M",
   "country": "EUA/Canadá",
   "league": "MLS",
-  "detail": "—",
-  "match": "Charlotte x Cincinnati",
+  "detail": "QF",
+  "match": "Charlotte FC x FC Cincinnati",
   "ch": [
    {
     "n": "Apple TV",
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/usa.1|20261206|401937455|c",
   "espn": "Charlotte FC x FC Cincinnati"
  },
@@ -2149,8 +2292,9 @@
   "match": "Getafe x Valencia",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
   "v": 2,
@@ -2318,15 +2462,16 @@
   "g": "M",
   "country": "Brasil",
   "league": "Copa do Brasil",
-  "detail": "final",
+  "detail": "FINAL",
   "match": "Grêmio x Palmeiras",
   "ch": [
    {
-    "n": "Globo",
-    "y": "free"
+    "n": "GE TV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@getv"
    },
    {
-    "n": "GE TV",
+    "n": "Globo",
     "y": "free"
    },
    {
@@ -2334,11 +2479,11 @@
     "y": "tv"
    },
    {
-    "n": "Premiere",
+    "n": "Prime Video",
     "y": "stream"
    },
    {
-    "n": "Prime Video",
+    "n": "Premiere",
     "y": "stream"
    }
   ],
@@ -2356,6 +2501,10 @@
   "detail": "—",
   "match": "Milan x Parma",
   "ch": [
+   {
+    "n": "ESPN",
+    "y": "tv"
+   },
    {
     "n": "Disney+",
     "y": "stream"
@@ -2376,8 +2525,9 @@
   "match": "Olympique de Marseille x Nice",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
   "v": 2,
@@ -2392,11 +2542,12 @@
   "country": "Espanha",
   "league": "La Liga",
   "detail": "—",
-  "match": "Atlético de Madrid x Real Betis",
+  "match": "Atlético de Madrid x Real Bétis",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
   "v": 2,
@@ -2405,20 +2556,38 @@
  },
  {
   "date": "2026-12-06",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copa Paraíba",
+  "detail": "FINAL-volta",
+  "match": "Treze x Serra Branca",
+  "ch": [
+   {
+    "n": "Metrópoles Esportes (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@MetropolesEsportes"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-12-06",
   "t": "17:30",
   "sport": "Futebol",
   "g": "M",
   "country": "EUA/Canadá",
   "league": "MLS",
-  "detail": "—",
-  "match": "Dallas x St. Louis City",
+  "detail": "QF",
+  "match": "FC Dallas x St. Louis City",
   "ch": [
    {
     "n": "Apple TV",
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/usa.1|20261206|401937600|c",
   "espn": "FC Dallas x St. Louis CITY SC"
  },
@@ -2535,7 +2704,7 @@
   "g": "M",
   "country": "América do Sul",
   "league": "Campeonato Argentino",
-  "detail": "semifinal clausura",
+  "detail": "Semifinal",
   "match": "River Plate x Independiente",
   "ch": [
    {
@@ -2543,9 +2712,28 @@
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/arg.1|20261206|401937453|c",
   "espn": "River Plate x Independiente"
+ },
+ {
+  "date": "2026-12-06",
+  "t": "19:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "América do Sul",
+  "league": "Campeonato Uruguaio",
+  "detail": "FINAl-volta",
+  "match": "Peñarol x Liverpool-URU",
+  "ch": [
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/uru.1|20261206|401936534|c",
+  "espn": "Peñarol x Liverpool"
  },
  {
   "date": "2026-12-06",
@@ -2608,15 +2796,15 @@
   "g": "M",
   "country": "EUA/Canadá",
   "league": "MLS",
-  "detail": "—",
-  "match": "Vancouver Whitecaps x San Jose Earthquakes",
+  "detail": "QF",
+  "match": "Vancouver Whitecaps x SJ Earthquakes",
   "ch": [
    {
     "n": "Apple TV",
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/usa.1|20261206|401937447|c",
   "espn": "Vancouver Whitecaps x San Jose Earthquakes"
  },
@@ -2663,7 +2851,7 @@
   "g": "M",
   "country": "América do Sul",
   "league": "Campeonato Argentino",
-  "detail": "semifinal clausura",
+  "detail": "Semifinal",
   "match": "Rosario Central x Boca Juniors",
   "ch": [
    {
@@ -2671,7 +2859,7 @@
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/arg.1|20261206|401937487|c",
   "espn": "Rosario Central x Boca Juniors"
  },
