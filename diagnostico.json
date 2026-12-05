@@ -19,21 +19,20 @@
   },
   "tenis": {
    "ATP": 0,
-   "WTA": 4
+   "WTA": 2
   },
   "log": [
-   "Coleta 04/12 19:38 BRT — janela 2026-12-04 a 2026-12-10",
-   "  ✓ mantosdofutebol: 109 evento(s)",
-   "  ✓ goal (2º guia): 95 evento(s)",
-   "  ↺ mantos: 2 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
+   "Coleta 05/12 01:31 BRT — janela 2026-12-05 a 2026-12-11",
+   "  ✓ mantosdofutebol: 92 evento(s)",
+   "  ✓ goal (2º guia): 83 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 68 evento(s)",
    "  ! horário: as fontes discordam em 3 jogo(s) — 05/12 Braga x Arouca: guia 17:00, 2º guia 17:30 → vale 17:00; 05/12 Cruz Azul x Toluca: guia 23:55, 2º guia 00:00 → vale 23:55; 07/12 Sevilla x Málaga: 2º guia 16:00, tabela 17:00 → vale 17:00",
-   "  ✓ ESPN NBA: 24 evento(s)",
+   "  ✓ ESPN NBA: 26 evento(s)",
    "  ✓ ESPN NFL: 14 evento(s)",
-   "  ✓ ESPN tênis: 4 evento(s)",
-   "  ✓ placar: 161 jogo(s) com endereço na ESPN, 24 sem",
+   "  ✓ ESPN tênis: 2 evento(s)",
+   "  ✓ placar: 150 jogo(s) com endereço na ESPN, 17 sem",
    "  ! data: 1 jogo(s) com a data divergente — Cruz Azul x Toluca: a fonte lista em 05/12 23:55; a ESPN, em 06/12 00:00 → vale a ESPN",
-   "TOTAL: 185 eventos → eventos.json",
+   "TOTAL: 167 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -45,13 +44,18 @@
      {
       "cabecalho": "Sexta – 04/12",
       "data": "2026-12-04",
-      "jogos": 20
+      "jogos": 3
+     },
+     {
+      "cabecalho": "Sábado – 05/12",
+      "data": "2026-12-05",
+      "jogos": 56
      }
     ],
     "jogos_sem_cabecalho": 0,
     "jogos_sem_canal": 0,
     "jogos_sem_competicao": 0,
-    "futsal_descartados": 0,
+    "futsal_descartados": 1,
     "linhas_emendadas": [],
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
@@ -81,22 +85,11 @@
     "linhas_de_jogo_nao_lidas": []
    }
   ],
-  "encerrados_mantidos": {
-   "mantos": [
-    "09:55 Al-Khaleej x Al-Ittihad",
-    "12:15 Al-Ahli x Al-Faysaly"
-   ]
-  },
   "goal": {
    "http": 200,
-   "bytes": 627681,
-   "tabelas": 6,
+   "bytes": 576949,
+   "tabelas": 5,
    "dias": [
-    {
-     "titulo": "Jogos de sexta, 4 de dezembro de 2026",
-     "data": "2026-12-04",
-     "jogos": 12
-    },
     {
      "titulo": "Jogos de sábado, 5 de dezembro de 2026",
      "data": "2026-12-05",
@@ -125,7 +118,7 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 73,
+   "nos_dois": 61,
    "so_no_segundo": [
     "12-05 09:15 Al Fayha x Al Fateh [Campeonato Saudita]",
     "12-07 10:45 Pakhtakor Tashkent x Tractor [Champions League da Ásia]",
@@ -156,37 +149,31 @@
    "07/12 Sevilla x Málaga: 2º guia 16:00, tabela 17:00 → vale 17:00"
   ],
   "nba_broadcasts": [
-   "Utah Jazz x Portland Trail Blazers :: KUNP 16 | BLAZERVISION | KJZZ-TV | JAZZ+ | KUNP 16 | BLAZERVISION | KJZZ-TV | JAZZ+",
-   "Philadelphia 76ers x Atlanta Hawks :: PRIME VIDEO | PRIME VIDEO",
-   "San Antonio Spurs x Dallas Mavericks :: PRIME VIDEO | DAZN SAS | PRIME VIDEO | DAZN SAS",
-   "Boston Celtics x Detroit Pistons :: PRIME VIDEO | PRIME VIDEO"
+   "Boston Celtics x Detroit Pistons :: PRIME VIDEO | PRIME VIDEO",
+   "Memphis Grizzlies x Portland Trail Blazers :: PRIME VIDEO | PRIME VIDEO",
+   "Phoenix Suns x Houston Rockets :: ARIZONA'S FAMILY 3TV | SUNS LIVE | ARIZONA'S FAMILY 3TV | SUNS LIVE",
+   "Milwaukee Bucks x Utah Jazz :: KJZZ-TV | JAZZ+ | MYMI | BUCKS APP | KJZZ-TV | JAZZ+ | MYMI | BUCKS APP"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-03": 33,
-    "2026-12-04": 63,
+    "2026-12-04": 61,
     "2026-12-05": 174,
     "2026-12-06": 114,
     "2026-12-07": 27,
     "2026-12-08": 55,
     "2026-12-09": 47,
-    "2026-12-10": 47
+    "2026-12-10": 47,
+    "2026-12-11": 46,
+    "2026-12-12": 1
    },
    "data_divergente": [
     "Cruz Azul x Toluca: a fonte lista em 05/12 23:55; a ESPN, em 06/12 00:00 → vale a ESPN"
    ],
-   "com": 161,
-   "sem": 24,
+   "com": 150,
+   "sem": 17,
    "da_memoria": 0,
    "sem_placar": [
-    "04/12 13:00 Pardubice x Slavia Praga [Campeonato Checo]",
-    "04/12 14:30 Energie Cottbus x Osnarbrück [2.Bundesliga]",
-    "04/12 17:00 Espanha x Venezuela [Amistoso Feminino]",
-    "04/12 17:00 Flamengo x Red Bull Bragantino [Copinha Feminina]",
-    "04/12 18:15 Alemanha x Peru [Amistoso Feminino]",
-    "04/12 20:00 Palmeiras x Atlético-MG [Copa do Brasil Sub-20]",
-    "04/12 21:00 Ferroviária x São Paulo [Copinha Feminina]",
     "05/12 03:00 Japão x Brasil [Amistoso Feminino]",
     "05/12 10:00 Palmeiras x Red Bull Bragantino [Paulistão Sub-17]",
     "05/12 12:00 Suécia x Escócia [Playoffs das Eliminatórias da Copa do Mundo Feminina 2027]",
