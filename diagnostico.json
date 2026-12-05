@@ -22,9 +22,10 @@
    "WTA": 2
   },
   "log": [
-   "Coleta 05/12 01:31 BRT — janela 2026-12-05 a 2026-12-11",
-   "  ✓ mantosdofutebol: 92 evento(s)",
+   "Coleta 05/12 11:32 BRT — janela 2026-12-05 a 2026-12-11",
+   "  ✓ mantosdofutebol: 87 evento(s)",
    "  ✓ goal (2º guia): 83 evento(s)",
+   "  ↺ mantos: 2 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 68 evento(s)",
    "  ! horário: as fontes discordam em 3 jogo(s) — 05/12 Braga x Arouca: guia 17:00, 2º guia 17:30 → vale 17:00; 05/12 Cruz Azul x Toluca: guia 23:55, 2º guia 00:00 → vale 23:55; 07/12 Sevilla x Málaga: 2º guia 16:00, tabela 17:00 → vale 17:00",
    "  ✓ ESPN NBA: 26 evento(s)",
@@ -42,14 +43,9 @@
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
     "dias": [
      {
-      "cabecalho": "Sexta – 04/12",
-      "data": "2026-12-04",
-      "jogos": 3
-     },
-     {
       "cabecalho": "Sábado – 05/12",
       "data": "2026-12-05",
-      "jogos": 56
+      "jogos": 54
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -65,11 +61,6 @@
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
      {
-      "cabecalho": "Sábado – 05/12",
-      "data": "2026-12-05",
-      "jogos": 56
-     },
-     {
       "cabecalho": "Domingo – 06/12",
       "data": "2026-12-06",
       "jogos": 33
@@ -78,16 +69,22 @@
     "jogos_sem_cabecalho": 0,
     "jogos_sem_canal": 0,
     "jogos_sem_competicao": 0,
-    "futsal_descartados": 2,
+    "futsal_descartados": 1,
     "linhas_emendadas": [],
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
     "linhas_de_jogo_nao_lidas": []
    }
   ],
+  "encerrados_mantidos": {
+   "mantos": [
+    "03:00 Japão x Brasil",
+    "05:40 Western Sydney Wanderers x Perth Glory"
+   ]
+  },
   "goal": {
    "http": 200,
-   "bytes": 576949,
+   "bytes": 577053,
    "tabelas": 5,
    "dias": [
     {
@@ -158,9 +155,9 @@
   "placar": {
    "lista_geral": {
     "2026-12-04": 61,
-    "2026-12-05": 174,
+    "2026-12-05": 173,
     "2026-12-06": 114,
-    "2026-12-07": 27,
+    "2026-12-07": 31,
     "2026-12-08": 55,
     "2026-12-09": 47,
     "2026-12-10": 47,
