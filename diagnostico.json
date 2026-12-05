@@ -22,12 +22,12 @@
    "WTA": 2
   },
   "log": [
-   "Coleta 05/12 11:32 BRT — janela 2026-12-05 a 2026-12-11",
-   "  ✓ mantosdofutebol: 87 evento(s)",
+   "Coleta 05/12 19:24 BRT — janela 2026-12-05 a 2026-12-11",
+   "  ✓ mantosdofutebol: 82 evento(s)",
    "  ✓ goal (2º guia): 83 evento(s)",
-   "  ↺ mantos: 2 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
+   "  ↺ mantos: 7 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 68 evento(s)",
-   "  ! horário: as fontes discordam em 3 jogo(s) — 05/12 Braga x Arouca: guia 17:00, 2º guia 17:30 → vale 17:00; 05/12 Cruz Azul x Toluca: guia 23:55, 2º guia 00:00 → vale 23:55; 07/12 Sevilla x Málaga: 2º guia 16:00, tabela 17:00 → vale 17:00",
+   "  ! horário: as fontes discordam em 4 jogo(s) — 05/12 Manchester United x Coventry City: guia 12:00, 2º guia 12:00, tabela 13:35 → vale 12:00; 05/12 Braga x Arouca: guia 17:00, 2º guia 17:30 → vale 17:00; 05/12 Cruz Azul x Toluca: guia 23:55, 2º guia 00:00 → vale 23:55; 07/12 Sevilla x Málaga: 2º guia 16:00, tabela 17:00 → vale 17:00",
    "  ✓ ESPN NBA: 26 evento(s)",
    "  ✓ ESPN NFL: 14 evento(s)",
    "  ✓ ESPN tênis: 2 evento(s)",
@@ -45,7 +45,7 @@
      {
       "cabecalho": "Sábado – 05/12",
       "data": "2026-12-05",
-      "jogos": 54
+      "jogos": 49
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -78,13 +78,18 @@
   ],
   "encerrados_mantidos": {
    "mantos": [
+    "09:00 Kaiserslautern x Greuther Fürth",
+    "09:00 Karlsruher x Holstein Kiel",
+    "09:00 Nürnberg x Bochum",
+    "09:15 Rodina x CSKA",
+    "09:30 Chelsea x Liverpool",
     "03:00 Japão x Brasil",
     "05:40 Western Sydney Wanderers x Perth Glory"
    ]
   },
   "goal": {
    "http": 200,
-   "bytes": 577053,
+   "bytes": 576983,
    "tabelas": 5,
    "dias": [
     {
@@ -138,9 +143,11 @@
    ]
   },
   "horario_guia_x_espn": [
+   "2026-12-05 Manchester United x Coventry City: guia 12:00 x ESPN 13:35",
    "2026-12-07 Sevilla x Málaga: guia 16:00 x ESPN 17:00"
   ],
   "horario_divergente": [
+   "05/12 Manchester United x Coventry City: guia 12:00, 2º guia 12:00, tabela 13:35 → vale 12:00",
    "05/12 Braga x Arouca: guia 17:00, 2º guia 17:30 → vale 17:00",
    "05/12 Cruz Azul x Toluca: guia 23:55, 2º guia 00:00 → vale 23:55",
    "07/12 Sevilla x Málaga: 2º guia 16:00, tabela 17:00 → vale 17:00"
