@@ -22,16 +22,17 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 06/12 10:44 BRT — janela 2026-12-06 a 2026-12-12",
-   "  ✓ mantosdofutebol: 59 evento(s)",
+   "Coleta 06/12 18:58 BRT — janela 2026-12-06 a 2026-12-12",
+   "  ✓ mantosdofutebol: 54 evento(s)",
    "  ✓ goal (2º guia): 46 evento(s)",
+   "  ↺ mantos: 19 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 64 evento(s)",
    "  ! horário: as fontes discordam em 1 jogo(s) — 07/12 Sevilla x Málaga: guia 16:00, 2º guia 16:00, tabela 17:00 → vale 16:00",
    "  ✓ ESPN NBA: 35 evento(s)",
    "  ✓ ESPN NFL: 14 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 143 jogo(s) com endereço na ESPN, 5 sem",
-   "TOTAL: 148 eventos → eventos.json",
+   "  ✓ placar: 147 jogo(s) com endereço na ESPN, 6 sem",
+   "TOTAL: 153 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -43,7 +44,7 @@
      {
       "cabecalho": "Domingo – 06/12",
       "data": "2026-12-06",
-      "jogos": 39
+      "jogos": 20
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -67,6 +68,11 @@
       "cabecalho": "Terça – 08/12",
       "data": "2026-12-08",
       "jogos": 11
+     },
+     {
+      "cabecalho": "Quarta – 09/12",
+      "data": "2026-12-09",
+      "jogos": 14
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -79,9 +85,32 @@
     "linhas_de_jogo_nao_lidas": []
    }
   ],
+  "encerrados_mantidos": {
+   "mantos": [
+    "08:30 Genoa x Torino",
+    "09:00 Burnley x Preston North End",
+    "09:15 Salisbury x Blackpool",
+    "09:30 Darmstadt x Eintracht Braunschweig",
+    "09:30 Wolfsburg x Magdeburg",
+    "09:30 St. Pauli x Heidenheim",
+    "10:00 Osasuna x Elche",
+    "10:00 Midtjylland x Silkeborg",
+    "10:00 Besiktas x Samsunspor",
+    "10:30 Ajax x Utrecht",
+    "11:00 Newcastle x Sunderland",
+    "11:00 Everton x Fulham",
+    "11:00 Lazio x Atalanta",
+    "11:00 Troyes x Lyon",
+    "11:00 Spartak Moscow x Dynamo Moscow",
+    "11:30 Schalke 04 x Borussia Dortmund",
+    "11:30 AFC Flyde x Luton Town",
+    "12:15 Crewe Alexandra x Plymouth Argyle",
+    "12:15 Athletic Bilbao x Real Madrid"
+   ]
+  },
   "goal": {
    "http": 200,
-   "bytes": 439282,
+   "bytes": 439340,
    "tabelas": 4,
    "dias": [
     {
@@ -135,23 +164,24 @@
     "2026-12-05": 172,
     "2026-12-06": 114,
     "2026-12-07": 31,
-    "2026-12-08": 55,
-    "2026-12-09": 47,
+    "2026-12-08": 57,
+    "2026-12-09": 49,
     "2026-12-10": 47,
     "2026-12-11": 46,
     "2026-12-12": 137,
     "2026-12-13": 1
    },
    "data_divergente": [],
-   "com": 143,
-   "sem": 5,
+   "com": 147,
+   "sem": 6,
    "da_memoria": 0,
    "sem_placar": [
     "06/12 13:00 Vojvodina x Novi Pazar [Campeonato Sérvio]",
     "06/12 17:00 Treze x Serra Branca [Copa Paraíba]",
     "07/12 11:00 Itália x Brasil [Copa do Mundo FIFA Sub-17]",
     "07/12 13:00 Espanha x Argentina [Copa do Mundo FIFA Sub-17]",
-    "07/12 15:15 Al Sadd x Air Force SC [Champions League da Ásia]"
+    "07/12 15:15 Al Sadd x Air Force SC [Champions League da Ásia]",
+    "09/12 20:30 Red Bull Bragantino x Ferroviária [Paulistão Feminino]"
    ]
   }
  },
