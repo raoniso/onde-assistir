@@ -22,16 +22,16 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 06/12 01:04 BRT — janela 2026-12-06 a 2026-12-12",
+   "Coleta 06/12 10:44 BRT — janela 2026-12-06 a 2026-12-12",
    "  ✓ mantosdofutebol: 59 evento(s)",
    "  ✓ goal (2º guia): 46 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 64 evento(s)",
    "  ! horário: as fontes discordam em 1 jogo(s) — 07/12 Sevilla x Málaga: guia 16:00, 2º guia 16:00, tabela 17:00 → vale 16:00",
-   "  ✓ ESPN NBA: 34 evento(s)",
+   "  ✓ ESPN NBA: 35 evento(s)",
    "  ✓ ESPN NFL: 14 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 142 jogo(s) com endereço na ESPN, 5 sem",
-   "TOTAL: 147 eventos → eventos.json",
+   "  ✓ placar: 143 jogo(s) com endereço na ESPN, 5 sem",
+   "TOTAL: 148 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -81,7 +81,7 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 439281,
+   "bytes": 439282,
    "tabelas": 4,
    "dias": [
     {
@@ -143,7 +143,7 @@
     "2026-12-13": 1
    },
    "data_divergente": [],
-   "com": 142,
+   "com": 143,
    "sem": 5,
    "da_memoria": 0,
    "sem_placar": [

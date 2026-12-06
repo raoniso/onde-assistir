@@ -1626,50 +1626,6 @@
  },
  {
   "date": "2026-12-08",
-  "t": "02:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "NBA Cup - Semifinals",
-  "match": "Boston Celtics x Atlanta Hawks",
-  "ch": [
-   {
-    "n": "Prime Video",
-    "y": "stream"
-   },
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261208|401937079|v"
- },
- {
-  "date": "2026-12-08",
-  "t": "02:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "NBA Cup - Semifinals",
-  "match": "San Antonio Spurs x TBD",
-  "ch": [
-   {
-    "n": "Prime Video",
-    "y": "stream"
-   },
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261208|401937080|v"
- },
- {
-  "date": "2026-12-08",
   "t": "13:00",
   "sport": "Futebol",
   "g": "M",
@@ -1928,6 +1884,50 @@
   "v": 2,
   "pl": "soccer/eng.2|20261208|401880106|c",
   "espn": "West Ham United x Middlesbrough"
+ },
+ {
+  "date": "2026-12-08",
+  "t": "21:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "NBA Cup - Semifinals",
+  "match": "Boston Celtics x Atlanta Hawks",
+  "ch": [
+   {
+    "n": "Prime Video",
+    "y": "stream"
+   },
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20261208|401937079|v"
+ },
+ {
+  "date": "2026-12-08",
+  "t": "23:30",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "NBA Cup - Semifinals",
+  "match": "San Antonio Spurs x Memphis Grizzlies",
+  "ch": [
+   {
+    "n": "Prime Video",
+    "y": "stream"
+   },
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20261208|401937080|v"
  },
  {
   "date": "2026-12-09",
@@ -2234,6 +2234,24 @@
   ],
   "v": 1,
   "pl": "basketball/nba|20261210|401937112|v"
+ },
+ {
+  "date": "2026-12-10",
+  "t": "22:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Portland Trail Blazers x Dallas Mavericks",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20261210|401938765|v"
  },
  {
   "date": "2026-12-10",
