@@ -7,9 +7,9 @@
    "Brasileirão Série B": 0,
    "Copa Libertadores": 0,
    "Copa Sul-Americana": 0,
-   "Premier League": 10,
+   "Premier League": 7,
    "La Liga": 11,
-   "Bundesliga": 9,
+   "Bundesliga": 8,
    "Campeonato Italiano": 10,
    "Campeonato Francês": 9,
    "Amistoso": 0,
@@ -19,21 +19,19 @@
   },
   "tenis": {
    "ATP": 0,
-   "WTA": 2
+   "WTA": 0
   },
   "log": [
-   "Coleta 05/12 19:24 BRT — janela 2026-12-05 a 2026-12-11",
-   "  ✓ mantosdofutebol: 82 evento(s)",
-   "  ✓ goal (2º guia): 83 evento(s)",
-   "  ↺ mantos: 7 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 68 evento(s)",
-   "  ! horário: as fontes discordam em 4 jogo(s) — 05/12 Manchester United x Coventry City: guia 12:00, 2º guia 12:00, tabela 13:35 → vale 12:00; 05/12 Braga x Arouca: guia 17:00, 2º guia 17:30 → vale 17:00; 05/12 Cruz Azul x Toluca: guia 23:55, 2º guia 00:00 → vale 23:55; 07/12 Sevilla x Málaga: 2º guia 16:00, tabela 17:00 → vale 17:00",
-   "  ✓ ESPN NBA: 26 evento(s)",
+   "Coleta 06/12 01:04 BRT — janela 2026-12-06 a 2026-12-12",
+   "  ✓ mantosdofutebol: 59 evento(s)",
+   "  ✓ goal (2º guia): 46 evento(s)",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 64 evento(s)",
+   "  ! horário: as fontes discordam em 1 jogo(s) — 07/12 Sevilla x Málaga: guia 16:00, 2º guia 16:00, tabela 17:00 → vale 16:00",
+   "  ✓ ESPN NBA: 34 evento(s)",
    "  ✓ ESPN NFL: 14 evento(s)",
-   "  ✓ ESPN tênis: 2 evento(s)",
-   "  ✓ placar: 150 jogo(s) com endereço na ESPN, 17 sem",
-   "  ! data: 1 jogo(s) com a data divergente — Cruz Azul x Toluca: a fonte lista em 05/12 23:55; a ESPN, em 06/12 00:00 → vale a ESPN",
-   "TOTAL: 167 eventos → eventos.json",
+   "  ✓ ESPN tênis: 0 evento(s)",
+   "  ✓ placar: 142 jogo(s) com endereço na ESPN, 5 sem",
+   "TOTAL: 147 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -43,9 +41,9 @@
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
     "dias": [
      {
-      "cabecalho": "Sábado – 05/12",
-      "data": "2026-12-05",
-      "jogos": 49
+      "cabecalho": "Domingo – 06/12",
+      "data": "2026-12-06",
+      "jogos": 39
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -61,42 +59,31 @@
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
      {
-      "cabecalho": "Domingo – 06/12",
-      "data": "2026-12-06",
-      "jogos": 33
+      "cabecalho": "Segunda – 07/12",
+      "data": "2026-12-07",
+      "jogos": 9
+     },
+     {
+      "cabecalho": "Terça – 08/12",
+      "data": "2026-12-08",
+      "jogos": 11
      }
     ],
     "jogos_sem_cabecalho": 0,
     "jogos_sem_canal": 0,
     "jogos_sem_competicao": 0,
-    "futsal_descartados": 1,
+    "futsal_descartados": 0,
     "linhas_emendadas": [],
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
     "linhas_de_jogo_nao_lidas": []
    }
   ],
-  "encerrados_mantidos": {
-   "mantos": [
-    "09:00 Kaiserslautern x Greuther Fürth",
-    "09:00 Karlsruher x Holstein Kiel",
-    "09:00 Nürnberg x Bochum",
-    "09:15 Rodina x CSKA",
-    "09:30 Chelsea x Liverpool",
-    "03:00 Japão x Brasil",
-    "05:40 Western Sydney Wanderers x Perth Glory"
-   ]
-  },
   "goal": {
    "http": 200,
-   "bytes": 576983,
-   "tabelas": 5,
+   "bytes": 439281,
+   "tabelas": 4,
    "dias": [
-    {
-     "titulo": "Jogos de sábado, 5 de dezembro de 2026",
-     "data": "2026-12-05",
-     "jogos": 37
-    },
     {
      "titulo": "Jogos de domingo, 6 de dezembro de 2026",
      "data": "2026-12-06",
@@ -120,80 +107,50 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 61,
+   "nos_dois": 41,
    "so_no_segundo": [
-    "12-05 09:15 Al Fayha x Al Fateh [Campeonato Saudita]",
     "12-07 10:45 Pakhtakor Tashkent x Tractor [Champions League da Ásia]",
-    "12-07 13:00 Al Qadsiah x Al Shamal [Champions League da Ásia]",
     "12-07 13:00 Al Wasl x Al Ittihad [Champions League da Ásia]",
-    "12-07 14:30 Venezia x Sassuolo [Campeonato Italiano]",
-    "12-07 15:15 Al Hilal x Al Ain [Campeonato Saudita]",
     "12-07 15:15 Al Sadd x Air Force SC [Champions League da Ásia]",
     "12-07 15:15 Esteghlal x Neftchi Fargona [Champions League da Ásia]",
-    "12-07 16:00 Sevilla x Málaga [Campeonato Espanhol]",
-    "12-07 16:45 Fiorentina x Cagliari [Campeonato Italiano]",
-    "12-08 13:00 Al Gharafa x Al Nassr [Champions League da Ásia]",
-    "12-08 14:45 Villarreal x Sabah [Champions League]",
-    "12-08 14:45 Viking x Feyenoord [Champions League]",
-    "12-08 15:15 Al Ahli x Shabab Al Ahli [Champions League da Ásia]",
-    "12-08 17:00 Barcelona x Manchester City [Champions League]"
+    "12-08 15:15 Al Ahli x Shabab Al Ahli [Champions League da Ásia]"
    ],
-   "horario_diferente": [
-    "2026-12-05 Cruz Azul x Toluca: principal 23:55 x segundo 00:00"
-   ]
+   "horario_diferente": []
   },
   "horario_guia_x_espn": [
-   "2026-12-05 Manchester United x Coventry City: guia 12:00 x ESPN 13:35",
    "2026-12-07 Sevilla x Málaga: guia 16:00 x ESPN 17:00"
   ],
   "horario_divergente": [
-   "05/12 Manchester United x Coventry City: guia 12:00, 2º guia 12:00, tabela 13:35 → vale 12:00",
-   "05/12 Braga x Arouca: guia 17:00, 2º guia 17:30 → vale 17:00",
-   "05/12 Cruz Azul x Toluca: guia 23:55, 2º guia 00:00 → vale 23:55",
-   "07/12 Sevilla x Málaga: 2º guia 16:00, tabela 17:00 → vale 17:00"
+   "07/12 Sevilla x Málaga: guia 16:00, 2º guia 16:00, tabela 17:00 → vale 16:00"
   ],
   "nba_broadcasts": [
-   "Boston Celtics x Detroit Pistons :: PRIME VIDEO | PRIME VIDEO",
    "Memphis Grizzlies x Portland Trail Blazers :: PRIME VIDEO | PRIME VIDEO",
    "Phoenix Suns x Houston Rockets :: ARIZONA'S FAMILY 3TV | SUNS LIVE | ARIZONA'S FAMILY 3TV | SUNS LIVE",
-   "Milwaukee Bucks x Utah Jazz :: KJZZ-TV | JAZZ+ | MYMI | BUCKS APP | KJZZ-TV | JAZZ+ | MYMI | BUCKS APP"
+   "Milwaukee Bucks x Utah Jazz :: KJZZ-TV | JAZZ+ | MYMI | BUCKS APP | KJZZ-TV | JAZZ+ | MYMI | BUCKS APP",
+   "Orlando Magic x Cleveland Cavaliers :: DAZN CLE | DAZN CLE"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-04": 61,
-    "2026-12-05": 173,
+    "2026-12-05": 172,
     "2026-12-06": 114,
     "2026-12-07": 31,
     "2026-12-08": 55,
     "2026-12-09": 47,
     "2026-12-10": 47,
     "2026-12-11": 46,
-    "2026-12-12": 1
+    "2026-12-12": 137,
+    "2026-12-13": 1
    },
-   "data_divergente": [
-    "Cruz Azul x Toluca: a fonte lista em 05/12 23:55; a ESPN, em 06/12 00:00 → vale a ESPN"
-   ],
-   "com": 150,
-   "sem": 17,
+   "data_divergente": [],
+   "com": 142,
+   "sem": 5,
    "da_memoria": 0,
    "sem_placar": [
-    "05/12 03:00 Japão x Brasil [Amistoso Feminino]",
-    "05/12 10:00 Palmeiras x Red Bull Bragantino [Paulistão Sub-17]",
-    "05/12 12:00 Suécia x Escócia [Playoffs das Eliminatórias da Copa do Mundo Feminina 2027]",
-    "05/12 12:30 Nacional da Madeira x Benfica [Liga Portugal]",
-    "05/12 14:00 Sparta Praga x Mladá [Campeonato Checo]",
-    "05/12 14:00 Papua-Nova Guiné x Gana [Playoffs das Eliminatórias da Copa do Mundo Feminina 2027]",
-    "05/12 14:00 Taipé Chinês x Equador [Playoffs das Eliminatórias da Copa do Mundo Feminina 2027]",
-    "05/12 14:00 África do Sul x Uzbequistão [Playoffs das Eliminatórias da Copa do Mundo Feminina 2027]",
-    "05/12 14:30 Inglaterra x Ucrânia [Playoffs das Eliminatórias da Copa do Mundo Feminina 2027]",
-    "05/12 15:00 Internacional x Vasco da Gama [Copinha Feminina]",
-    "05/12 16:30 Zürich x Lugano [Liga Suíça]",
-    "05/12 16:30 Atenas x Colon-URU [2° Divisão Uruguaio]",
-    "05/12 18:00 Icasa x Vila Real [Taça Fares Lopes]",
-    "05/12 19:00 Fluminense x Corinthians [Copinha Feminina]",
     "06/12 13:00 Vojvodina x Novi Pazar [Campeonato Sérvio]",
     "06/12 17:00 Treze x Serra Branca [Copa Paraíba]",
+    "07/12 11:00 Itália x Brasil [Copa do Mundo FIFA Sub-17]",
+    "07/12 13:00 Espanha x Argentina [Copa do Mundo FIFA Sub-17]",
     "07/12 15:15 Al Sadd x Air Force SC [Champions League da Ásia]"
    ]
   }
