@@ -18,20 +18,20 @@
    "Eliminatórias da Euro": 0
   },
   "tenis": {
-   "ATP": 0,
+   "ATP": 4,
    "WTA": 0
   },
   "log": [
-   "Coleta 07/12 00:38 BRT — janela 2026-12-07 a 2026-12-13",
+   "Coleta 07/12 12:49 BRT — janela 2026-12-07 a 2026-12-13",
    "  ✓ mantosdofutebol: 34 evento(s)",
-   "  ✓ goal (2º guia): 21 evento(s)",
+   "  ✓ goal (2º guia): 33 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 66 evento(s)",
    "  ! horário: as fontes discordam em 1 jogo(s) — 07/12 Sevilla x Málaga: guia 16:00, 2º guia 16:00, tabela 17:00 → vale 16:00",
    "  ✓ ESPN NBA: 34 evento(s)",
    "  ✓ ESPN NFL: 15 evento(s)",
-   "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 129 jogo(s) com endereço na ESPN, 4 sem",
-   "TOTAL: 133 eventos → eventos.json",
+   "  ✓ ESPN tênis: 4 evento(s)",
+   "  ✓ placar: 133 jogo(s) com endereço na ESPN, 4 sem",
+   "TOTAL: 137 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -86,8 +86,8 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 342475,
-   "tabelas": 3,
+   "bytes": 394236,
+   "tabelas": 4,
    "dias": [
     {
      "titulo": "Jogos de segunda, 7 de dezembro de 2026",
@@ -98,6 +98,11 @@
      "titulo": "Jogos de terça, 8 de dezembro de 2026",
      "data": "2026-12-08",
      "jogos": 12
+    },
+    {
+     "titulo": "Jogos de quarta, 9 de dezembro de 2026",
+     "data": "2026-12-09",
+     "jogos": 12
     }
    ],
    "linhas_nao_lidas": []
@@ -107,7 +112,7 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 16,
+   "nos_dois": 28,
    "so_no_segundo": [
     "12-07 10:45 Pakhtakor Tashkent x Tractor [Champions League da Ásia]",
     "12-07 13:00 Al Wasl x Al Ittihad [Champions League da Ásia]",
@@ -132,17 +137,17 @@
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-06": 113,
+    "2026-12-06": 112,
     "2026-12-07": 31,
     "2026-12-08": 57,
     "2026-12-09": 49,
-    "2026-12-10": 47,
-    "2026-12-11": 46,
-    "2026-12-12": 139,
+    "2026-12-10": 49,
+    "2026-12-11": 48,
+    "2026-12-12": 143,
     "2026-12-13": 120
    },
    "data_divergente": [],
-   "com": 129,
+   "com": 133,
    "sem": 4,
    "da_memoria": 0,
    "sem_placar": [
