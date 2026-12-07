@@ -2,14 +2,14 @@
  "fontes": {
   "espn_tabelas_por_liga": {
    "Champions League": 18,
-   "Copa do Brasil": 1,
+   "Copa do Brasil": 0,
    "Brasileirão Série A": 0,
    "Brasileirão Série B": 0,
    "Copa Libertadores": 0,
    "Copa Sul-Americana": 0,
-   "Premier League": 7,
+   "Premier League": 9,
    "La Liga": 11,
-   "Bundesliga": 8,
+   "Bundesliga": 9,
    "Campeonato Italiano": 10,
    "Campeonato Francês": 9,
    "Amistoso": 0,
@@ -22,17 +22,16 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 06/12 18:58 BRT — janela 2026-12-06 a 2026-12-12",
-   "  ✓ mantosdofutebol: 54 evento(s)",
-   "  ✓ goal (2º guia): 46 evento(s)",
-   "  ↺ mantos: 19 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 64 evento(s)",
+   "Coleta 07/12 00:38 BRT — janela 2026-12-07 a 2026-12-13",
+   "  ✓ mantosdofutebol: 34 evento(s)",
+   "  ✓ goal (2º guia): 21 evento(s)",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 66 evento(s)",
    "  ! horário: as fontes discordam em 1 jogo(s) — 07/12 Sevilla x Málaga: guia 16:00, 2º guia 16:00, tabela 17:00 → vale 16:00",
-   "  ✓ ESPN NBA: 35 evento(s)",
-   "  ✓ ESPN NFL: 14 evento(s)",
+   "  ✓ ESPN NBA: 34 evento(s)",
+   "  ✓ ESPN NFL: 15 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 147 jogo(s) com endereço na ESPN, 6 sem",
-   "TOTAL: 153 eventos → eventos.json",
+   "  ✓ placar: 129 jogo(s) com endereço na ESPN, 4 sem",
+   "TOTAL: 133 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -42,15 +41,15 @@
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
     "dias": [
      {
-      "cabecalho": "Domingo – 06/12",
-      "data": "2026-12-06",
-      "jogos": 20
+      "cabecalho": "Segunda – 07/12",
+      "data": "2026-12-07",
+      "jogos": 9
      }
     ],
     "jogos_sem_cabecalho": 0,
     "jogos_sem_canal": 0,
     "jogos_sem_competicao": 0,
-    "futsal_descartados": 1,
+    "futsal_descartados": 0,
     "linhas_emendadas": [],
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
@@ -85,39 +84,11 @@
     "linhas_de_jogo_nao_lidas": []
    }
   ],
-  "encerrados_mantidos": {
-   "mantos": [
-    "08:30 Genoa x Torino",
-    "09:00 Burnley x Preston North End",
-    "09:15 Salisbury x Blackpool",
-    "09:30 Darmstadt x Eintracht Braunschweig",
-    "09:30 Wolfsburg x Magdeburg",
-    "09:30 St. Pauli x Heidenheim",
-    "10:00 Osasuna x Elche",
-    "10:00 Midtjylland x Silkeborg",
-    "10:00 Besiktas x Samsunspor",
-    "10:30 Ajax x Utrecht",
-    "11:00 Newcastle x Sunderland",
-    "11:00 Everton x Fulham",
-    "11:00 Lazio x Atalanta",
-    "11:00 Troyes x Lyon",
-    "11:00 Spartak Moscow x Dynamo Moscow",
-    "11:30 Schalke 04 x Borussia Dortmund",
-    "11:30 AFC Flyde x Luton Town",
-    "12:15 Crewe Alexandra x Plymouth Argyle",
-    "12:15 Athletic Bilbao x Real Madrid"
-   ]
-  },
   "goal": {
    "http": 200,
-   "bytes": 439340,
-   "tabelas": 4,
+   "bytes": 342475,
+   "tabelas": 3,
    "dias": [
-    {
-     "titulo": "Jogos de domingo, 6 de dezembro de 2026",
-     "data": "2026-12-06",
-     "jogos": 25
-    },
     {
      "titulo": "Jogos de segunda, 7 de dezembro de 2026",
      "data": "2026-12-07",
@@ -136,7 +107,7 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 41,
+   "nos_dois": 16,
    "so_no_segundo": [
     "12-07 10:45 Pakhtakor Tashkent x Tractor [Champions League da Ásia]",
     "12-07 13:00 Al Wasl x Al Ittihad [Champions League da Ásia]",
@@ -153,31 +124,28 @@
    "07/12 Sevilla x Málaga: guia 16:00, 2º guia 16:00, tabela 17:00 → vale 16:00"
   ],
   "nba_broadcasts": [
-   "Memphis Grizzlies x Portland Trail Blazers :: PRIME VIDEO | PRIME VIDEO",
-   "Phoenix Suns x Houston Rockets :: ARIZONA'S FAMILY 3TV | SUNS LIVE | ARIZONA'S FAMILY 3TV | SUNS LIVE",
-   "Milwaukee Bucks x Utah Jazz :: KJZZ-TV | JAZZ+ | MYMI | BUCKS APP | KJZZ-TV | JAZZ+ | MYMI | BUCKS APP",
-   "Orlando Magic x Cleveland Cavaliers :: DAZN CLE | DAZN CLE"
+   "Miami Heat x Indiana Pacers :: NBCSN | PEACOCK | DAZN IND | NBCSN | PEACOCK | DAZN IND",
+   "Charlotte Hornets x Toronto Raptors :: NBA LEAGUE PASS",
+   "Brooklyn Nets x Chicago Bulls :: DAZN (YES) | DAZN (YES)",
+   "Golden State Warriors x New Orleans Pelicans :: GCSEN | PELICANS.COM | GCSEN | PELICANS.COM"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-05": 172,
-    "2026-12-06": 114,
+    "2026-12-06": 113,
     "2026-12-07": 31,
     "2026-12-08": 57,
     "2026-12-09": 49,
     "2026-12-10": 47,
     "2026-12-11": 46,
-    "2026-12-12": 137,
-    "2026-12-13": 1
+    "2026-12-12": 139,
+    "2026-12-13": 120
    },
    "data_divergente": [],
-   "com": 147,
-   "sem": 6,
+   "com": 129,
+   "sem": 4,
    "da_memoria": 0,
    "sem_placar": [
-    "06/12 13:00 Vojvodina x Novi Pazar [Campeonato Sérvio]",
-    "06/12 17:00 Treze x Serra Branca [Copa Paraíba]",
     "07/12 11:00 Itália x Brasil [Copa do Mundo FIFA Sub-17]",
     "07/12 13:00 Espanha x Argentina [Copa do Mundo FIFA Sub-17]",
     "07/12 15:15 Al Sadd x Air Force SC [Champions League da Ásia]",
