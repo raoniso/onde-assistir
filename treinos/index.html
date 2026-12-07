@@ -112,6 +112,10 @@ footer{margin-top:28px; font-size:.8rem; color:var(--muted); border-top:1px soli
     return null;
   }
 
+  function altStruct(s){
+    return /(\d{1,2})\s*(?:min|')?\s*(?:forte?s?)\s*[\/\-]\s*(\d{1,2})\s*(?:min|')?\s*(?:fracos?|frac|leves?|trote|solto|lento|suave)/i.exec(s);
+  }
+
   function parseLine(line, A){
     var L=line.trim(); if(!L) return null;
     var low=L.toLowerCase();
@@ -131,10 +135,18 @@ footer{margin-top:28px; font-size:.8rem; color:var(--muted); border-top:1px soli
 
     // fartlek
     if(/fartlek/.test(low)){
+      var fa=altStruct(low);
       var ff=/(\d{1,2})\s*[x×]\s*(\d{1,2})\s*(?:min|')?\s*[\/\-]\s*(\d{1,2})/.exec(low);
-      var ft=/(\d{2,3})\s*(?:min|')(?![a-z])/.exec(low);
-      return {type:'hard', title:L,
-        main:(ff? ff[1]+'× '+ff[2]+'min forte / '+ff[3]+'min leve' : 'Blocos fortes por sensação'+(ft? ' · '+ft[1]+'min total':'')),
+      var rem=(fa? low.replace(fa[0],'') : low);
+      var ftm=/(\d{2,3})\s*(?:min|')(?![a-z])/.exec(rem);
+      var tot=ftm? +ftm[1] : null;
+      var aF=null,bF=null,nC=null;
+      if(ff){ nC=+ff[1]; aF=+ff[2]; bF=+ff[3]; if(!tot) tot=nC*(aF+bF); }
+      else if(fa){ aF=+fa[1]; bF=+fa[2]; if(tot) nC=Math.round(tot/(aF+bF)); }
+      var mainF = aF!==null
+        ? (nC? nC+'× ':'')+aF+'min forte / '+bF+'min leve'+(tot? ' · '+tot+'min total':'')
+        : 'Blocos fortes por sensação'+(tot? ' · '+tot+'min total':'');
+      return {type:'hard', title:L, main:mainF,
         sub:'Forte = ritmo de 5-10K por percepção ('+fmtPace(A.p5k[0])+'–'+fmtPace(A.p10k[1])+' de referência no plano), leve = trote solto. Fartlek é jogo de sensação: varia o estímulo, não trava no relógio. FC só como retrovisor.',
         chip:'Fartlek'};
     }
@@ -197,6 +209,15 @@ footer{margin-top:28px; font-size:.8rem; color:var(--muted); border-top:1px soli
     var dist=km?parseFloat(km[1].replace(',','.')):null;
     var mnC=/(\d{1,3})\s*(?:min|')(?![a-z])/i.exec(L);
     var durMin=(!dist && mnC)? +mnC[1] : null;
+    var fa2=altStruct(low);
+    if(fa2){
+      var totA=(durMin && durMin!==+fa2[1])? durMin : null;
+      var nA=totA? Math.round(totA/((+fa2[1])+(+fa2[2]))) : null;
+      return {type:'hard', title:L,
+        main:(nA? nA+'× ':'')+fa2[1]+'min forte / '+fa2[2]+'min leve'+(totA? ' · '+totA+'min total':''),
+        sub:'Bloco alternado (estilo fartlek): forte = ritmo de 5-10K por percepção ('+fmtPace(A.p5k[0])+'–'+fmtPace(A.p10k[1])+' no plano), leve = trote solto. Repete até fechar o tempo da sessão.',
+        chip:'Alternado'};
+    }
     if(/progressivo/.test(low)){
       return {type:'thr', title:L, main:'Começa '+fmtPace(A.thr+60)+' → termina '+fmtPace(A.thr+5),
         sub:'Progressão contínua: metade final acelerando aos poucos; último km no limiar, não além.', chip:'Progressivo'};
@@ -222,7 +243,13 @@ footer{margin-top:28px; font-size:.8rem; color:var(--muted); border-top:1px soli
     try{ localStorage.setItem('lastW', $('inp').value); }catch(e){}
     var A=anchors();
     var out=$('out'); out.innerHTML='';
-    var lines=$('inp').value.split(/\n|;/);
+    var raw=$('inp').value.split(/\n|;/);
+    var lines=[];
+    for(var i=0;i<raw.length;i++){
+      var cur=raw[i], nxt=raw[i+1]||'';
+      if(/fartlek/i.test(cur) && !altStruct(cur) && altStruct(nxt)){ lines.push(cur.trim()+' — '+nxt.trim()); i++; }
+      else lines.push(cur);
+    }
     var any=false;
     lines.forEach(function(line){
       var s=parseLine(line,A); if(!s) return; any=true;
