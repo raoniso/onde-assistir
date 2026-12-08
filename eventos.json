@@ -777,6 +777,263 @@
  },
  {
   "date": "2026-12-10",
+  "t": "14:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Campeonato Saudita",
+  "detail": "—",
+  "match": "Al Diriyah x Al Fayha",
+  "ch": [
+   {
+    "n": "Canal GOAT",
+    "y": "free"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ksa.1|20261210|401900856|c",
+  "espn": "Al Diriyah x Al Fayha"
+ },
+ {
+  "date": "2026-12-10",
+  "t": "14:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Europa League",
+  "detail": "—",
+  "match": "Hapoel Beer Sheva x Juventus",
+  "ch": [
+   {
+    "n": "CazéTV",
+    "y": "free"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/uefa.europa|20261210|401915499|c",
+  "espn": "Hapoel Be'er x Juventus"
+ },
+ {
+  "date": "2026-12-10",
+  "t": "14:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Europa League",
+  "detail": "—",
+  "match": "Jagiellonia x Crystal Palace",
+  "ch": [
+   {
+    "n": "CazéTV",
+    "y": "free"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/uefa.europa|20261210|401915496|c",
+  "espn": "Jagiellonia Bialystok x Crystal Palace"
+ },
+ {
+  "date": "2026-12-10",
+  "t": "14:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Europa League",
+  "detail": "—",
+  "match": "Olympique de Marseille x Celta de Vigo",
+  "ch": [
+   {
+    "n": "CazéTV",
+    "y": "free"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/uefa.europa|20261210|401915495|c",
+  "espn": "Marseille x Celta Vigo"
+ },
+ {
+  "date": "2026-12-10",
+  "t": "14:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Europa League",
+  "detail": "—",
+  "match": "Omonia Nicosia x Celtic",
+  "ch": [
+   {
+    "n": "CazéTV",
+    "y": "free"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/uefa.europa|20261210|401915498|c",
+  "espn": "Omonia Nicosia x Celtic"
+ },
+ {
+  "date": "2026-12-10",
+  "t": "14:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Conference League",
+  "detail": "—",
+  "match": "Riga x Atalanta",
+  "ch": [
+   {
+    "n": "CazéTV",
+    "y": "free"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/uefa.europa.conf|20261210|401915734|c",
+  "espn": "Riga FC x Atalanta"
+ },
+ {
+  "date": "2026-12-10",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Europa League",
+  "detail": "—",
+  "match": "Milan x Sunderland",
+  "ch": [
+   {
+    "n": "CazéTV",
+    "y": "free"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/uefa.europa|20261210|401915493|c",
+  "espn": "AC Milan x Sunderland"
+ },
+ {
+  "date": "2026-12-10",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Europa League",
+  "detail": "—",
+  "match": "Bournemouth x Viktoria Plzen",
+  "ch": [
+   {
+    "n": "CazéTV",
+    "y": "free"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/uefa.europa|20261210|401915488|c",
+  "espn": "AFC Bournemouth x Viktoria Plzen"
+ },
+ {
+  "date": "2026-12-10",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Europa League",
+  "detail": "—",
+  "match": "Lyon x Union Saint-Gilloise",
+  "ch": [
+   {
+    "n": "CazéTV",
+    "y": "free"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/uefa.europa|20261210|401915485|c",
+  "espn": "Lyon x Union St.-Gilloise"
+ },
+ {
+  "date": "2026-12-10",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Europa League",
+  "detail": "—",
+  "match": "Real Sociedad x Torreense",
+  "ch": [
+   {
+    "n": "CazéTV",
+    "y": "free"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/uefa.europa|20261210|401915490|c",
+  "espn": "Real Sociedad x Torreense"
+ },
+ {
+  "date": "2026-12-10",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Europa League",
+  "detail": "—",
+  "match": "Benfica x Crete",
+  "ch": [
+   {
+    "n": "CazéTV",
+    "y": "free"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/uefa.europa|20261210|401915491|c",
+  "espn": "Benfica x OFI Crete"
+ },
+ {
+  "date": "2026-12-10",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Conference League",
+  "detail": "—",
+  "match": "Brighton x Monaco",
+  "ch": [
+   {
+    "n": "CazéTV",
+    "y": "free"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/uefa.europa.conf|20261210|401915732|c",
+  "espn": "Brighton & Hove Albion x AS Monaco"
+ },
+ {
+  "date": "2026-12-10",
+  "t": "19:00",
+  "sport": "Futebol",
+  "g": "F",
+  "country": "Brasil",
+  "league": "Campeonato Paulista Feminino",
+  "detail": "semifinal",
+  "match": "São Paulo x Palmeiras",
+  "ch": [
+   {
+    "n": "Record News",
+    "y": "free"
+   },
+   {
+    "n": "SporTV",
+    "y": "tv"
+   },
+   {
+    "n": "CazéTV",
+    "y": "free"
+   },
+   {
+    "n": "HBO Max",
+    "y": "stream"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-12-10",
   "t": "21:00",
   "sport": "Basquete",
   "g": "M",
@@ -948,6 +1205,29 @@
  {
   "date": "2026-12-10",
   "t": "23:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Campeonato Mexicano",
+  "detail": "—",
+  "match": "Cruz Azul x Chivas Guadalajara",
+  "ch": [
+   {
+    "n": "SportyNet",
+    "y": "free"
+   },
+   {
+    "n": "SportyNet (YouTube)",
+    "y": "free"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/mex.1|20261210|401938871|c",
+  "espn": "Cruz Azul x Guadalajara"
+ },
+ {
+  "date": "2026-12-10",
+  "t": "23:00",
   "sport": "Basquete",
   "g": "M",
   "country": "EUA/Canadá",
@@ -1037,20 +1317,75 @@
  },
  {
   "date": "2026-12-11",
+  "t": "11:50",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Campeonato Saudita",
+  "detail": "—",
+  "match": "Al Kholood x Al Hilal",
+  "ch": [
+   {
+    "n": "XSports",
+    "y": "free"
+   },
+   {
+    "n": "Canal GOAT",
+    "y": "free"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ksa.1|20261211|401900859|c",
+  "espn": "Al Kholood x Al Hilal"
+ },
+ {
+  "date": "2026-12-11",
+  "t": "14:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Campeonato Saudita",
+  "detail": "—",
+  "match": "Al Ittihad x Al Ahli",
+  "ch": [
+   {
+    "n": "XSports",
+    "y": "free"
+   },
+   {
+    "n": "Canal GOAT",
+    "y": "free"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ksa.1|20261211|401900860|c",
+  "espn": "Al Ittihad x Al Ahli"
+ },
+ {
+  "date": "2026-12-11",
   "t": "16:30",
   "sport": "Futebol",
   "g": "M",
   "country": "Alemanha",
   "league": "Bundesliga",
-  "detail": "Tabela oficial",
-  "match": "Hamburg SV x Schalke 04",
+  "detail": "—",
+  "match": "Hamburgo x Schalke 04",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
+    "n": "SportyNet (YouTube)",
+    "y": "free"
+   },
+   {
+    "n": "SporTV",
     "y": "tv"
+   },
+   {
+    "n": "OneFootball",
+    "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Hamburg SV x Schalke 04",
   "pl": "soccer/ger.1|20261211|401884704|c"
  },
  {
@@ -1060,15 +1395,20 @@
   "g": "M",
   "country": "Itália",
   "league": "Campeonato Italiano",
-  "detail": "Tabela oficial",
+  "detail": "—",
   "match": "Udinese x Frosinone",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
+    "n": "ESPN 4",
     "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Udinese x Frosinone",
   "pl": "soccer/ita.1|20261211|401874775|c"
  },
  {
@@ -1078,15 +1418,16 @@
   "g": "M",
   "country": "Europa (demais)",
   "league": "Campeonato Francês",
-  "detail": "Tabela oficial",
-  "match": "AJ Auxerre x Toulouse",
+  "detail": "—",
+  "match": "Auxerre x Toulouse",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
-    "y": "tv"
+    "n": "CazéTV",
+    "y": "free"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "AJ Auxerre x Toulouse",
   "pl": "soccer/fra.1|20261211|401876375|c"
  },
  {
@@ -1096,16 +1437,40 @@
   "g": "M",
   "country": "Espanha",
   "league": "La Liga",
-  "detail": "Tabela oficial",
+  "detail": "—",
   "match": "Elche x Sevilla",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
+    "n": "CazéTV",
+    "y": "free"
+   }
+  ],
+  "v": 2,
+  "espn": "Elche x Sevilla",
+  "pl": "soccer/esp.1|20261211|401882773|c"
+ },
+ {
+  "date": "2026-12-11",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Inglaterra",
+  "league": "Campeonato Inglês (segunda divisão)",
+  "detail": "—",
+  "match": "Bolton Wanderers x Wrexham",
+  "ch": [
+   {
+    "n": "ESPN",
     "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
    }
   ],
   "v": 1,
-  "pl": "soccer/esp.1|20261211|401882773|c"
+  "pl": "soccer/eng.2|20261211|401880099|c",
+  "espn": "Bolton Wanderers x Wrexham"
  },
  {
   "date": "2026-12-11",

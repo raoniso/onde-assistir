@@ -22,15 +22,15 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 08/12 02:13 BRT — janela 2026-12-08 a 2026-12-14",
+   "Coleta 08/12 13:55 BRT — janela 2026-12-08 a 2026-12-14",
    "  ✓ mantosdofutebol: 27 evento(s)",
-   "  ✓ goal (2º guia): 24 evento(s)",
+   "  ✓ goal (2º guia): 45 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 67 evento(s)",
    "  ✓ ESPN NBA: 40 evento(s)",
    "  ✓ ESPN NFL: 15 evento(s)",
    "  ✓ ESPN tênis: 4 evento(s)",
-   "  ✓ placar: 133 jogo(s) com endereço na ESPN, 3 sem",
-   "TOTAL: 136 eventos → eventos.json",
+   "  ✓ placar: 149 jogo(s) com endereço na ESPN, 4 sem",
+   "TOTAL: 153 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -75,8 +75,8 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 354709,
-   "tabelas": 3,
+   "bytes": 442716,
+   "tabelas": 5,
    "dias": [
     {
      "titulo": "Jogos de terça, 8 de dezembro de 2026",
@@ -87,6 +87,16 @@
      "titulo": "Jogos de quarta, 9 de dezembro de 2026",
      "data": "2026-12-09",
      "jogos": 12
+    },
+    {
+     "titulo": "Jogos de quinta, 10 de dezembro de 2026",
+     "data": "2026-12-10",
+     "jogos": 14
+    },
+    {
+     "titulo": "Jogos de sexta, 11 de dezembro de 2026",
+     "data": "2026-12-11",
+     "jogos": 7
     }
    ],
    "linhas_nao_lidas": []
@@ -98,7 +108,21 @@
   "guias": {
    "nos_dois": 23,
    "so_no_segundo": [
-    "12-08 15:15 Al Ahli x Shabab Al Ahli [Champions League da Ásia]"
+    "12-08 15:15 Al Ahli x Shabab Al Ahli [Champions League da Ásia]",
+    "12-10 14:30 Al Diriyah x Al Fayha [Campeonato Saudita]",
+    "12-10 14:45 Hapoel Beer Sheva x Juventus [Europa League]",
+    "12-10 14:45 Jagiellonia x Crystal Palace [Europa League]",
+    "12-10 14:45 Olympique de Marseille x Celta de Vigo [Europa League]",
+    "12-10 14:45 Omonia Nicosia x Celtic [Europa League]",
+    "12-10 14:45 Riga x Atalanta [Conference League]",
+    "12-10 17:00 Milan x Sunderland [Europa League]",
+    "12-10 17:00 Bournemouth x Viktoria Plzen [Europa League]",
+    "12-10 17:00 Lyon x Union Saint-Gilloise [Europa League]",
+    "12-10 17:00 Real Sociedad x Torreense [Europa League]",
+    "12-10 17:00 Benfica x Crete [Europa League]",
+    "12-10 17:00 Brighton x Monaco [Conference League]",
+    "12-10 19:00 São Paulo x Palmeiras [Campeonato Paulista Feminino]",
+    "12-10 23:00 Cruz Azul x Chivas Guadalajara [Campeonato Mexicano]"
    ],
    "horario_diferente": []
   },
@@ -122,13 +146,14 @@
     "2026-12-14": 16
    },
    "data_divergente": [],
-   "com": 133,
-   "sem": 3,
+   "com": 149,
+   "sem": 4,
    "da_memoria": 0,
    "sem_placar": [
     "08/12 21:00 Ferroviária x Flamengo [Copinha Feminina]",
     "09/12 18:30 Internacional x Fluminense [Copinha Feminina]",
-    "09/12 20:30 Red Bull Bragantino x Ferroviária [Paulistão Feminino]"
+    "09/12 20:30 Red Bull Bragantino x Ferroviária [Paulistão Feminino]",
+    "10/12 19:00 São Paulo x Palmeiras [Campeonato Paulista Feminino]"
    ]
   }
  },
