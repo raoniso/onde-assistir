@@ -22,9 +22,10 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 08/12 13:55 BRT — janela 2026-12-08 a 2026-12-14",
-   "  ✓ mantosdofutebol: 27 evento(s)",
+   "Coleta 08/12 23:47 BRT — janela 2026-12-08 a 2026-12-14",
+   "  ✓ mantosdofutebol: 16 evento(s)",
    "  ✓ goal (2º guia): 45 evento(s)",
+   "  ↺ mantos: 11 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 67 evento(s)",
    "  ✓ ESPN NBA: 40 evento(s)",
    "  ✓ ESPN NFL: 15 evento(s)",
@@ -42,7 +43,12 @@
      {
       "cabecalho": "Terça – 08/12",
       "data": "2026-12-08",
-      "jogos": 12
+      "jogos": 1
+     },
+     {
+      "cabecalho": "Quarta – 09/12",
+      "data": "2026-12-09",
+      "jogos": 15
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -73,9 +79,24 @@
     "linhas_de_jogo_nao_lidas": []
    }
   ],
+  "encerrados_mantidos": {
+   "mantos": [
+    "13:00 Al Gharafa x Al-Nassr",
+    "14:45 Villarreal x Sabah",
+    "14:45 Viking x Feyenoord",
+    "17:00 Aston Villa x PSG",
+    "17:00 Barcelona x Manchester City",
+    "17:00 Manchester United x RB Leipzig",
+    "17:00 AEK Atenas x Galatasaray",
+    "17:00 Roma x Sporting",
+    "17:00 Bayern de Munique x Slavia Praga",
+    "17:00 Napoli x Club Brugge",
+    "17:00 West Ham x Middlesbrough"
+   ]
+  },
   "goal": {
    "http": 200,
-   "bytes": 442716,
+   "bytes": 442825,
    "tabelas": 5,
    "dias": [
     {
@@ -142,7 +163,7 @@
     "2026-12-10": 52,
     "2026-12-11": 48,
     "2026-12-12": 145,
-    "2026-12-13": 120,
+    "2026-12-13": 121,
     "2026-12-14": 16
    },
    "data_divergente": [],
