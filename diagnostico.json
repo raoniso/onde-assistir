@@ -1,14 +1,14 @@
 {
  "fontes": {
   "espn_tabelas_por_liga": {
-   "Champions League": 9,
+   "Champions League": 0,
    "Copa do Brasil": 0,
    "Brasileirão Série A": 0,
    "Brasileirão Série B": 0,
    "Copa Libertadores": 0,
    "Copa Sul-Americana": 0,
    "Premier League": 10,
-   "La Liga": 11,
+   "La Liga": 10,
    "Bundesliga": 9,
    "Campeonato Italiano": 10,
    "Campeonato Francês": 9,
@@ -22,15 +22,15 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 09/12 14:02 BRT — janela 2026-12-09 a 2026-12-15",
+   "Coleta 10/12 03:59 BRT — janela 2026-12-10 a 2026-12-16",
    "  ✓ mantosdofutebol: 37 evento(s)",
-   "  ✓ goal (2º guia): 65 evento(s)",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 58 evento(s)",
-   "  ✓ ESPN NBA: 40 evento(s)",
+   "  ✓ goal (2º guia): 53 evento(s)",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 48 evento(s)",
+   "  ✓ ESPN NBA: 54 evento(s)",
    "  ✓ ESPN NFL: 15 evento(s)",
    "  ✓ ESPN tênis: 4 evento(s)",
-   "  ✓ placar: 151 jogo(s) com endereço na ESPN, 9 sem",
-   "TOTAL: 160 eventos → eventos.json",
+   "  ✓ placar: 155 jogo(s) com endereço na ESPN, 10 sem",
+   "TOTAL: 165 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -40,9 +40,9 @@
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
     "dias": [
      {
-      "cabecalho": "Quarta – 09/12",
-      "data": "2026-12-09",
-      "jogos": 15
+      "cabecalho": "Quinta – 10/12",
+      "data": "2026-12-10",
+      "jogos": 23
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -58,14 +58,9 @@
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
      {
-      "cabecalho": "Quarta – 09/12",
-      "data": "2026-12-09",
-      "jogos": 15
-     },
-     {
-      "cabecalho": "Quinta – 10/12",
-      "data": "2026-12-10",
-      "jogos": 22
+      "cabecalho": "Sexta – 11/12",
+      "data": "2026-12-11",
+      "jogos": 14
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -75,19 +70,22 @@
     "linhas_emendadas": [],
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
-    "linhas_de_jogo_nao_lidas": []
+    "linhas_de_jogo_nao_lidas": [
+     {
+      "linha": "13h30 – Sorteio dos grupos da Copa do Mundo Feminina 2027",
+      "seguintes": [
+       "Canais: Youtube.com/@CazeTV, Youtube.com/@getv, Globo e Sportv",
+       "14h00 – Çorum x Amdespor – Campeonato Turco"
+      ]
+     }
+    ]
    }
   ],
   "goal": {
    "http": 200,
-   "bytes": 512177,
-   "tabelas": 5,
+   "bytes": 460487,
+   "tabelas": 4,
    "dias": [
-    {
-     "titulo": "Jogos de quarta, 9 de dezembro de 2026",
-     "data": "2026-12-09",
-     "jogos": 12
-    },
     {
      "titulo": "Jogos de quinta, 10 de dezembro de 2026",
      "data": "2026-12-10",
@@ -111,23 +109,23 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 25,
+   "nos_dois": 21,
    "so_no_segundo": [
     "12-10 14:45 Omonia Nicosia x Celtic [Europa League]",
-    "12-10 23:00 Cruz Azul x Chivas Guadalajara [Campeonato Mexicano]",
-    "12-11 11:50 Al Kholood x Al Hilal [Campeonato Saudita]",
-    "12-11 14:30 Al Ittihad x Al Ahli [Campeonato Saudita]",
-    "12-11 16:30 Hamburgo x Schalke 04 [Campeonato Alemão]",
-    "12-11 16:45 Udinese x Frosinone [Campeonato Italiano]",
-    "12-11 16:45 Auxerre x Toulouse [Campeonato Francês]",
-    "12-11 17:00 Elche x Sevilla [Campeonato Espanhol]",
-    "12-11 17:00 Bolton Wanderers x Wrexham [Campeonato Inglês (segunda divisão)]",
     "12-12 09:30 Stoke City x West Brom [Campeonato Inglês (segunda divisão)]",
     "12-12 09:40 Neom x Al Taawoun [Campeonato Saudita]",
     "12-12 10:00 Levante x Deportivo Alavés [Campeonato Espanhol]",
     "12-12 11:00 Cagliari x Venezia [Campeonato Italiano]",
     "12-12 11:00 Ferroviária x RB Bragantino [Campeonato Paulista Feminino]",
-    "12-12 11:30 Borussia Dortmund x Augsburg [Campeonato Alemão]"
+    "12-12 11:30 Borussia Dortmund x Augsburg [Campeonato Alemão]",
+    "12-12 11:30 Stuttgart x Union Berlin [Campeonato Alemão]",
+    "12-12 11:30 Colonia x RB Leipzig [Campeonato Alemão]",
+    "12-12 11:30 Paderborn x Elversberg [Campeonato Alemão]",
+    "12-12 12:00 Liverpool x Leeds United [Campeonato Inglês]",
+    "12-12 12:00 Ipswich Town x Newcastle United [Campeonato Inglês]",
+    "12-12 12:00 Fulham x Brentford [Campeonato Inglês]",
+    "12-12 12:15 Villarreal x Rayo Vallecano [Campeonato Espanhol]",
+    "12-12 13:00 Eyupspor x Galatasaray [Campeonato Turco]"
    ],
    "horario_diferente": []
   },
@@ -141,27 +139,28 @@
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-08": 57,
     "2026-12-09": 49,
     "2026-12-10": 52,
     "2026-12-11": 49,
     "2026-12-12": 143,
     "2026-12-13": 122,
     "2026-12-14": 16,
-    "2026-12-15": 24
+    "2026-12-15": 24,
+    "2026-12-16": 48
    },
    "data_divergente": [],
-   "com": 151,
-   "sem": 9,
+   "com": 155,
+   "sem": 10,
    "da_memoria": 0,
    "sem_placar": [
-    "09/12 18:30 Internacional x Fluminense [Copinha Feminina]",
-    "09/12 20:30 Red Bull Bragantino x Ferroviária [Paulistão Feminino]",
     "10/12 10:00 Espanha x Senegal [Copa do Mundo FIFA Sub-17]",
     "10/12 12:00 França x Itália [Copa do Mundo FIFA Sub-17]",
     "10/12 12:00 Petrojet x Pyramids [Campeonato Egípcio]",
     "10/12 15:00 Ghazl El Mahallah x Al Ahly [Campeonato Egípcio]",
     "10/12 19:00 São Paulo x Palmeiras [Paulistão Feminino]",
+    "10/12 23:00 Cruz Azul x Monterrey [Liga MX]",
+    "11/12 14:00 Çorum x Amdespor [Campeonato Turco]",
+    "11/12 14:30 Bayern de Munique x Nürnberg [Bundesliga Feminina]",
     "12/12 11:00 Ferroviária x RB Bragantino [Campeonato Paulista Feminino]",
     "12/12 14:00 A definir x Mamelodi Sundowns [Copa Intercontinental]"
    ]
