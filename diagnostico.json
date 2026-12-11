@@ -18,19 +18,19 @@
    "Eliminatórias da Euro": 0
   },
   "tenis": {
-   "ATP": 8,
+   "ATP": 4,
    "WTA": 0
   },
   "log": [
-   "Coleta 10/12 21:24 BRT — janela 2026-12-10 a 2026-12-16",
-   "  ✓ mantosdofutebol: 80 evento(s)",
-   "  ✓ goal (2º guia): 89 evento(s)",
+   "Coleta 11/12 13:35 BRT — janela 2026-12-11 a 2026-12-17",
+   "  ✓ mantosdofutebol: 57 evento(s)",
+   "  ✓ goal (2º guia): 74 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 48 evento(s)",
-   "  ✓ ESPN NBA: 54 evento(s)",
+   "  ✓ ESPN NBA: 48 evento(s)",
    "  ✓ ESPN NFL: 15 evento(s)",
-   "  ✓ ESPN tênis: 8 evento(s)",
-   "  ✓ placar: 178 jogo(s) com endereço na ESPN, 15 sem",
-   "TOTAL: 193 eventos → eventos.json",
+   "  ✓ ESPN tênis: 4 evento(s)",
+   "  ✓ placar: 150 jogo(s) com endereço na ESPN, 9 sem",
+   "TOTAL: 159 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -40,9 +40,9 @@
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
     "dias": [
      {
-      "cabecalho": "Quinta – 10/12",
-      "data": "2026-12-10",
-      "jogos": 23
+      "cabecalho": "Sexta – 11/12",
+      "data": "2026-12-11",
+      "jogos": 15
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -52,16 +52,19 @@
     "linhas_emendadas": [],
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
-    "linhas_de_jogo_nao_lidas": []
+    "linhas_de_jogo_nao_lidas": [
+     {
+      "linha": "13h30 – Sorteio dos grupos da Copa do Mundo Feminina 2027",
+      "seguintes": [
+       "Canais: Youtube.com/@CazeTV, Youtube.com/@getv, Globo e Sportv",
+       "14h00 – Çorum x Amdespor – Campeonato Turco"
+      ]
+     }
+    ]
    },
    {
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
-     {
-      "cabecalho": "Sexta – 11/12",
-      "data": "2026-12-11",
-      "jogos": 15
-     },
      {
       "cabecalho": "Sábado – 12/12",
       "data": "2026-12-12",
@@ -75,27 +78,14 @@
     "linhas_emendadas": [],
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
-    "linhas_de_jogo_nao_lidas": [
-     {
-      "linha": "13h30 – Sorteio dos grupos da Copa do Mundo Feminina 2027",
-      "seguintes": [
-       "Canais: Youtube.com/@CazeTV, Youtube.com/@getv, Globo e Sportv",
-       "14h00 – Çorum x Amdespor – Campeonato Turco"
-      ]
-     }
-    ]
+    "linhas_de_jogo_nao_lidas": []
    }
   ],
   "goal": {
    "http": 200,
-   "bytes": 610954,
-   "tabelas": 7,
+   "bytes": 551167,
+   "tabelas": 6,
    "dias": [
-    {
-     "titulo": "Jogos de quinta, 10 de dezembro de 2026",
-     "data": "2026-12-10",
-     "jogos": 15
-    },
     {
      "titulo": "Jogos de sexta, 11 de dezembro de 2026",
      "data": "2026-12-11",
@@ -129,9 +119,8 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 53,
+   "nos_dois": 39,
    "so_no_segundo": [
-    "12-10 14:45 Omonia Nicosia x Celtic [Europa League]",
     "12-13 08:30 Lazio x Roma [Campeonato Italiano]",
     "12-13 09:00 Crystal Palace x Manchester City [Campeonato Inglês Feminino]",
     "12-13 10:00 Atlético de Madrid x Valencia [Campeonato Espanhol]",
@@ -145,40 +134,35 @@
     "12-13 12:00 Rangers x Hibernian [Copa da Liga Escocesa]",
     "12-13 12:15 Deportivo A Coruña x Athletic Bilbao [Campeonato Espanhol]",
     "12-13 13:00 Fenerbahçe x Trabzonspor [Campeonato Turco]",
-    "12-13 13:15 Rennes x Monaco [Campeonato Francês]"
+    "12-13 13:15 Rennes x Monaco [Campeonato Francês]",
+    "12-13 13:30 Hoffenheim x Bayern de Munique [Campeonato Alemão]"
    ],
    "horario_diferente": []
   },
   "horario_divergente": [],
   "nba_broadcasts": [
-   "New York Knicks x Charlotte Hornets :: (vazio)",
-   "Chicago Bulls x Orlando Magic :: (vazio)",
-   "Indiana Pacers x Washington Wizards :: MNMT | DAZN IND | MNMT | DAZN IND",
-   "Detroit Pistons x Philadelphia 76ers :: (vazio)"
+   "Denver Nuggets x Golden State Warriors :: (vazio)",
+   "Utah Jazz x Los Angeles Lakers :: SPECTRUM SPORTS NET | SPECTRUM SPORTS NET + | KJZZ-TV | JAZZ+ | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET + | KJZZ-TV | JAZZ+",
+   "Minnesota Timberwolves x Sacramento Kings :: DAZN MIN | DAZN MIN",
+   "Houston Rockets x LA Clippers :: CLIPPERVISION | CLIPPERVISION"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-09": 49,
     "2026-12-10": 52,
-    "2026-12-11": 49,
+    "2026-12-11": 50,
     "2026-12-12": 143,
-    "2026-12-13": 125,
+    "2026-12-13": 126,
     "2026-12-14": 16,
     "2026-12-15": 25,
-    "2026-12-16": 49
+    "2026-12-16": 49,
+    "2026-12-17": 32
    },
    "data_divergente": [],
-   "com": 178,
-   "sem": 15,
+   "com": 150,
+   "sem": 9,
    "da_memoria": 0,
    "sem_placar": [
-    "10/12 10:00 Espanha x Senegal [Copa do Mundo FIFA Sub-17]",
-    "10/12 12:00 França x Itália [Copa do Mundo FIFA Sub-17]",
-    "10/12 12:00 Petrojet x Pyramids [Campeonato Egípcio]",
-    "10/12 15:00 Ghazl El Mahallah x Al Ahly [Campeonato Egípcio]",
-    "10/12 19:00 São Paulo x Palmeiras [Paulistão Feminino]",
-    "10/12 23:00 Cruz Azul x Monterrey [Liga MX]",
     "11/12 14:00 Çorum x Amdespor [Campeonato Turco]",
     "11/12 14:30 Bayern de Munique x Nürnberg [Bundesliga Feminina]",
     "11/12 20:00 Vasco da Gama x Atlético-MG [Supercopa do Brasil Sub-20]",
