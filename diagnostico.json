@@ -7,31 +7,30 @@
    "Brasileirão Série B": 0,
    "Copa Libertadores": 0,
    "Copa Sul-Americana": 0,
-   "Premier League": 10,
+   "Premier League": 11,
    "La Liga": 9,
    "Bundesliga": 9,
    "Campeonato Italiano": 11,
-   "Campeonato Francês": 8,
+   "Campeonato Francês": 3,
    "Amistoso": 0,
    "UEFA Nations League": 0,
    "Eliminatórias Sul-Americanas": 0,
    "Eliminatórias da Euro": 0
   },
   "tenis": {
-   "ATP": 3,
+   "ATP": 1,
    "WTA": 0
   },
   "log": [
-   "Coleta 12/12 22:20 BRT — janela 2026-12-12 a 2026-12-18",
-   "  ✓ mantosdofutebol: 78 evento(s)",
-   "  ✓ goal (2º guia): 67 evento(s)",
-   "  ↺ mantos: 7 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 47 evento(s)",
-   "  ✓ ESPN NBA: 55 evento(s)",
-   "  ✓ ESPN NFL: 15 evento(s)",
-   "  ✓ ESPN tênis: 3 evento(s)",
-   "  ✓ placar: 159 jogo(s) com endereço na ESPN, 11 sem",
-   "TOTAL: 170 eventos → eventos.json",
+   "Coleta 13/12 11:40 BRT — janela 2026-12-13 a 2026-12-19",
+   "  ✓ mantosdofutebol: 65 evento(s)",
+   "  ✓ goal (2º guia): 35 evento(s)",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 43 evento(s)",
+   "  ✓ ESPN NBA: 52 evento(s)",
+   "  ✓ ESPN NFL: 17 evento(s)",
+   "  ✓ ESPN tênis: 1 evento(s)",
+   "  ✓ placar: 141 jogo(s) com endereço na ESPN, 14 sem",
+   "TOTAL: 155 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -39,24 +38,6 @@
   "mantos": [
    {
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
-    "dias": [
-     {
-      "cabecalho": "Sábado – 12/12",
-      "data": "2026-12-12",
-      "jogos": 35
-     }
-    ],
-    "jogos_sem_cabecalho": 0,
-    "jogos_sem_canal": 0,
-    "jogos_sem_competicao": 0,
-    "futsal_descartados": 2,
-    "linhas_emendadas": [],
-    "madrugada_no_dia_seguinte": [],
-    "linhas_com_data_ignoradas": [],
-    "linhas_de_jogo_nao_lidas": []
-   },
-   {
-    "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
      {
       "cabecalho": "Domingo – 13/12",
@@ -72,29 +53,36 @@
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
     "linhas_de_jogo_nao_lidas": []
+   },
+   {
+    "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "dias": [
+     {
+      "cabecalho": "Segunda – 14/12",
+      "data": "2026-12-14",
+      "jogos": 10
+     },
+     {
+      "cabecalho": "Terça – 15/12",
+      "data": "2026-12-15",
+      "jogos": 12
+     }
+    ],
+    "jogos_sem_cabecalho": 0,
+    "jogos_sem_canal": 0,
+    "jogos_sem_competicao": 0,
+    "futsal_descartados": 0,
+    "linhas_emendadas": [],
+    "madrugada_no_dia_seguinte": [],
+    "linhas_com_data_ignoradas": [],
+    "linhas_de_jogo_nao_lidas": []
    }
   ],
-  "encerrados_mantidos": {
-   "mantos": [
-    "08:00 Werder Bremen x Eintracht Frankfurt",
-    "09:00 Hertha Berlin x Darmstadt",
-    "09:00 Eintracht Braunschweig x Karlsruher",
-    "09:00 Holstein Kiel x Hannover 96",
-    "09:30 Stoke City x West Bromwich",
-    "09:40 Neom x Al-Taawoun",
-    "09:45 Chelsea x London City Lionesses"
-   ]
-  },
   "goal": {
    "http": 200,
-   "bytes": 520413,
-   "tabelas": 5,
+   "bytes": 398802,
+   "tabelas": 4,
    "dias": [
-    {
-     "titulo": "Jogos de sábado, 12 de dezembro de 2026",
-     "data": "2026-12-12",
-     "jogos": 32
-    },
     {
      "titulo": "Jogos de domingo, 13 de dezembro de 2026",
      "data": "2026-12-13",
@@ -118,56 +106,48 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 58,
-   "so_no_segundo": [
-    "12-14 14:30 Atalanta x Genoa [Campeonato Italiano]",
-    "12-14 16:45 Juventus x Monza [Campeonato Italiano]",
-    "12-14 17:00 Hull City x Tottenham [Campeonato Inglês]",
-    "12-14 17:00 Espanyol x Celta de Vigo [Campeonato Espanhol]",
-    "12-14 17:15 Benfica x Braga [Campeonato Português]",
-    "12-15 11:50 Al Hazem x Al Qadsiah [Campeonato Saudita]",
-    "12-15 14:30 Al Ahli x Al Ettifaq [Campeonato Saudita]",
-    "12-15 17:00 Bologna x Palermo [Copa Itália]",
-    "12-15 17:00 Manchester City x Bradford City [Copa da Liga Inglesa]"
-   ],
+   "nos_dois": 35,
+   "so_no_segundo": [],
    "horario_diferente": []
   },
   "horario_divergente": [],
   "nba_broadcasts": [
-   "Milwaukee Bucks x Memphis Grizzlies :: NBA TV | MYMI | BUCKS APP | NBA TV | MYMI | BUCKS APP",
-   "Charlotte Hornets x Washington Wizards :: MNMT | MNMT",
-   "Orlando Magic x Philadelphia 76ers :: (vazio)",
-   "Golden State Warriors x Cleveland Cavaliers :: (vazio)"
+   "Atlanta Hawks x Portland Trail Blazers :: KUNP 16 | BLAZERVISION | KUNP 16 | BLAZERVISION",
+   "Boston Celtics x Brooklyn Nets :: DAZN (YES) | DAZN (YES)",
+   "Toronto Raptors x Oklahoma City Thunder :: KSBI | THUNDER APP | KSBI | THUNDER APP",
+   "Detroit Pistons x Indiana Pacers :: DAZN IND | DAZN IND"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-11": 49,
-    "2026-12-12": 144,
+    "2026-12-12": 143,
     "2026-12-13": 126,
     "2026-12-14": 16,
     "2026-12-15": 25,
     "2026-12-16": 50,
     "2026-12-17": 32,
     "2026-12-18": 41,
-    "2026-12-19": 3
+    "2026-12-19": 163
    },
    "data_divergente": [],
-   "com": 159,
-   "sem": 11,
+   "com": 141,
+   "sem": 14,
    "da_memoria": 0,
    "sem_placar": [
-    "12/12 08:00 Werder Bremen x Eintracht Frankfurt [Bundesliga Feminina]",
-    "12/12 11:00 Ferroviária x Red Bull Bragantino [Paulistão Feminino]",
-    "12/12 14:00 Zürich x Grasshoppers [Liga Suíça]",
-    "12/12 14:30 Al-Nassr x Al-Shabab [Liga Saudita]",
-    "12/12 17:00 Ferroviária x Fluminense [Copinha Feminina]",
     "13/12 09:30 Senegal x França [Copa do Mundo FIFA Sub-17]",
     "13/12 12:00 Freiburg x Wolfsburg [Bundesliga Feminina]",
     "13/12 13:00 Espanha x Itália [Copa do Mundo FIFA Sub-17]",
     "13/12 14:00 Slavia Praga x Slovan Liberec [Campeonato Checo]",
     "13/12 16:00 Palmeiras x São Paulo [Paulistão Feminino]",
-    "13/12 17:30 Estados Unidos x Jamaica [Amistoso]"
+    "13/12 17:30 Estados Unidos x Jamaica [Amistoso]",
+    "14/12 12:00 Smouha x Zamalek [Campeonato Egípcio]",
+    "14/12 14:00 Bayer Leverkusen x Colônia [Bundesliga Feminina]",
+    "14/12 15:00 Al Ahly x Asyut Petroleum [Campeonato Egípcio]",
+    "14/12 15:30 Sport Recife x CRB [Copa Maria Bonita]",
+    "15/12 11:50 Al-Hazem x Al-Quadisiya [Liga Saudita]",
+    "15/12 15:00 ABC/União x Juventude-SE [Copa Maria Bonita]",
+    "15/12 20:00 Sampaio Corrêa x Piripiri [Copa Maria Bonita]",
+    "15/12 20:00 Corinthians x Athletico-PR [Supercopa Sub-17]"
    ]
   }
  },

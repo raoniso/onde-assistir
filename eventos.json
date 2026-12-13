@@ -1,1118 +1,5 @@
 [
  {
-  "date": "2026-12-12",
-  "t": "08:00",
-  "sport": "Futebol",
-  "g": "F",
-  "country": "Alemanha",
-  "league": "Bundesliga Feminina",
-  "detail": "—",
-  "match": "Werder Bremen x Eintracht Frankfurt",
-  "ch": [
-   {
-    "n": "DAZN",
-    "y": "stream"
-   }
-  ],
-  "v": 1
- },
- {
-  "date": "2026-12-12",
-  "t": "09:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Alemanha",
-  "league": "2.Bundesliga",
-  "detail": "—",
-  "match": "Hertha Berlin x Darmstadt",
-  "ch": [
-   {
-    "n": "Romario T Voficial (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@RomarioTVoficial"
-   },
-   {
-    "n": "OneFootball",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "soccer/ger.2|20261212|401885029|c",
-  "espn": "Hertha Berlin x SV Darmstadt 98"
- },
- {
-  "date": "2026-12-12",
-  "t": "09:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Alemanha",
-  "league": "2.Bundesliga",
-  "detail": "—",
-  "match": "Eintracht Braunschweig x Karlsruher",
-  "ch": [
-   {
-    "n": "OneFootball",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "soccer/ger.2|20261212|401885023|c",
-  "espn": "TSV Eintracht Braunschweig x Karlsruher SC"
- },
- {
-  "date": "2026-12-12",
-  "t": "09:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Alemanha",
-  "league": "2.Bundesliga",
-  "detail": "—",
-  "match": "Holstein Kiel x Hannover 96",
-  "ch": [
-   {
-    "n": "OneFootball",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "soccer/ger.2|20261212|401885026|c",
-  "espn": "Holstein Kiel x Hannover 96"
- },
- {
-  "date": "2026-12-12",
-  "t": "09:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Inglaterra",
-  "league": "Championship",
-  "detail": "—",
-  "match": "Stoke City x West Bromwich",
-  "ch": [
-   {
-    "n": "ESPN",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "pl": "soccer/eng.2|20261212|401880091|c",
-  "espn": "Stoke City x West Bromwich Albion"
- },
- {
-  "date": "2026-12-12",
-  "t": "09:40",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Mundial",
-  "league": "Liga Saudita",
-  "detail": "—",
-  "match": "Neom x Al-Taawoun",
-  "ch": [
-   {
-    "n": "Canal GOAT (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@canalgoatbr"
-   }
-  ],
-  "v": 2,
-  "pl": "soccer/ksa.1|20261212|401900855|c",
-  "espn": "Neom SC x Al Taawoun"
- },
- {
-  "date": "2026-12-12",
-  "t": "09:45",
-  "sport": "Futebol",
-  "g": "F",
-  "country": "Inglaterra",
-  "league": "Inglês Feminino",
-  "detail": "—",
-  "match": "Chelsea x London City Lionesses",
-  "ch": [
-   {
-    "n": "Canal GOAT (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@canalgoatbr"
-   },
-   {
-    "n": "XSports",
-    "y": "free"
-   }
-  ],
-  "v": 2,
-  "pl": "soccer/eng.w.1|20261212|401902848|c",
-  "espn": "Chelsea x London City Lionesses"
- },
- {
-  "date": "2026-12-12",
-  "t": "10:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Espanha",
-  "league": "La Liga",
-  "detail": "—",
-  "match": "Levante x Alavés",
-  "ch": [
-   {
-    "n": "CazéTV (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@CazeTV"
-   }
-  ],
-  "v": 2,
-  "espn": "Levante x Alavés",
-  "pl": "soccer/esp.1|20261212|401882771|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "11:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Itália",
-  "league": "Campeonato Italiano",
-  "detail": "—",
-  "match": "Cagliari x Venezia",
-  "ch": [
-   {
-    "n": "ESPN 2",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "Cagliari x Venezia",
-  "pl": "soccer/ita.1|20261212|401874820|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "11:00",
-  "sport": "Futebol",
-  "g": "F",
-  "country": "Brasil",
-  "league": "Paulistão Feminino",
-  "detail": "Semifinal-volta",
-  "match": "Ferroviária x Red Bull Bragantino",
-  "ch": [
-   {
-    "n": "CazéTV (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@CazeTV"
-   },
-   {
-    "n": "SporTV",
-    "y": "tv"
-   }
-  ],
-  "v": 2
- },
- {
-  "date": "2026-12-12",
-  "t": "11:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Alemanha",
-  "league": "Bundesliga",
-  "detail": "—",
-  "match": "Borussia Dortmund x Augsburg",
-  "ch": [
-   {
-    "n": "SportyNet (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@SportyNetBrasil"
-   },
-   {
-    "n": "XSports",
-    "y": "free"
-   },
-   {
-    "n": "SportyNet",
-    "y": "free"
-   },
-   {
-    "n": "OneFootball",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "Borussia Dortmund x FC Augsburg",
-  "pl": "soccer/ger.1|20261212|401884709|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "11:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Alemanha",
-  "league": "Bundesliga",
-  "detail": "—",
-  "match": "Colônia x RB Leipzig",
-  "ch": [
-   {
-    "n": "Romario T Voficial (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@RomarioTVoficial"
-   },
-   {
-    "n": "SporTV 4",
-    "y": "tv"
-   },
-   {
-    "n": "OneFootball",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "FC Cologne x RB Leipzig",
-  "pl": "soccer/ger.1|20261212|401884703|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "11:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Alemanha",
-  "league": "Bundesliga",
-  "detail": "—",
-  "match": "Paderborn x Elversberg",
-  "ch": [
-   {
-    "n": "Canal GOAT (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@canalgoatbr"
-   },
-   {
-    "n": "OneFootball",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "SC Paderborn 07 x SV Elversberg",
-  "pl": "soccer/ger.1|20261212|401884701|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "11:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Alemanha",
-  "league": "Bundesliga",
-  "detail": "—",
-  "match": "Stuttgart x Union Berlin",
-  "ch": [
-   {
-    "n": "Canal GOAT (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@canalgoatbr"
-   },
-   {
-    "n": "OneFootball",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "VfB Stuttgart x 1. FC Union Berlin",
-  "pl": "soccer/ger.1|20261212|401884708|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "12:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Inglaterra",
-  "league": "Premier League",
-  "detail": "—",
-  "match": "Ipswich Town x Newcastle",
-  "ch": [
-   {
-    "n": "ESPN Brasil (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@espnbrasil"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "Ipswich Town x Newcastle United",
-  "pl": "soccer/eng.1|20261212|401878744|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "12:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Inglaterra",
-  "league": "Premier League",
-  "detail": "—",
-  "match": "Liverpool x Leeds United",
-  "ch": [
-   {
-    "n": "ESPN",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "Liverpool x Leeds United",
-  "pl": "soccer/eng.1|20261212|401878743|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "12:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Inglaterra",
-  "league": "Premier League",
-  "detail": "—",
-  "match": "Fulham x Brentford",
-  "ch": [
-   {
-    "n": "ESPN 4",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "Fulham x Brentford",
-  "pl": "soccer/eng.1|20261212|401879206|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "12:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Inglaterra",
-  "league": "Championship",
-  "detail": "—",
-  "match": "Charlton x Swansea City",
-  "ch": [
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "soccer/eng.2|20261212|401880097|c",
-  "espn": "Charlton Athletic x Swansea City"
- },
- {
-  "date": "2026-12-12",
-  "t": "12:15",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Espanha",
-  "league": "La Liga",
-  "detail": "—",
-  "match": "Villarreal x Rayo Vallecano",
-  "ch": [
-   {
-    "n": "CazéTV (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@CazeTV"
-   }
-  ],
-  "v": 2,
-  "espn": "Villarreal x Rayo Vallecano",
-  "pl": "soccer/esp.1|20261212|401882767|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "13:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Europa (demais)",
-  "league": "Campeonato Turco",
-  "detail": "—",
-  "match": "Eyüpspor x Galatasaray",
-  "ch": [
-   {
-    "n": "ESPN 3",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "pl": "soccer/tur.1|20261212|401888227|c",
-  "espn": "Eyupspor x Galatasaray"
- },
- {
-  "date": "2026-12-12",
-  "t": "13:15",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Europa (demais)",
-  "league": "Campeonato Francês",
-  "detail": "—",
-  "match": "PSG x Paris FC",
-  "ch": [
-   {
-    "n": "CazéTV (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@CazeTV"
-   }
-  ],
-  "v": 2,
-  "espn": "Paris Saint-Germain x Paris FC",
-  "pl": "soccer/fra.1|20261212|401876370|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "13:15",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Itália",
-  "league": "Serie B Italiana",
-  "detail": "—",
-  "match": "Cesena x Palermo",
-  "ch": [
-   {
-    "n": "SportyNet (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@SportyNetBrasil"
-   },
-   {
-    "n": "SportyNet",
-    "y": "free"
-   }
-  ],
-  "v": 1,
-  "pl": "soccer/ita.2|20261212|401899498|c",
-  "espn": "Cesena x Palermo"
- },
- {
-  "date": "2026-12-12",
-  "t": "14:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Mundial",
-  "league": "Copa Intercontinental FIFA",
-  "detail": "—",
-  "match": "Palmeiras x Mamelodi Sundowns",
-  "ch": [
-   {
-    "n": "CazéTV (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@CazeTV"
-   },
-   {
-    "n": "GE TV (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@getv"
-   },
-   {
-    "n": "Globo",
-    "y": "free"
-   },
-   {
-    "n": "SporTV",
-    "y": "tv"
-   }
-  ],
-  "v": 2,
-  "pl": "soccer/fifa.intercontinental_cup|20261212|401931575|c",
-  "espn": "Palmeiras x Mamelodi Sundowns"
- },
- {
-  "date": "2026-12-12",
-  "t": "14:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Itália",
-  "league": "Campeonato Italiano",
-  "detail": "—",
-  "match": "Lecce x Sassuolo",
-  "ch": [
-   {
-    "n": "ESPN 4",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "Lecce x Sassuolo",
-  "pl": "soccer/ita.1|20261212|401874982|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "14:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Europa (demais)",
-  "league": "Liga Suíça",
-  "detail": "—",
-  "match": "Zürich x Grasshoppers",
-  "ch": [
-   {
-    "n": "Canalgolbrasil (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@canalgolbrasil"
-   }
-  ],
-  "v": 1
- },
- {
-  "date": "2026-12-12",
-  "t": "14:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Inglaterra",
-  "league": "Premier League",
-  "detail": "—",
-  "match": "Manchester City x Chelsea",
-  "ch": [
-   {
-    "n": "ESPN",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "Manchester City x Chelsea",
-  "pl": "soccer/eng.1|20261212|401878742|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "14:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Espanha",
-  "league": "La Liga",
-  "detail": "—",
-  "match": "Málaga x Barcelona",
-  "ch": [
-   {
-    "n": "CazéTV (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@CazeTV"
-   }
-  ],
-  "v": 2,
-  "espn": "Málaga x Barcelona",
-  "pl": "soccer/esp.1|20261212|401882770|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "14:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Alemanha",
-  "league": "Bundesliga",
-  "detail": "—",
-  "match": "Borussia Mönchengladbach x Eintracht Frankfurt",
-  "ch": [
-   {
-    "n": "Jovempanesportes (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@jovempanesportes"
-   },
-   {
-    "n": "OneFootball",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "Borussia Mönchengladbach x Eintracht Frankfurt",
-  "pl": "soccer/ger.1|20261212|401884705|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "14:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Mundial",
-  "league": "Liga Saudita",
-  "detail": "—",
-  "match": "Al-Nassr x Al-Shabab",
-  "ch": [
-   {
-    "n": "Canal GOAT (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@canalgoatbr"
-   },
-   {
-    "n": "Band",
-    "y": "free"
-   }
-  ],
-  "v": 2
- },
- {
-  "date": "2026-12-12",
-  "t": "15:05",
-  "sport": "Tênis",
-  "g": "M",
-  "country": "Mundial",
-  "league": "Next Gen ATP Finals",
-  "detail": "Semifinal",
-  "match": "Martin Landaluce x Rei Sakamoto",
-  "ch": [
-   {
-    "n": "ESPN",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "tennis/atp|20261212|187763|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "16:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Alemanha",
-  "league": "2.Bundesliga",
-  "detail": "—",
-  "match": "Dynamo Dresden x Energie Cottbus",
-  "ch": [
-   {
-    "n": "OneFootball",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "soccer/ger.2|20261212|401885027|c",
-  "espn": "Dynamo Dresden x Energie Cottbus"
- },
- {
-  "date": "2026-12-12",
-  "t": "16:45",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Itália",
-  "league": "Campeonato Italiano",
-  "detail": "—",
-  "match": "Como 1907 x Bologna",
-  "ch": [
-   {
-    "n": "ESPN",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "Como x Bologna",
-  "pl": "soccer/ita.1|20261212|401874821|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "16:45",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Europa (demais)",
-  "league": "Campeonato Francês",
-  "detail": "—",
-  "match": "Nice x RC Lens",
-  "ch": [
-   {
-    "n": "CazéTV (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@CazeTV"
-   }
-  ],
-  "v": 2,
-  "espn": "Nice x Lens",
-  "pl": "soccer/fra.1|20261212|401876371|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "16:45",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Europa (demais)",
-  "league": "Campeonato Francês",
-  "detail": "—",
-  "match": "Le Havre x Le Mans",
-  "ch": [
-   {
-    "n": "CazéTV (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@CazeTV"
-   }
-  ],
-  "v": 2,
-  "espn": "Le Havre AC x Le Mans",
-  "pl": "soccer/fra.1|20261212|401876373|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "16:45",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Europa (demais)",
-  "league": "Campeonato Francês",
-  "detail": "—",
-  "match": "Brest x Troyes",
-  "ch": [
-   {
-    "n": "CazéTV (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@CazeTV"
-   }
-  ],
-  "v": 2,
-  "espn": "Brest x Troyes",
-  "pl": "soccer/fra.1|20261212|401876374|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "16:45",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Europa (demais)",
-  "league": "Campeonato Francês",
-  "detail": "—",
-  "match": "Angers x Strasbourg",
-  "ch": [
-   {
-    "n": "CazéTV (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@CazeTV"
-   }
-  ],
-  "v": 2,
-  "espn": "Angers x Strasbourg",
-  "pl": "soccer/fra.1|20261212|401876376|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "17:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Espanha",
-  "league": "La Liga",
-  "detail": "—",
-  "match": "Real Bétis x Racing Santander",
-  "ch": [
-   {
-    "n": "CazéTV (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@CazeTV"
-   }
-  ],
-  "v": 2,
-  "espn": "Real Betis x Racing Santander",
-  "pl": "soccer/esp.1|20261212|401882775|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "17:00",
-  "sport": "Futebol",
-  "g": "F",
-  "country": "Brasil",
-  "league": "Copinha Feminina",
-  "detail": "FINAL",
-  "match": "Ferroviária x Fluminense",
-  "ch": [
-   {
-    "n": "CazéTV (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@CazeTV"
-   },
-   {
-    "n": "Tv Brasil",
-    "y": "free"
-   },
-   {
-    "n": "Record News",
-    "y": "free"
-   }
-  ],
-  "v": 1
- },
- {
-  "date": "2026-12-12",
-  "t": "17:10",
-  "sport": "Tênis",
-  "g": "M",
-  "country": "Mundial",
-  "league": "Next Gen ATP Finals",
-  "detail": "Semifinal",
-  "match": "Jan Kumstat x Darwin Blanch",
-  "ch": [
-   {
-    "n": "ESPN",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "tennis/atp|20261212|187762|c"
- },
- {
-  "date": "2026-12-12",
-  "t": "17:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Europa (demais)",
-  "league": "Liga Portugal",
-  "detail": "—",
-  "match": "Gil Vicente x Sporting",
-  "ch": [
-   {
-    "n": "ESPN 4",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "pl": "soccer/por.1|20261212|401885372|c",
-  "espn": "Gil Vicente x Sporting CP"
- },
- {
-  "date": "2026-12-12",
-  "t": "18:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "América do Sul",
-  "league": "Campeonato Venezuelano",
-  "detail": "FINAL-volta",
-  "match": "Carabobo x Deportivo Táchira",
-  "ch": [
-   {
-    "n": "Ligafutve (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@ligafutve"
-   }
-  ],
-  "v": 1,
-  "pl": "soccer/ven.1|20261212|401937634|c",
-  "espn": "Carabobo x Deportivo Táchira"
- },
- {
-  "date": "2026-12-12",
-  "t": "19:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "América do Sul",
-  "league": "Campeonato Argentino",
-  "detail": "FINAL",
-  "match": "Rosario Central x River Plate",
-  "ch": [
-   {
-    "n": "ESPN",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "pl": "soccer/arg.1|20261212|401938808|c",
-  "espn": "Rosario Central x River Plate"
- },
- {
-  "date": "2026-12-12",
-  "t": "19:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Milwaukee Bucks x Memphis Grizzlies",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261212|401910090|v"
- },
- {
-  "date": "2026-12-12",
-  "t": "20:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "MLS",
-  "detail": "Semifinal",
-  "match": "NE Revolution x Charlotte FC",
-  "ch": [
-   {
-    "n": "TNT Sports BR (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@TNTSportsBR"
-   },
-   {
-    "n": "Apple TV",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "pl": "soccer/usa.1|20261212|401938766|c",
-  "espn": "New England Revolution x Charlotte FC"
- },
- {
-  "date": "2026-12-12",
-  "t": "21:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Charlotte Hornets x Washington Wizards",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261212|401910091|v"
- },
- {
-  "date": "2026-12-12",
-  "t": "21:30",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Orlando Magic x Philadelphia 76ers",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261212|401910092|v"
- },
- {
-  "date": "2026-12-12",
-  "t": "22:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Golden State Warriors x Cleveland Cavaliers",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261212|401910093|v"
- },
- {
-  "date": "2026-12-12",
-  "t": "22:30",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "New York Knicks x Miami Heat",
-  "ch": [
-   {
-    "n": "ESPN",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   },
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261212|401910094|v"
- },
- {
-  "date": "2026-12-12",
-  "t": "23:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "MLS",
-  "detail": "Semifinal",
-  "match": "Vancouver Whitecaps x St. Louis City",
-  "ch": [
-   {
-    "n": "Apple TV",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "pl": "soccer/usa.1|20261212|401938810|c",
-  "espn": "Vancouver Whitecaps x St. Louis CITY SC"
- },
- {
-  "date": "2026-12-12",
-  "t": "23:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Minnesota Timberwolves x Phoenix Suns",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261212|401910095|v"
- },
- {
-  "date": "2026-12-12",
-  "t": "23:30",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Denver Nuggets x Utah Jazz",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261212|401910096|v"
- },
- {
   "date": "2026-12-13",
   "t": "00:00",
   "sport": "Basquete",
@@ -1667,7 +554,7 @@
    }
   ],
   "v": 1,
-  "pl": "tennis/atp|20261212|187768|c"
+  "pl": "tennis/atp|20261213|187768|c"
  },
  {
   "date": "2026-12-13",
@@ -2489,6 +1376,60 @@
  },
  {
   "date": "2026-12-14",
+  "t": "12:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Campeonato Egípcio",
+  "detail": "—",
+  "match": "Smouha x Zamalek",
+  "ch": [
+   {
+    "n": "LINKALVIVERDE (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@LINKALVIVERDE"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-12-14",
+  "t": "14:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Campeonato Turco",
+  "detail": "—",
+  "match": "Gaziantep x Besiktas",
+  "ch": [
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/tur.1|20261214|401888228|c",
+  "espn": "Gaziantep FK x Besiktas"
+ },
+ {
+  "date": "2026-12-14",
+  "t": "14:00",
+  "sport": "Futebol",
+  "g": "F",
+  "country": "Alemanha",
+  "league": "Bundesliga Feminina",
+  "detail": "—",
+  "match": "Bayer Leverkusen x Colônia",
+  "ch": [
+   {
+    "n": "DAZN",
+    "y": "stream"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-12-14",
   "t": "14:30",
   "sport": "Futebol",
   "g": "M",
@@ -2498,11 +1439,12 @@
   "match": "Atalanta x Genoa",
   "ch": [
    {
-    "n": "SportyNet",
-    "y": "free"
+    "n": "SportyNet (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@SportyNetBrasil"
    },
    {
-    "n": "SportyNet (YouTube)",
+    "n": "SportyNet",
     "y": "free"
    },
    {
@@ -2516,6 +1458,51 @@
  },
  {
   "date": "2026-12-14",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Campeonato Egípcio",
+  "detail": "—",
+  "match": "Al Ahly x Asyut Petroleum",
+  "ch": [
+   {
+    "n": "LINKALVIVERDE (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@LINKALVIVERDE"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-12-14",
+  "t": "15:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Copa Maria Bonita",
+  "detail": "—",
+  "match": "Sport Recife x CRB",
+  "ch": [
+   {
+    "n": "Canal GOAT (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgoatbr"
+   },
+   {
+    "n": "Canalgolbrasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgolbrasil"
+   },
+   {
+    "n": "Globo (Pe)",
+    "y": "free"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-12-14",
   "t": "16:45",
   "sport": "Futebol",
   "g": "M",
@@ -2525,8 +1512,9 @@
   "match": "Juventus x Monza",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    },
    {
     "n": "Disney+",
@@ -2571,8 +1559,9 @@
   "match": "Espanyol x Celta de Vigo",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
   "v": 2,
@@ -2585,7 +1574,7 @@
   "sport": "Futebol",
   "g": "M",
   "country": "Europa (demais)",
-  "league": "Campeonato Português",
+  "league": "Liga Portugal",
   "detail": "—",
   "match": "Benfica x Braga",
   "ch": [
@@ -2598,7 +1587,7 @@
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/por.1|20261214|401885368|c",
   "espn": "Benfica x Braga"
  },
@@ -2832,18 +1821,17 @@
   "sport": "Futebol",
   "g": "M",
   "country": "Mundial",
-  "league": "Campeonato Saudita",
+  "league": "Liga Saudita",
   "detail": "—",
-  "match": "Al Hazem x Al Qadsiah",
+  "match": "Al-Hazem x Al-Quadisiya",
   "ch": [
    {
-    "n": "Canal GOAT",
-    "y": "free"
+    "n": "Canal GOAT (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgoatbr"
    }
   ],
-  "v": 1,
-  "pl": "soccer/ksa.1|20261215|401900851|c",
-  "espn": "Al Hazem x Al Qadsiah"
+  "v": 2
  },
  {
   "date": "2026-12-15",
@@ -2851,18 +1839,79 @@
   "sport": "Futebol",
   "g": "M",
   "country": "Mundial",
-  "league": "Campeonato Saudita",
+  "league": "Liga Saudita",
   "detail": "—",
-  "match": "Al Ahli x Al Ettifaq",
+  "match": "Al-Ahli x Al-Ettifaq",
   "ch": [
    {
-    "n": "Canal GOAT",
-    "y": "free"
+    "n": "Canal GOAT (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgoatbr"
+   }
+  ],
+  "v": 2,
+  "pl": "soccer/ksa.1|20261215|401900854|c",
+  "espn": "Al Ahli x Al Ettifaq"
+ },
+ {
+  "date": "2026-12-15",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "Copa do Rei",
+  "detail": "—",
+  "match": "Zamora x Real Bétis",
+  "ch": [
+   {
+    "n": "ESPN 2",
+    "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
    }
   ],
   "v": 1,
-  "pl": "soccer/ksa.1|20261215|401900854|c",
-  "espn": "Al Ahli x Al Ettifaq"
+  "pl": "soccer/esp.copa_del_rey|20261215|401938071|c",
+  "espn": "Zamora CF x Real Betis"
+ },
+ {
+  "date": "2026-12-15",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "Copa do Rei",
+  "detail": "—",
+  "match": "CE Europa x Málaga",
+  "ch": [
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.copa_del_rey|20261215|401938086|c",
+  "espn": "CE Europa x Málaga"
+ },
+ {
+  "date": "2026-12-15",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Copa Maria Bonita",
+  "detail": "—",
+  "match": "ABC/União x Juventude-SE",
+  "ch": [
+   {
+    "n": "Canalgolbrasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgolbrasil"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2026-12-15",
@@ -2871,19 +1920,20 @@
   "g": "M",
   "country": "Itália",
   "league": "Copa Itália",
-  "detail": "—",
+  "detail": "OF",
   "match": "Bologna x Palermo",
   "ch": [
    {
-    "n": "SportyNet",
-    "y": "free"
+    "n": "SportyNet (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@SportyNetBrasil"
    },
    {
-    "n": "SportyNet (YouTube)",
+    "n": "SportyNet",
     "y": "free"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/ita.coppa_italia|20261215|401912258|c",
   "espn": "Bologna x Palermo"
  },
@@ -2894,8 +1944,31 @@
   "g": "M",
   "country": "Inglaterra",
   "league": "Copa da Liga Inglesa",
-  "detail": "—",
+  "detail": "QF",
   "match": "Manchester City x Bradford City",
+  "ch": [
+   {
+    "n": "ESPN 4",
+    "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 2,
+  "pl": "soccer/eng.league_cup|20261215|401932185|c",
+  "espn": "Manchester City x Bradford City"
+ },
+ {
+  "date": "2026-12-15",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "Copa do Rei",
+  "detail": "—",
+  "match": "Zaragoza x Barcelona",
   "ch": [
    {
     "n": "ESPN",
@@ -2907,8 +1980,81 @@
    }
   ],
   "v": 1,
-  "pl": "soccer/eng.league_cup|20261215|401932185|c",
-  "espn": "Manchester City x Bradford City"
+  "pl": "soccer/esp.copa_del_rey|20261215|401938080|c",
+  "espn": "Real Zaragoza x Barcelona"
+ },
+ {
+  "date": "2026-12-15",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "Copa do Rei",
+  "detail": "—",
+  "match": "Antequera x Villarreal",
+  "ch": [
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.copa_del_rey|20261215|401938087|c",
+  "espn": "Antequera CF x Villarreal"
+ },
+ {
+  "date": "2026-12-15",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "Copa do Rei",
+  "detail": "—",
+  "match": "Cartagena x Sevilla",
+  "ch": [
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.copa_del_rey|20261215|401938072|c",
+  "espn": "FC Cartagena x Sevilla"
+ },
+ {
+  "date": "2026-12-15",
+  "t": "20:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Copa Maria Bonita",
+  "detail": "—",
+  "match": "Sampaio Corrêa x Piripiri",
+  "ch": [
+   {
+    "n": "Canalgolbrasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgolbrasil"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-12-15",
+  "t": "20:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Supercopa Sub-17",
+  "detail": "—",
+  "match": "Corinthians x Athletico-PR",
+  "ch": [
+   {
+    "n": "SporTV",
+    "y": "tv"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2026-12-15",
@@ -3549,5 +2695,419 @@
   ],
   "v": 1,
   "pl": "basketball/nba|20261218|401910144|v"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "09:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Inglaterra",
+  "league": "Premier League",
+  "detail": "Tabela oficial",
+  "match": "Brentford x Newcastle United",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/eng.1|20261219|401879203|c"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "10:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "La Liga",
+  "detail": "Tabela oficial",
+  "match": "Sevilla x Racing Santander",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.1|20261219|401882758|c"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "11:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Itália",
+  "league": "Campeonato Italiano",
+  "detail": "Tabela oficial",
+  "match": "Sassuolo x Parma",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ita.1|20261219|401874973|c"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "11:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Alemanha",
+  "league": "Bundesliga",
+  "detail": "Tabela oficial",
+  "match": "Bayer Leverkusen x Eintracht Frankfurt",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ger.1|20261219|401884698|c"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "11:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Alemanha",
+  "league": "Bundesliga",
+  "detail": "Tabela oficial",
+  "match": "FC Augsburg x SC Paderborn 07",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ger.1|20261219|401884696|c"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "11:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Alemanha",
+  "league": "Bundesliga",
+  "detail": "Tabela oficial",
+  "match": "Mainz x FC Cologne",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ger.1|20261219|401884695|c"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "11:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Alemanha",
+  "league": "Bundesliga",
+  "detail": "Tabela oficial",
+  "match": "SV Elversberg x Hamburg SV",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ger.1|20261219|401884692|c"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "12:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Inglaterra",
+  "league": "Premier League",
+  "detail": "Tabela oficial",
+  "match": "AFC Bournemouth x Coventry City",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/eng.1|20261219|401878740|c"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "12:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Inglaterra",
+  "league": "Premier League",
+  "detail": "Tabela oficial",
+  "match": "Leeds United x Fulham",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/eng.1|20261219|401879201|c"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "12:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Inglaterra",
+  "league": "Premier League",
+  "detail": "Tabela oficial",
+  "match": "Manchester City x Hull City",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/eng.1|20261219|401879199|c"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "12:15",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "La Liga",
+  "detail": "Tabela oficial",
+  "match": "Valencia x Espanyol",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.1|20261219|401882757|c"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "14:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Itália",
+  "league": "Campeonato Italiano",
+  "detail": "Tabela oficial",
+  "match": "AC Milan x Como",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ita.1|20261219|401875044|c"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "14:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Inglaterra",
+  "league": "Premier League",
+  "detail": "Tabela oficial",
+  "match": "Liverpool x Tottenham Hotspur",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/eng.1|20261219|401879200|c"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "14:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "La Liga",
+  "detail": "Tabela oficial",
+  "match": "Osasuna x Villarreal",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.1|20261219|401882760|c"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "14:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Alemanha",
+  "league": "Bundesliga",
+  "detail": "Tabela oficial",
+  "match": "RB Leipzig x Borussia Dortmund",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ger.1|20261219|401884699|c"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "16:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Itália",
+  "league": "Campeonato Italiano",
+  "detail": "Tabela oficial",
+  "match": "AS Roma x Juventus",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ita.1|20261219|401874813|c"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "La Liga",
+  "detail": "Tabela oficial",
+  "match": "Barcelona x Real Sociedad",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.1|20261219|401882762|c"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "19:00",
+  "sport": "Futebol Americano",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NFL",
+  "detail": "—",
+  "match": "Seattle Seahawks x Philadelphia Eagles",
+  "ch": [
+   {
+    "n": "NFL Game Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "football/nfl|20261219|401873125|v"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "20:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Portland Trail Blazers x Charlotte Hornets",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20261219|401910145|v"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "21:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Orlando Magic x Atlanta Hawks",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20261219|401910146|v"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "22:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Chicago Bulls x Dallas Mavericks",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20261219|401910147|v"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "22:20",
+  "sport": "Futebol Americano",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NFL",
+  "detail": "—",
+  "match": "Chicago Bears x Buffalo Bills",
+  "ch": [
+   {
+    "n": "NFL Game Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "football/nfl|20261219|401873126|v"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "23:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Los Angeles Lakers x Denver Nuggets",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20261219|401910148|v"
  }
 ]
