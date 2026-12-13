@@ -18,20 +18,20 @@
    "Eliminatórias da Euro": 0
   },
   "tenis": {
-   "ATP": 2,
+   "ATP": 3,
    "WTA": 0
   },
   "log": [
-   "Coleta 12/12 05:51 BRT — janela 2026-12-12 a 2026-12-18",
-   "  ✓ mantosdofutebol: 56 evento(s)",
+   "Coleta 12/12 22:20 BRT — janela 2026-12-12 a 2026-12-18",
+   "  ✓ mantosdofutebol: 78 evento(s)",
    "  ✓ goal (2º guia): 67 evento(s)",
-   "  ↺ mantosdofutebol: a página não listou 2026-12-12 (lido em 11/12 13:35) — vale a última leitura",
+   "  ↺ mantos: 7 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 47 evento(s)",
    "  ✓ ESPN NBA: 55 evento(s)",
    "  ✓ ESPN NFL: 15 evento(s)",
-   "  ✓ ESPN tênis: 2 evento(s)",
-   "  ✓ placar: 158 jogo(s) com endereço na ESPN, 11 sem",
-   "TOTAL: 169 eventos → eventos.json",
+   "  ✓ ESPN tênis: 3 evento(s)",
+   "  ✓ placar: 159 jogo(s) com endereço na ESPN, 11 sem",
+   "TOTAL: 170 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -41,15 +41,15 @@
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
     "dias": [
      {
-      "cabecalho": "Sexta – 11/12",
-      "data": "2026-12-11",
-      "jogos": 13
+      "cabecalho": "Sábado – 12/12",
+      "data": "2026-12-12",
+      "jogos": 35
      }
     ],
     "jogos_sem_cabecalho": 0,
     "jogos_sem_canal": 0,
     "jogos_sem_competicao": 0,
-    "futsal_descartados": 0,
+    "futsal_descartados": 2,
     "linhas_emendadas": [],
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
@@ -74,9 +74,20 @@
     "linhas_de_jogo_nao_lidas": []
    }
   ],
+  "encerrados_mantidos": {
+   "mantos": [
+    "08:00 Werder Bremen x Eintracht Frankfurt",
+    "09:00 Hertha Berlin x Darmstadt",
+    "09:00 Eintracht Braunschweig x Karlsruher",
+    "09:00 Holstein Kiel x Hannover 96",
+    "09:30 Stoke City x West Bromwich",
+    "09:40 Neom x Al-Taawoun",
+    "09:45 Chelsea x London City Lionesses"
+   ]
+  },
   "goal": {
    "http": 200,
-   "bytes": 520295,
+   "bytes": 520413,
    "tabelas": 5,
    "dias": [
     {
@@ -103,9 +114,7 @@
    "linhas_nao_lidas": []
   },
   "memoria": {
-   "mantos": [
-    "2026-12-12 (lido em 11/12 13:35)"
-   ],
+   "mantos": [],
    "goal": []
   },
   "guias": {
@@ -138,13 +147,13 @@
     "2026-12-13": 126,
     "2026-12-14": 16,
     "2026-12-15": 25,
-    "2026-12-16": 49,
+    "2026-12-16": 50,
     "2026-12-17": 32,
     "2026-12-18": 41,
     "2026-12-19": 3
    },
    "data_divergente": [],
-   "com": 158,
+   "com": 159,
    "sem": 11,
    "da_memoria": 0,
    "sem_placar": [

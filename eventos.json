@@ -659,7 +659,7 @@
  },
  {
   "date": "2026-12-12",
-  "t": "15:00",
+  "t": "15:05",
   "sport": "Tênis",
   "g": "M",
   "country": "Mundial",
@@ -697,28 +697,6 @@
   "v": 1,
   "pl": "soccer/ger.2|20261212|401885027|c",
   "espn": "Dynamo Dresden x Energie Cottbus"
- },
- {
-  "date": "2026-12-12",
-  "t": "16:30",
-  "sport": "Tênis",
-  "g": "M",
-  "country": "Mundial",
-  "league": "Next Gen ATP Finals",
-  "detail": "Semifinal",
-  "match": "Jan Kumstat x Darwin Blanch",
-  "ch": [
-   {
-    "n": "ESPN",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "tennis/atp|20261212|187762|c"
  },
  {
   "date": "2026-12-12",
@@ -871,6 +849,28 @@
  },
  {
   "date": "2026-12-12",
+  "t": "17:10",
+  "sport": "Tênis",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Next Gen ATP Finals",
+  "detail": "Semifinal",
+  "match": "Jan Kumstat x Darwin Blanch",
+  "ch": [
+   {
+    "n": "ESPN",
+    "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "tennis/atp|20261212|187762|c"
+ },
+ {
+  "date": "2026-12-12",
   "t": "17:30",
   "sport": "Futebol",
   "g": "M",
@@ -963,6 +963,11 @@
   "detail": "Semifinal",
   "match": "NE Revolution x Charlotte FC",
   "ch": [
+   {
+    "n": "TNT Sports BR (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@TNTSportsBR"
+   },
    {
     "n": "Apple TV",
     "y": "stream"
@@ -1641,6 +1646,28 @@
   "v": 1,
   "pl": "soccer/nor.1|20261213|401843507|c",
   "espn": "Bodo/Glimt x Sarpsborg FK"
+ },
+ {
+  "date": "2026-12-13",
+  "t": "13:00",
+  "sport": "Tênis",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Next Gen ATP Finals",
+  "detail": "Final",
+  "match": "Martin Landaluce x Darwin Blanch",
+  "ch": [
+   {
+    "n": "ESPN",
+    "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "tennis/atp|20261212|187768|c"
  },
  {
   "date": "2026-12-13",
