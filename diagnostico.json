@@ -7,30 +7,30 @@
    "Brasileirão Série B": 0,
    "Copa Libertadores": 0,
    "Copa Sul-Americana": 0,
-   "Premier League": 11,
-   "La Liga": 9,
+   "Premier League": 10,
+   "La Liga": 10,
    "Bundesliga": 9,
-   "Campeonato Italiano": 11,
-   "Campeonato Francês": 3,
+   "Campeonato Italiano": 12,
+   "Campeonato Francês": 0,
    "Amistoso": 0,
    "UEFA Nations League": 0,
    "Eliminatórias Sul-Americanas": 0,
    "Eliminatórias da Euro": 0
   },
   "tenis": {
-   "ATP": 1,
+   "ATP": 0,
    "WTA": 0
   },
   "log": [
-   "Coleta 13/12 11:40 BRT — janela 2026-12-13 a 2026-12-19",
-   "  ✓ mantosdofutebol: 65 evento(s)",
-   "  ✓ goal (2º guia): 35 evento(s)",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 43 evento(s)",
-   "  ✓ ESPN NBA: 52 evento(s)",
-   "  ✓ ESPN NFL: 17 evento(s)",
-   "  ✓ ESPN tênis: 1 evento(s)",
-   "  ✓ placar: 141 jogo(s) com endereço na ESPN, 14 sem",
-   "TOTAL: 155 eventos → eventos.json",
+   "Coleta 14/12 02:45 BRT — janela 2026-12-14 a 2026-12-20",
+   "  ✓ mantosdofutebol: 22 evento(s)",
+   "  ✓ goal (2º guia): 9 evento(s)",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 41 evento(s)",
+   "  ✓ ESPN NBA: 54 evento(s)",
+   "  ✓ ESPN NFL: 16 evento(s)",
+   "  ✓ ESPN tênis: 0 evento(s)",
+   "  ✓ placar: 121 jogo(s) com endereço na ESPN, 8 sem",
+   "TOTAL: 129 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -40,9 +40,9 @@
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
     "dias": [
      {
-      "cabecalho": "Domingo – 13/12",
-      "data": "2026-12-13",
-      "jogos": 43
+      "cabecalho": "Segunda – 14/12",
+      "data": "2026-12-14",
+      "jogos": 10
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -57,11 +57,6 @@
    {
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
-     {
-      "cabecalho": "Segunda – 14/12",
-      "data": "2026-12-14",
-      "jogos": 10
-     },
      {
       "cabecalho": "Terça – 15/12",
       "data": "2026-12-15",
@@ -80,14 +75,9 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 398802,
-   "tabelas": 4,
+   "bytes": 299775,
+   "tabelas": 3,
    "dias": [
-    {
-     "titulo": "Jogos de domingo, 13 de dezembro de 2026",
-     "data": "2026-12-13",
-     "jogos": 26
-    },
     {
      "titulo": "Jogos de segunda, 14 de dezembro de 2026",
      "data": "2026-12-14",
@@ -106,40 +96,34 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 35,
+   "nos_dois": 9,
    "so_no_segundo": [],
    "horario_diferente": []
   },
   "horario_divergente": [],
   "nba_broadcasts": [
-   "Atlanta Hawks x Portland Trail Blazers :: KUNP 16 | BLAZERVISION | KUNP 16 | BLAZERVISION",
-   "Boston Celtics x Brooklyn Nets :: DAZN (YES) | DAZN (YES)",
-   "Toronto Raptors x Oklahoma City Thunder :: KSBI | THUNDER APP | KSBI | THUNDER APP",
-   "Detroit Pistons x Indiana Pacers :: DAZN IND | DAZN IND"
+   "Toronto Raptors x Charlotte Hornets :: (vazio)",
+   "Brooklyn Nets x Detroit Pistons :: DAZN (YES) | DAZN (YES)",
+   "Philadelphia 76ers x Orlando Magic :: NBCSN | NBCSN",
+   "Washington Wizards x Boston Celtics :: MNMT | MNMT"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-12": 143,
-    "2026-12-13": 126,
+    "2026-12-13": 125,
     "2026-12-14": 16,
     "2026-12-15": 25,
-    "2026-12-16": 50,
-    "2026-12-17": 32,
+    "2026-12-16": 51,
+    "2026-12-17": 33,
     "2026-12-18": 41,
-    "2026-12-19": 163
+    "2026-12-19": 164,
+    "2026-12-20": 93
    },
    "data_divergente": [],
-   "com": 141,
-   "sem": 14,
+   "com": 121,
+   "sem": 8,
    "da_memoria": 0,
    "sem_placar": [
-    "13/12 09:30 Senegal x França [Copa do Mundo FIFA Sub-17]",
-    "13/12 12:00 Freiburg x Wolfsburg [Bundesliga Feminina]",
-    "13/12 13:00 Espanha x Itália [Copa do Mundo FIFA Sub-17]",
-    "13/12 14:00 Slavia Praga x Slovan Liberec [Campeonato Checo]",
-    "13/12 16:00 Palmeiras x São Paulo [Paulistão Feminino]",
-    "13/12 17:30 Estados Unidos x Jamaica [Amistoso]",
     "14/12 12:00 Smouha x Zamalek [Campeonato Egípcio]",
     "14/12 14:00 Bayer Leverkusen x Colônia [Bundesliga Feminina]",
     "14/12 15:00 Al Ahly x Asyut Petroleum [Campeonato Egípcio]",
