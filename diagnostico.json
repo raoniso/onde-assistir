@@ -10,7 +10,7 @@
    "Premier League": 10,
    "La Liga": 10,
    "Bundesliga": 9,
-   "Campeonato Italiano": 12,
+   "Campeonato Italiano": 10,
    "Campeonato Francês": 0,
    "Amistoso": 0,
    "UEFA Nations League": 0,
@@ -22,16 +22,16 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 14/12 23:16 BRT — janela 2026-12-14 a 2026-12-20",
-   "  ✓ mantosdofutebol: 14 evento(s)",
-   "  ✓ goal (2º guia): 26 evento(s)",
-   "  ↺ mantosdofutebol: a página não listou 2026-12-14 (lido em 14/12 02:45) — vale a última leitura",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 41 evento(s)",
-   "  ✓ ESPN NBA: 54 evento(s)",
+   "Coleta 15/12 18:52 BRT — janela 2026-12-15 a 2026-12-21",
+   "  ✓ mantosdofutebol: 69 evento(s)",
+   "  ✓ goal (2º guia): 38 evento(s)",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 39 evento(s)",
+   "  ! horário: as fontes discordam em 1 jogo(s) — 17/12 Al-Hilal x Abha: guia 14:30, 2º guia 13:00 → vale 14:30",
+   "  ✓ ESPN NBA: 53 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 131 jogo(s) com endereço na ESPN, 15 sem",
-   "TOTAL: 146 eventos → eventos.json",
+   "  ✓ placar: 162 jogo(s) com endereço na ESPN, 22 sem",
+   "TOTAL: 184 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -59,15 +59,20 @@
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
      {
-      "cabecalho": "Terça – 15/12",
-      "data": "2026-12-15",
-      "jogos": 12
+      "cabecalho": "Quarta – 16/12",
+      "data": "2026-12-16",
+      "jogos": 27
+     },
+     {
+      "cabecalho": "Quinta – 17/12",
+      "data": "2026-12-17",
+      "jogos": 28
      }
     ],
     "jogos_sem_cabecalho": 0,
     "jogos_sem_canal": 0,
     "jogos_sem_competicao": 0,
-    "futsal_descartados": 0,
+    "futsal_descartados": 1,
     "linhas_emendadas": [],
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
@@ -76,14 +81,9 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 367787,
-   "tabelas": 4,
+   "bytes": 421960,
+   "tabelas": 5,
    "dias": [
-    {
-     "titulo": "Jogos de segunda, 14 de dezembro de 2026",
-     "data": "2026-12-14",
-     "jogos": 5
-    },
     {
      "titulo": "Jogos de terça, 15 de dezembro de 2026",
      "data": "2026-12-15",
@@ -92,77 +92,91 @@
     {
      "titulo": "Jogos de quarta, 16 de dezembro de 2026",
      "data": "2026-12-16",
-     "jogos": 15
+     "jogos": 16
+    },
+    {
+     "titulo": "Jogos de quinta, 17 de dezembro de 2026",
+     "data": "2026-12-17",
+     "jogos": 9
+    },
+    {
+     "titulo": "Jogos de sexta, 18 de dezembro de 2026",
+     "data": "2026-12-18",
+     "jogos": 7
     }
    ],
    "linhas_nao_lidas": []
   },
   "memoria": {
-   "mantos": [
-    "2026-12-14 (lido em 14/12 02:45)"
-   ],
+   "mantos": [],
    "goal": []
   },
   "guias": {
-   "nos_dois": 11,
+   "nos_dois": 28,
    "so_no_segundo": [
-    "12-16 11:45 Al Shabab x Neom [Campeonato Saudita]",
-    "12-16 13:00 PSG x Mamelodi Sundowns [Copa Intercontinental]",
-    "12-16 14:30 Al Fayha x Al Nassr [Campeonato Saudita]",
-    "12-16 17:00 Liverpool x Bournemouth [Copa da Liga Inglesa]",
-    "12-16 17:00 Napoli x Fiorentina [Copa Itália]",
-    "12-16 17:00 Arosa x Atlético de Madrid [Copa do Rei]",
-    "12-16 17:00 Bayern de Munique x Barcelona [Champions League Feminina]",
-    "12-16 17:00 Roma x Real Madrid [Champions League Feminina]",
-    "12-16 17:00 OH Leuven x Chelsea [Champions League Feminina]",
-    "12-16 17:00 Inter de Milão x Arsenal [Champions League Feminina]",
-    "12-16 17:00 Koge x Benfica [Champions League Feminina]",
-    "12-16 17:00 Lyon x Hacken [Champions League Feminina]",
-    "12-16 17:00 Manchester City x Austria Vienna [Champions League Feminina]",
-    "12-16 17:00 PSG x Juventus [Champions League Feminina]",
-    "12-16 17:00 Servette x Paris FC [Champions League Feminina]"
+    "12-16 17:45 Sporting x Atlético CP [Taça de Portugal]",
+    "12-17 16:00 Leiria x Porto [Taça de Portugal]",
+    "12-17 17:45 Benfica x Tondela [Taça de Portugal]",
+    "12-18 11:45 Al Taawoun x Al Faisaly [Campeonato Saudita]",
+    "12-18 14:00 Kasimpasa x Fenerbahçe [Campeonato Turco]",
+    "12-18 14:30 Frosinone x Lazio [Campeonato Italiano]",
+    "12-18 16:30 Bayern de Munique x Werder Bremen [Campeonato Alemão]",
+    "12-18 16:45 Lecce x Internazionale [Campeonato Italiano]",
+    "12-18 17:00 West Bromwich x Sheffield United [Campeonato Inglês (segunda divisão)]",
+    "12-18 23:00 Vancouver Whitecaps x New England Revolution [MLS]"
    ],
-   "horario_diferente": []
+   "horario_diferente": [
+    "2026-12-17 Al-Hilal x Abha: principal 14:30 x segundo 13:00"
+   ]
   },
-  "horario_divergente": [],
+  "horario_divergente": [
+   "17/12 Al-Hilal x Abha: guia 14:30, 2º guia 13:00 → vale 14:30"
+  ],
   "nba_broadcasts": [
-   "Toronto Raptors x Charlotte Hornets :: (vazio)",
-   "Brooklyn Nets x Detroit Pistons :: DAZN (YES) | DAZN (YES)",
-   "Philadelphia 76ers x Orlando Magic :: NBCSN | NBCSN",
-   "Washington Wizards x Boston Celtics :: MNMT | MNMT"
+   "New Orleans Pelicans x Los Angeles Lakers :: NBA TV | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET + | GCSEN | PELICANS.COM | NBA TV | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET + | GCSEN | PELICANS.COM",
+   "San Antonio Spurs x Cleveland Cavaliers :: NBC | NBC",
+   "Denver Nuggets x Portland Trail Blazers :: NBC | NBC",
+   "Washington Wizards x Boston Celtics :: ESPN | MNMT | ESPN | MNMT"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-13": 125,
     "2026-12-14": 16,
     "2026-12-15": 25,
     "2026-12-16": 53,
     "2026-12-17": 33,
-    "2026-12-18": 42,
+    "2026-12-18": 43,
     "2026-12-19": 166,
-    "2026-12-20": 94
+    "2026-12-20": 95,
+    "2026-12-21": 12
    },
    "data_divergente": [],
-   "com": 131,
-   "sem": 15,
+   "com": 162,
+   "sem": 22,
    "da_memoria": 0,
    "sem_placar": [
-    "14/12 12:00 Smouha x Zamalek [Campeonato Egípcio]",
-    "14/12 14:00 Bayer Leverkusen x Colônia [Bundesliga Feminina]",
-    "14/12 15:00 Al Ahly x Asyut Petroleum [Campeonato Egípcio]",
-    "14/12 15:30 Sport Recife x CRB [Copa Maria Bonita]",
     "15/12 11:50 Al-Hazem x Al-Quadisiya [Liga Saudita]",
     "15/12 12:00 El Gouna x Abu Qir Fertilizers [Campeonato Egípcio]",
     "15/12 15:00 Wadi Degla x Ceramica Cleópatra [Campeonato Egípcio]",
     "15/12 15:00 ABC/União x Juventude-SE [Copa Maria Bonita]",
     "15/12 20:00 Sampaio Corrêa x Piripiri [Copa Maria Bonita]",
     "15/12 20:00 Corinthians x Athletico-PR [Supercopa Sub-17]",
-    "16/12 13:00 PSG x Mamelodi Sundowns [Copa Intercontinental]",
-    "16/12 14:30 Al Fayha x Al Nassr [Campeonato Saudita]",
-    "16/12 17:00 Inter de Milão x Arsenal [Champions League Feminina]",
-    "16/12 17:00 Koge x Benfica [Champions League Feminina]",
-    "16/12 17:00 PSG x Juventus [Champions League Feminina]"
+    "16/12 12:00 Arab Contractors x Modern Sport [Campeonato Egípcio]",
+    "16/12 13:00 PSG x Mamelodi Sundowns [Copa Intercontinental da FIFA]",
+    "16/12 14:30 Al-Fayha x Al-Nassr [Liga Saudita]",
+    "16/12 15:00 CRB x Mixto-PB [Copa Maria Bonita]",
+    "16/12 15:00 Al Masry x Ghazl El Mahalla [Campeonato Egípcio]",
+    "16/12 17:00 PSG x Juventus [UEFA Champions League Feminina]",
+    "16/12 17:00 Inter de Milão x Arsenal [UEFA Champions League Feminina]",
+    "16/12 20:30 Palmeiras x Ferroviária [Paulistão Feminino]",
+    "17/12 14:30 Al-Hilal x Abha [Liga Saudita]",
+    "17/12 15:00 Piripiri x Vitória [Copa Maria Bonita]",
+    "17/12 17:00 Granada x Athletic Bilbao [Copa do Rei]",
+    "17/12 17:00 Universitatea Craiova x Copenhagen [UEFA Conference League]",
+    "17/12 17:00 Estrela Vermelha x Trabzonspor [UEFA Conference League]",
+    "17/12 17:00 Inter Escaldes x Aarhus [UEFA Conference League]",
+    "17/12 17:00 Pafos x Hearts [UEFA Conference League]",
+    "17/12 20:00 Ceará x ABC/União [Copa Maria Bonita]"
    ]
   }
  },
