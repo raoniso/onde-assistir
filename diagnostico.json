@@ -22,17 +22,18 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 16/12 22:28 BRT — janela 2026-12-16 a 2026-12-22",
-   "  ✓ mantosdofutebol: 69 evento(s)",
-   "  ✓ goal (2º guia): 56 evento(s)",
+   "Coleta 17/12 05:38 BRT — janela 2026-12-17 a 2026-12-23",
+   "  ✓ mantosdofutebol: 37 evento(s)",
+   "  ✓ goal (2º guia): 39 evento(s)",
+   "  ↺ mantosdofutebol: a página não listou 2026-12-17 (lido em 16/12 22:28) — vale a última leitura",
    "  ✓ ESPN tabelas (futebol, 7 dias): 39 evento(s)",
    "  ! horário: as fontes discordam em 1 jogo(s) — 17/12 Al-Hilal x Abha: guia 14:30, 2º guia 13:00 → vale 14:30",
-   "  ✓ ESPN NBA: 55 evento(s)",
+   "  ✓ ESPN NBA: 54 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 166 jogo(s) com endereço na ESPN, 20 sem",
+   "  ✓ placar: 145 jogo(s) com endereço na ESPN, 12 sem",
    "  ! data: 1 jogo(s) com a data divergente — Almere City x Vitesse: a fonte lista em 18/12 16:00; a ESPN, em 19/12 16:00 → vale a ESPN",
-   "TOTAL: 186 eventos → eventos.json",
+   "TOTAL: 157 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -60,16 +61,6 @@
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
      {
-      "cabecalho": "Quarta – 16/12",
-      "data": "2026-12-16",
-      "jogos": 27
-     },
-     {
-      "cabecalho": "Quinta – 17/12",
-      "data": "2026-12-17",
-      "jogos": 28
-     },
-     {
       "cabecalho": "Sexta – 18/12",
       "data": "2026-12-18",
       "jogos": 14
@@ -78,7 +69,7 @@
     "jogos_sem_cabecalho": 0,
     "jogos_sem_canal": 0,
     "jogos_sem_competicao": 0,
-    "futsal_descartados": 2,
+    "futsal_descartados": 1,
     "linhas_emendadas": [],
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
@@ -87,14 +78,9 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 484323,
-   "tabelas": 5,
+   "bytes": 414546,
+   "tabelas": 4,
    "dias": [
-    {
-     "titulo": "Jogos de quarta, 16 de dezembro de 2026",
-     "data": "2026-12-16",
-     "jogos": 17
-    },
     {
      "titulo": "Jogos de quinta, 17 de dezembro de 2026",
      "data": "2026-12-17",
@@ -114,13 +100,14 @@
    "linhas_nao_lidas": []
   },
   "memoria": {
-   "mantos": [],
+   "mantos": [
+    "2026-12-17 (lido em 16/12 22:28)"
+   ],
    "goal": []
   },
   "guias": {
-   "nos_dois": 29,
+   "nos_dois": 13,
    "so_no_segundo": [
-    "12-16 17:45 Sporting x Atlético CP [Taça de Portugal]",
     "12-17 16:00 Leiria x Porto [Taça de Portugal]",
     "12-17 17:45 Benfica x Tondela [Taça de Portugal]",
     "12-18 11:45 Al Taawoun x Al Faisaly [Campeonato Saudita]",
@@ -134,7 +121,8 @@
     "12-19 11:30 Mainz 05 x Colônia [Campeonato Alemão]",
     "12-19 11:30 Augsburg x Paderborn [Campeonato Alemão]",
     "12-19 12:00 Bournemouth x Coventry City [Campeonato Inglês]",
-    "12-19 12:00 Leeds United x Fulham [Campeonato Inglês]"
+    "12-19 12:00 Leeds United x Fulham [Campeonato Inglês]",
+    "12-19 12:00 Manchester City x Hull City [Campeonato Inglês]"
    ],
    "horario_diferente": [
     "2026-12-17 Al-Hilal x Abha: principal 14:30 x segundo 13:00"
@@ -144,38 +132,30 @@
    "17/12 Al-Hilal x Abha: guia 14:30, 2º guia 13:00 → vale 14:30"
   ],
   "nba_broadcasts": [
-   "Denver Nuggets x Portland Trail Blazers :: NBC | NBC",
-   "Washington Wizards x Boston Celtics :: ESPN | MNMT | ESPN | MNMT",
-   "LA Clippers x Charlotte Hornets :: CLIPPERVISION | CLIPPERVISION",
-   "Phoenix Suns x Detroit Pistons :: SUNS LIVE | ARIZONA'S FAMILY 3TV | SUNS LIVE | ARIZONA'S FAMILY 3TV"
+   "Portland Trail Blazers x Indiana Pacers :: BLAZERVISION | BLAZERVISION",
+   "Dallas Mavericks x Philadelphia 76ers :: NBA TV | KFAA-TV | MAVSTV | NBA TV | KFAA-TV | MAVSTV",
+   "Atlanta Hawks x Denver Nuggets :: (vazio)",
+   "Oklahoma City Thunder x Charlotte Hornets :: KSBI | THUNDER APP | KSBI | THUNDER APP"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-15": 25,
     "2026-12-16": 53,
     "2026-12-17": 33,
     "2026-12-18": 44,
-    "2026-12-19": 166,
-    "2026-12-20": 95,
+    "2026-12-19": 165,
+    "2026-12-20": 96,
     "2026-12-21": 12,
-    "2026-12-22": 12
+    "2026-12-22": 12,
+    "2026-12-23": 11
    },
    "data_divergente": [
     "Almere City x Vitesse: a fonte lista em 18/12 16:00; a ESPN, em 19/12 16:00 → vale a ESPN"
    ],
-   "com": 166,
-   "sem": 20,
+   "com": 145,
+   "sem": 12,
    "da_memoria": 0,
    "sem_placar": [
-    "16/12 12:00 Arab Contractors x Modern Sport [Campeonato Egípcio]",
-    "16/12 13:00 PSG x Mamelodi Sundowns [Copa Intercontinental da FIFA]",
-    "16/12 14:30 Al-Fayha x Al-Nassr [Liga Saudita]",
-    "16/12 15:00 CRB x Mixto-PB [Copa Maria Bonita]",
-    "16/12 15:00 Al Masry x Ghazl El Mahalla [Campeonato Egípcio]",
-    "16/12 17:00 PSG x Juventus [UEFA Champions League Feminina]",
-    "16/12 17:00 Inter de Milão x Arsenal [UEFA Champions League Feminina]",
-    "16/12 20:30 Palmeiras x Ferroviária [Paulistão Feminino]",
     "17/12 14:30 Al-Hilal x Abha [Liga Saudita]",
     "17/12 15:00 Piripiri x Vitória [Copa Maria Bonita]",
     "17/12 17:00 Granada x Athletic Bilbao [Copa do Rei]",
