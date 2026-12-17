@@ -784,7 +784,12 @@
   "match": "Energie Cottbus x Holstein Kiel",
   "ch": [
    {
-    "n": "DAZN",
+    "n": "Jovempanesportes (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@jovempanesportes"
+   },
+   {
+    "n": "OneFootball",
     "y": "stream"
    }
   ],
@@ -803,7 +808,12 @@
   "match": "Nürnberg x Osnabrück",
   "ch": [
    {
-    "n": "DAZN",
+    "n": "Romario T Voficial (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@RomarioTVoficial"
+   },
+   {
+    "n": "OneFootball",
     "y": "stream"
    }
   ],
@@ -1197,13 +1207,117 @@
  },
  {
   "date": "2026-12-19",
+  "t": "03:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "J.League",
+  "detail": "—",
+  "match": "Kashima Antlers x Tokyo Verdy",
+  "ch": [
+   {
+    "n": "Canal Zico10 (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CanalZico10"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/jpn.1|20261219|401877503|c",
+  "espn": "Kashima Antlers x Tokyo Verdy 1969"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "08:00",
+  "sport": "Futebol",
+  "g": "F",
+  "country": "Alemanha",
+  "league": "Bundesliga Feminina",
+  "detail": "—",
+  "match": "Colônia x Stuttgart",
+  "ch": [
+   {
+    "n": "DAZN",
+    "y": "stream"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-12-19",
+  "t": "09:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Alemanha",
+  "league": "2.Bundesliga",
+  "detail": "—",
+  "match": "Wolfsburg x Arminia Bielefeld",
+  "ch": [
+   {
+    "n": "Jovempanesportes (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@jovempanesportes"
+   },
+   {
+    "n": "OneFootball",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ger.2|20261219|401885020|c",
+  "espn": "VfL Wolfsburg x Arminia Bielefeld"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "09:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Alemanha",
+  "league": "2.Bundesliga",
+  "detail": "—",
+  "match": "St. Pauli x Hertha Berlin",
+  "ch": [
+   {
+    "n": "Romario T Voficial (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@RomarioTVoficial"
+   },
+   {
+    "n": "OneFootball",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ger.2|20261219|401885019|c",
+  "espn": "St. Pauli x Hertha Berlin"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "09:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Alemanha",
+  "league": "2.Bundesliga",
+  "detail": "—",
+  "match": "Karlsruher x Dynamo Dresden",
+  "ch": [
+   {
+    "n": "OneFootball",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ger.2|20261219|401885013|c",
+  "espn": "Karlsruher SC x Dynamo Dresden"
+ },
+ {
+  "date": "2026-12-19",
   "t": "09:30",
   "sport": "Futebol",
   "g": "M",
   "country": "Inglaterra",
   "league": "Premier League",
   "detail": "—",
-  "match": "Brentford x Newcastle United",
+  "match": "Brentford x Newcastle",
   "ch": [
    {
     "n": "ESPN",
@@ -1224,9 +1338,9 @@
   "sport": "Futebol",
   "g": "M",
   "country": "Inglaterra",
-  "league": "Campeonato Inglês (segunda divisão)",
+  "league": "Championship",
   "detail": "—",
-  "match": "Birmingham x West Ham",
+  "match": "Birmingham City x West Ham",
   "ch": [
    {
     "n": "ESPN 4",
@@ -1237,7 +1351,7 @@
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/eng.2|20261219|401880088|c",
   "espn": "Birmingham City x West Ham United"
  },
@@ -1247,16 +1361,21 @@
   "sport": "Futebol",
   "g": "F",
   "country": "Inglaterra",
-  "league": "Campeonato Inglês Feminino",
+  "league": "Inglês Feminino",
   "detail": "—",
-  "match": "Aston Villa x London City Lionesses",
+  "match": "Aston Villa x London City Lioneses",
   "ch": [
+   {
+    "n": "Canal GOAT (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgoatbr"
+   },
    {
     "n": "XSports",
     "y": "free"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/eng.w.1|20261219|401902841|c",
   "espn": "Aston Villa x London City Lionesses"
  },
@@ -1271,8 +1390,9 @@
   "match": "Sevilla x Racing Santander",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
   "v": 2,
@@ -1306,37 +1426,19 @@
   "country": "Alemanha",
   "league": "Bundesliga",
   "detail": "—",
-  "match": "Elversberg x Hamburgo",
-  "ch": [
-   {
-    "n": "OneFootball",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "SV Elversberg x Hamburg SV",
-  "pl": "soccer/ger.1|20261219|401884692|c"
- },
- {
-  "date": "2026-12-19",
-  "t": "11:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Alemanha",
-  "league": "Bundesliga",
-  "detail": "—",
   "match": "Bayer Leverkusen x Eintracht Frankfurt",
   "ch": [
+   {
+    "n": "SportyNet (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@SportyNetBrasil"
+   },
    {
     "n": "SporTV",
     "y": "tv"
    },
    {
     "n": "SportyNet",
-    "y": "free"
-   },
-   {
-    "n": "SportyNet (YouTube)",
     "y": "free"
    },
    {
@@ -1366,6 +1468,25 @@
   "v": 2,
   "espn": "Mainz x FC Cologne",
   "pl": "soccer/ger.1|20261219|401884695|c"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "11:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Alemanha",
+  "league": "Bundesliga",
+  "detail": "—",
+  "match": "Elversberg x Hamburgo",
+  "ch": [
+   {
+    "n": "OneFootball",
+    "y": "stream"
+   }
+  ],
+  "v": 2,
+  "espn": "SV Elversberg x Hamburg SV",
+  "pl": "soccer/ger.1|20261219|401884692|c"
  },
  {
   "date": "2026-12-19",
@@ -1462,8 +1583,9 @@
   "match": "Valencia x Espanyol",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
   "v": 2,
@@ -1475,48 +1597,47 @@
   "t": "13:00",
   "sport": "Futebol",
   "g": "M",
-  "country": "Europa (demais)",
-  "league": "Campeonato Turco",
-  "detail": "—",
-  "match": "Galatasaray x Alanyaspor",
-  "ch": [
-   {
-    "n": "ESPN 2",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "soccer/tur.1|20261219|401888216|c",
-  "espn": "Galatasaray x Alanyaspor"
- },
- {
-  "date": "2026-12-19",
-  "t": "13:00",
-  "sport": "Futebol",
-  "g": "M",
   "country": "Mundial",
   "league": "Supercopa Saudita",
-  "detail": "—",
-  "match": "Al Qadsiah x Al Ahli",
+  "detail": "Semifinal",
+  "match": "Al-Qadsiah x Al-Ahli",
   "ch": [
    {
-    "n": "Canal GOAT",
-    "y": "free"
+    "n": "Canal GOAT (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgoatbr"
    },
    {
     "n": "Band",
     "y": "free"
    },
    {
-    "n": "Bandsports",
+    "n": "SporTV 3",
     "y": "tv"
    }
   ],
-  "v": 1
+  "v": 2
+ },
+ {
+  "date": "2026-12-19",
+  "t": "13:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Campeonato Turco",
+  "detail": "—",
+  "match": "Galatasaray x Antalyaspor",
+  "ch": [
+   {
+    "n": "ESPN 2",
+    "y": "tv"
+   },
+   {
+    "n": "Dinsey+",
+    "y": "tv"
+   }
+  ],
+  "v": 2
  },
  {
   "date": "2026-12-19",
@@ -1526,11 +1647,12 @@
   "country": "Itália",
   "league": "Campeonato Italiano",
   "detail": "—",
-  "match": "Milan x Como",
+  "match": "Milan x Como 1907",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    },
    {
     "n": "Disney+",
@@ -1569,6 +1691,38 @@
   "t": "14:30",
   "sport": "Futebol",
   "g": "M",
+  "country": "Alemanha",
+  "league": "Bundesliga",
+  "detail": "—",
+  "match": "RB Leipzig x Borussia Dortmund",
+  "ch": [
+   {
+    "n": "Romario T Voficial (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@RomarioTVoficial"
+   },
+   {
+    "n": "XSports",
+    "y": "free"
+   },
+   {
+    "n": "SportyNet",
+    "y": "free"
+   },
+   {
+    "n": "OneFootball",
+    "y": "stream"
+   }
+  ],
+  "v": 2,
+  "espn": "RB Leipzig x Borussia Dortmund",
+  "pl": "soccer/ger.1|20261219|401884699|c"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "14:30",
+  "sport": "Futebol",
+  "g": "M",
   "country": "Espanha",
   "league": "La Liga",
   "detail": "—",
@@ -1576,6 +1730,11 @@
   "ch": [
    {
     "n": "SportyNet (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   {
+    "n": "SportyNet",
     "y": "free"
    }
   ],
@@ -1588,31 +1747,28 @@
   "t": "14:30",
   "sport": "Futebol",
   "g": "M",
-  "country": "Alemanha",
-  "league": "Bundesliga",
+  "country": "Europa (demais)",
+  "league": "Campeonato Grego",
   "detail": "—",
-  "match": "RB Leipzig x Borussia Dortmund",
+  "match": "Asteras Tripolis x PAOK",
   "ch": [
    {
-    "n": "XSports",
-    "y": "free"
-   },
-   {
-    "n": "SportyNet",
-    "y": "free"
+    "n": "SportyNet (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@SportyNetBrasil"
    }
   ],
-  "v": 2,
-  "espn": "RB Leipzig x Borussia Dortmund",
-  "pl": "soccer/ger.1|20261219|401884699|c"
+  "v": 1,
+  "pl": "soccer/gre.1|20261219|401896708|c",
+  "espn": "Asteras Tripoli x PAOK"
  },
  {
   "date": "2026-12-19",
   "t": "15:00",
   "sport": "Futebol",
-  "g": "F",
+  "g": "M",
   "country": "Mundial",
-  "league": "Copa de la Reina",
+  "league": "Copa da Rainha",
   "detail": "—",
   "match": "Argual x Real Madrid",
   "ch": [
@@ -1625,9 +1781,30 @@
     "y": "stream"
    }
   ],
-  "v": 1,
-  "pl": "soccer/esp.copa_de_la_reina|20261219|401936726|c",
-  "espn": "CD Argual x Real Madrid"
+  "v": 1
+ },
+ {
+  "date": "2026-12-19",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Copa Maria Bonita",
+  "detail": "—",
+  "match": "Vitória x Sampaio Corrêa",
+  "ch": [
+   {
+    "n": "Canal GOAT (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgoatbr"
+   },
+   {
+    "n": "Canalgolbrasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgolbrasil"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2026-12-19",
@@ -1648,6 +1825,25 @@
   "v": 1,
   "pl": "soccer/ned.2|20261219|401875481|c",
   "espn": "Almere City x Vitesse"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "16:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Alemanha",
+  "league": "2.Bundesliga",
+  "detail": "—",
+  "match": "Bochum x Magdeburg",
+  "ch": [
+   {
+    "n": "OneFootball",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ger.2|20261219|401885014|c",
+  "espn": "VfL Bochum x 1. FC Magdeburg"
  },
  {
   "date": "2026-12-19",
@@ -1674,6 +1870,25 @@
  },
  {
   "date": "2026-12-19",
+  "t": "16:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Campeonato Belga",
+  "detail": "—",
+  "match": "Sporting Charleroi x Genk",
+  "ch": [
+   {
+    "n": "DAZN",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/bel.1|20261219|401878912|c",
+  "espn": "Royal Charleroi SC x Racing Genk"
+ },
+ {
+  "date": "2026-12-19",
   "t": "17:00",
   "sport": "Futebol",
   "g": "M",
@@ -1683,8 +1898,9 @@
   "match": "Barcelona x Real Sociedad",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
   "v": 2,
@@ -1716,7 +1932,7 @@
   "g": "M",
   "country": "Mundial",
   "league": "Trofeo de Campeones",
-  "detail": "—",
+  "detail": "FINAL",
   "match": "Belgrano x River Plate",
   "ch": [
    {
@@ -1728,9 +1944,32 @@
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/arg.trofeo_de_la_campeones|20261219|401942253|v",
   "espn": "River Plate x Belgrano (Córdoba)"
+ },
+ {
+  "date": "2026-12-19",
+  "t": "20:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Copa Maria Bonita",
+  "detail": "—",
+  "match": "Juventude-SE x Ceará",
+  "ch": [
+   {
+    "n": "Canal GOAT (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgoatbr"
+   },
+   {
+    "n": "Canalgolbrasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgolbrasil"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2026-12-19",

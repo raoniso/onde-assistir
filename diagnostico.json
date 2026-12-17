@@ -22,17 +22,18 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 17/12 12:54 BRT — janela 2026-12-17 a 2026-12-23",
-   "  ✓ mantosdofutebol: 42 evento(s)",
+   "Coleta 17/12 17:39 BRT — janela 2026-12-17 a 2026-12-23",
+   "  ✓ mantosdofutebol: 74 evento(s)",
    "  ✓ goal (2º guia): 73 evento(s)",
+   "  ↺ mantos: 1 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 39 evento(s)",
    "  ! horário: as fontes discordam em 1 jogo(s) — 17/12 Al-Hilal x Abha: guia 14:30, 2º guia 13:00 → vale 14:30",
    "  ✓ ESPN NBA: 54 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 157 jogo(s) com endereço na ESPN, 15 sem",
+   "  ✓ placar: 162 jogo(s) com endereço na ESPN, 20 sem",
    "  ! data: 1 jogo(s) com a data divergente — Almere City x Vitesse: a fonte lista em 18/12 16:00; a ESPN, em 19/12 16:00 → vale a ESPN",
-   "TOTAL: 172 eventos → eventos.json",
+   "TOTAL: 182 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -44,7 +45,7 @@
      {
       "cabecalho": "Quinta – 17/12",
       "data": "2026-12-17",
-      "jogos": 28
+      "jogos": 27
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -54,15 +55,7 @@
     "linhas_emendadas": [],
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
-    "linhas_de_jogo_nao_lidas": [
-     {
-      "linha": "12h00 – Sorteio Pré-Libertadores 2027",
-      "seguintes": [
-       "Canais: Youtube.com/@getv, Sportv, ESPN e Disney+",
-       "14h30 – Al-Hilal x Abha – Liga Saudita"
-      ]
-     }
-    ]
+    "linhas_de_jogo_nao_lidas": []
    },
    {
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
@@ -71,6 +64,11 @@
       "cabecalho": "Sexta – 18/12",
       "data": "2026-12-18",
       "jogos": 14
+     },
+     {
+      "cabecalho": "Sábado – 19/12",
+      "data": "2026-12-19",
+      "jogos": 33
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -83,9 +81,14 @@
     "linhas_de_jogo_nao_lidas": []
    }
   ],
+  "encerrados_mantidos": {
+   "mantos": [
+    "11:45 Al-Riyadh x Al-Ittihad"
+   ]
+  },
   "goal": {
    "http": 200,
-   "bytes": 558949,
+   "bytes": 558954,
    "tabelas": 7,
    "dias": [
     {
@@ -126,23 +129,23 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 13,
+   "nos_dois": 35,
    "so_no_segundo": [
     "12-17 16:00 Leiria x Porto [Taça de Portugal]",
     "12-17 17:45 Benfica x Tondela [Taça de Portugal]",
     "12-18 11:45 Al Taawoun x Al Faisaly [Campeonato Saudita]",
-    "12-19 09:30 Brentford x Newcastle United [Campeonato Inglês]",
-    "12-19 09:30 Birmingham x West Ham [Campeonato Inglês (segunda divisão)]",
-    "12-19 09:45 Aston Villa x London City Lionesses [Campeonato Inglês Feminino]",
-    "12-19 10:00 Sevilla x Racing Santander [Campeonato Espanhol]",
-    "12-19 11:00 Sassuolo x Parma [Campeonato Italiano]",
-    "12-19 11:30 Elversberg x Hamburgo [Campeonato Alemão]",
-    "12-19 11:30 Bayer Leverkusen x Eintracht Frankfurt [Campeonato Alemão]",
-    "12-19 11:30 Mainz 05 x Colônia [Campeonato Alemão]",
-    "12-19 11:30 Augsburg x Paderborn [Campeonato Alemão]",
-    "12-19 12:00 Bournemouth x Coventry City [Campeonato Inglês]",
-    "12-19 12:00 Leeds United x Fulham [Campeonato Inglês]",
-    "12-19 12:00 Manchester City x Hull City [Campeonato Inglês]"
+    "12-19 15:00 Argual x Real Madrid [Copa de la Reina]",
+    "12-20 08:30 Fiorentina x Bologna [Campeonato Italiano]",
+    "12-20 09:00 Manchester City x Everton [Campeonato Inglês Feminino]",
+    "12-20 10:00 Rayo Vallecano x Málaga [Campeonato Espanhol]",
+    "12-20 11:00 Brighton x Ipswich Town [Campeonato Inglês]",
+    "12-20 11:00 Nottingham Forest x Everton [Campeonato Inglês]",
+    "12-20 11:00 Sunderland x Crystal Palace [Campeonato Inglês]",
+    "12-20 11:00 Torino x Cagliari [Campeonato Italiano]",
+    "12-20 11:00 Venezia x Monza [Campeonato Italiano]",
+    "12-20 11:30 Freiburg x Stuttgart [Campeonato Alemão]",
+    "12-20 12:15 Celta de Vigo x Atlético de Madrid [Campeonato Espanhol]",
+    "12-20 12:45 Go Ahead Eagles x Ajax [Campeonato Holandês]"
    ],
    "horario_diferente": [
     "2026-12-17 Al-Hilal x Abha: principal 14:30 x segundo 13:00"
@@ -172,8 +175,8 @@
    "data_divergente": [
     "Almere City x Vitesse: a fonte lista em 18/12 16:00; a ESPN, em 19/12 16:00 → vale a ESPN"
    ],
-   "com": 157,
-   "sem": 15,
+   "com": 162,
+   "sem": 20,
    "da_memoria": 0,
    "sem_placar": [
     "17/12 14:30 Al-Hilal x Abha [Liga Saudita]",
@@ -187,7 +190,12 @@
     "18/12 13:00 Al-Ain x Al-Sadd [Supercopa Catar-Emirados Árabes Unidos]",
     "18/12 14:30 Eintracht Frankfurt x Freiburg [Bundesliga Feminina]",
     "18/12 15:00 Mixto-PB x Sport Recife [Copa Maria Bonita]",
-    "19/12 13:00 Al Qadsiah x Al Ahli [Supercopa Saudita]",
+    "19/12 08:00 Colônia x Stuttgart [Bundesliga Feminina]",
+    "19/12 13:00 Al-Qadsiah x Al-Ahli [Supercopa Saudita]",
+    "19/12 13:00 Galatasaray x Antalyaspor [Campeonato Turco]",
+    "19/12 15:00 Argual x Real Madrid [Copa da Rainha]",
+    "19/12 15:00 Vitória x Sampaio Corrêa [Copa Maria Bonita]",
+    "19/12 20:00 Juventude-SE x Ceará [Copa Maria Bonita]",
     "20/12 13:00 Al Nassr x Al Kholood [Supercopa Saudita]",
     "20/12 15:30 Ferroviária x Palmeiras [Campeonato Paulista Feminino]",
     "22/12 17:00 Inter de Milão x Lazio [Supercopa da Itália]"
