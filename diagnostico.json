@@ -22,9 +22,10 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 18/12 16:04 BRT — janela 2026-12-18 a 2026-12-24",
-   "  ✓ mantosdofutebol: 47 evento(s)",
+   "Coleta 18/12 19:55 BRT — janela 2026-12-18 a 2026-12-24",
+   "  ✓ mantosdofutebol: 43 evento(s)",
    "  ✓ goal (2º guia): 65 evento(s)",
+   "  ↺ mantos: 4 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 39 evento(s)",
    "  ✓ ESPN NBA: 54 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
@@ -43,7 +44,7 @@
      {
       "cabecalho": "Sexta – 18/12",
       "data": "2026-12-18",
-      "jogos": 14
+      "jogos": 10
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -74,9 +75,17 @@
     "linhas_de_jogo_nao_lidas": []
    }
   ],
+  "encerrados_mantidos": {
+   "mantos": [
+    "13:00 Al-Ain x Al-Sadd",
+    "14:00 Kasimpasa x Fenerbahçe",
+    "14:30 Frosinone x Lazio",
+    "14:30 Eintracht Frankfurt x Freiburg"
+   ]
+  },
   "goal": {
    "http": 200,
-   "bytes": 529534,
+   "bytes": 529543,
    "tabelas": 7,
    "dias": [
     {
@@ -139,20 +148,20 @@
   },
   "horario_divergente": [],
   "nba_broadcasts": [
-   "Oklahoma City Thunder x Charlotte Hornets :: KSBI | THUNDER APP | KSBI | THUNDER APP",
-   "New York Knicks x Washington Wizards :: MNMT | MNMT",
+   "Oklahoma City Thunder x Charlotte Hornets :: NBA LEAGUE PASS | KSBI | THUNDER APP | KSBI | THUNDER APP",
+   "New York Knicks x Washington Wizards :: NBA LEAGUE PASS | MNMT | MNMT",
    "Golden State Warriors x Toronto Raptors :: PRIME VIDEO | PRIME VIDEO",
-   "Utah Jazz x Boston Celtics :: KJZZ-TV | JAZZ+ | KJZZ-TV | JAZZ+"
+   "Utah Jazz x Boston Celtics :: NBA LEAGUE PASS | KJZZ-TV | JAZZ+ | KJZZ-TV | JAZZ+"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
     "2026-12-17": 33,
     "2026-12-18": 47,
-    "2026-12-19": 164,
+    "2026-12-19": 165,
     "2026-12-20": 95,
     "2026-12-21": 12,
-    "2026-12-22": 12,
+    "2026-12-22": 13,
     "2026-12-23": 13,
     "2026-12-24": 1
    },

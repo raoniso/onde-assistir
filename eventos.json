@@ -86,23 +86,6 @@
   "date": "2026-12-18",
   "t": "14:30",
   "sport": "Futebol",
-  "g": "F",
-  "country": "Alemanha",
-  "league": "Bundesliga Feminina",
-  "detail": "—",
-  "match": "Eintracht Frankfurt x Freiburg",
-  "ch": [
-   {
-    "n": "DAZN",
-    "y": "stream"
-   }
-  ],
-  "v": 1
- },
- {
-  "date": "2026-12-18",
-  "t": "14:30",
-  "sport": "Futebol",
   "g": "M",
   "country": "Alemanha",
   "league": "2.Bundesliga",
@@ -146,6 +129,23 @@
   "v": 1,
   "pl": "soccer/ger.2|20261218|401885015|c",
   "espn": "1. FC Nürnberg x VfL Osnabruck"
+ },
+ {
+  "date": "2026-12-18",
+  "t": "14:30",
+  "sport": "Futebol",
+  "g": "F",
+  "country": "Alemanha",
+  "league": "Bundesliga Feminina",
+  "detail": "—",
+  "match": "Eintracht Frankfurt x Freiburg",
+  "ch": [
+   {
+    "n": "DAZN",
+    "y": "stream"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2026-12-18",
