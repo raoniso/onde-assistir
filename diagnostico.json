@@ -22,16 +22,16 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 18/12 11:06 BRT — janela 2026-12-18 a 2026-12-24",
+   "Coleta 18/12 16:04 BRT — janela 2026-12-18 a 2026-12-24",
    "  ✓ mantosdofutebol: 47 evento(s)",
-   "  ✓ goal (2º guia): 64 evento(s)",
+   "  ✓ goal (2º guia): 65 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 39 evento(s)",
    "  ✓ ESPN NBA: 54 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 140 jogo(s) com endereço na ESPN, 12 sem",
+   "  ✓ placar: 141 jogo(s) com endereço na ESPN, 12 sem",
    "  ! data: 1 jogo(s) com a data divergente — Almere City x Vitesse: a fonte lista em 18/12 16:00; a ESPN, em 19/12 16:00 → vale a ESPN",
-   "TOTAL: 152 eventos → eventos.json",
+   "TOTAL: 153 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -76,8 +76,8 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 518184,
-   "tabelas": 6,
+   "bytes": 529534,
+   "tabelas": 7,
    "dias": [
     {
      "titulo": "Jogos de sexta, 18 de dezembro de 2026",
@@ -103,6 +103,11 @@
      "titulo": "Jogos de terça, 22 de dezembro de 2026",
      "data": "2026-12-22",
      "jogos": 3
+    },
+    {
+     "titulo": "Jogos de quarta, 23 de dezembro de 2026",
+     "data": "2026-12-23",
+     "jogos": 1
     }
    ],
    "linhas_nao_lidas": []
@@ -154,7 +159,7 @@
    "data_divergente": [
     "Almere City x Vitesse: a fonte lista em 18/12 16:00; a ESPN, em 19/12 16:00 → vale a ESPN"
    ],
-   "com": 140,
+   "com": 141,
    "sem": 12,
    "da_memoria": 0,
    "sem_placar": [
