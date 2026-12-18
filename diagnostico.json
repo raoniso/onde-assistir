@@ -22,7 +22,7 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 17/12 17:39 BRT — janela 2026-12-17 a 2026-12-23",
+   "Coleta 17/12 21:49 BRT — janela 2026-12-17 a 2026-12-23",
    "  ✓ mantosdofutebol: 74 evento(s)",
    "  ✓ goal (2º guia): 73 evento(s)",
    "  ↺ mantos: 1 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
@@ -88,7 +88,7 @@
   },
   "goal": {
    "http": 200,
-   "bytes": 558954,
+   "bytes": 558853,
    "tabelas": 7,
    "dias": [
     {
@@ -165,12 +165,12 @@
    "lista_geral": {
     "2026-12-16": 53,
     "2026-12-17": 33,
-    "2026-12-18": 45,
-    "2026-12-19": 165,
+    "2026-12-18": 47,
+    "2026-12-19": 164,
     "2026-12-20": 95,
     "2026-12-21": 12,
     "2026-12-22": 12,
-    "2026-12-23": 12
+    "2026-12-23": 13
    },
    "data_divergente": [
     "Almere City x Vitesse: a fonte lista em 18/12 16:00; a ESPN, em 19/12 16:00 → vale a ESPN"
