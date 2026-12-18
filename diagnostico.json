@@ -22,7 +22,7 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 18/12 03:48 BRT — janela 2026-12-18 a 2026-12-24",
+   "Coleta 18/12 11:06 BRT — janela 2026-12-18 a 2026-12-24",
    "  ✓ mantosdofutebol: 47 evento(s)",
    "  ✓ goal (2º guia): 64 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 39 evento(s)",
@@ -59,11 +59,6 @@
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
      {
-      "cabecalho": "Sexta – 18/12",
-      "data": "2026-12-18",
-      "jogos": 14
-     },
-     {
       "cabecalho": "Sábado – 19/12",
       "data": "2026-12-19",
       "jogos": 33
@@ -72,7 +67,7 @@
     "jogos_sem_cabecalho": 0,
     "jogos_sem_canal": 0,
     "jogos_sem_competicao": 0,
-    "futsal_descartados": 1,
+    "futsal_descartados": 0,
     "linhas_emendadas": [],
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
@@ -81,7 +76,7 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 517877,
+   "bytes": 518184,
    "tabelas": 6,
    "dias": [
     {
