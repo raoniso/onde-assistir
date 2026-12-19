@@ -22,15 +22,15 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 19/12 11:23 BRT — janela 2026-12-19 a 2026-12-25",
-   "  ✓ mantosdofutebol: 76 evento(s)",
-   "  ✓ goal (2º guia): 58 evento(s)",
+   "Coleta 19/12 16:11 BRT — janela 2026-12-19 a 2026-12-25",
+   "  ✓ mantosdofutebol: 88 evento(s)",
+   "  ✓ goal (2º guia): 65 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 36 evento(s)",
    "  ✓ ESPN NBA: 46 evento(s)",
    "  ✓ ESPN NFL: 19 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 136 jogo(s) com endereço na ESPN, 13 sem",
-   "TOTAL: 149 eventos → eventos.json",
+   "  ✓ placar: 137 jogo(s) com endereço na ESPN, 16 sem",
+   "TOTAL: 153 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -39,11 +39,6 @@
    {
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
     "dias": [
-     {
-      "cabecalho": "Sexta – 18/12",
-      "data": "2026-12-18",
-      "jogos": 3
-     },
      {
       "cabecalho": "Sábado – 19/12",
       "data": "2026-12-19",
@@ -63,18 +58,28 @@
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
      {
-      "cabecalho": "Sábado – 19/12",
-      "data": "2026-12-19",
-      "jogos": 33
-     },
-     {
       "cabecalho": "Domingo – 20/12",
       "data": "2026-12-20",
       "jogos": 40
+     },
+     {
+      "cabecalho": "Segunda – 21/12",
+      "data": "2026-12-21",
+      "jogos": 9
+     },
+     {
+      "cabecalho": "Terça – 22/12",
+      "data": "2026-12-22",
+      "jogos": 3
+     },
+     {
+      "cabecalho": "Quarta – 23/12",
+      "data": "2026-12-23",
+      "jogos": 3
      }
     ],
     "jogos_sem_cabecalho": 0,
-    "jogos_sem_canal": 0,
+    "jogos_sem_canal": 1,
     "jogos_sem_competicao": 0,
     "futsal_descartados": 0,
     "linhas_emendadas": [],
@@ -85,9 +90,14 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 494978,
-   "tabelas": 6,
+   "bytes": 529732,
+   "tabelas": 7,
    "dias": [
+    {
+     "titulo": "Jogos de sexta, 18 de dezembro de 2026",
+     "data": "2026-12-18",
+     "jogos": 7
+    },
     {
      "titulo": "Jogos de sábado, 19 de dezembro de 2026",
      "data": "2026-12-19",
@@ -121,21 +131,10 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 45,
+   "nos_dois": 56,
    "so_no_segundo": [
     "12-19 15:00 Argual x Real Madrid [Copa de la Reina]",
-    "12-20 16:00 Logroño x Barcelona [Copa de la Reina]",
-    "12-21 11:45 Al Riyadh x Al Hilal [Campeonato Saudita]",
-    "12-21 14:00 Trabzonspor x Kocaelispor [Campeonato Turco]",
-    "12-21 14:00 Al Ittihad x Al Shabab [Campeonato Saudita]",
-    "12-21 15:45 Rio Ave x Benfica [Campeonato Português]",
-    "12-21 17:00 Chelsea x Aston Villa [Campeonato Inglês]",
-    "12-21 17:00 Athletic Bilbao x Real Betis [Campeonato Espanhol]",
-    "12-21 17:45 Famalicão x Porto [Campeonato Português]",
-    "12-22 15:45 Braga x Académico de Viseu [Campeonato Português]",
-    "12-22 17:00 Inter de Milão x Lazio [Supercopa da Itália]",
-    "12-22 17:45 Sporting x Estoril [Campeonato Português]",
-    "12-23 15:00 Olympiacos x AEK Atenas [Campeonato Grego]"
+    "12-20 16:00 Logroño x Barcelona [Copa de la Reina]"
    ],
    "horario_diferente": []
   },
@@ -150,16 +149,16 @@
   "placar": {
    "lista_geral": {
     "2026-12-18": 47,
-    "2026-12-19": 164,
-    "2026-12-20": 96,
+    "2026-12-19": 163,
+    "2026-12-20": 97,
     "2026-12-21": 12,
     "2026-12-22": 13,
-    "2026-12-23": 13,
+    "2026-12-23": 14,
     "2026-12-24": 1
    },
    "data_divergente": [],
-   "com": 136,
-   "sem": 13,
+   "com": 137,
+   "sem": 16,
    "da_memoria": 0,
    "sem_placar": [
     "19/12 08:00 Colônia x Stuttgart [Bundesliga Feminina]",
@@ -174,7 +173,10 @@
     "20/12 13:00 Al-Nassr x Al-Kholood [Supercopa Saudita]",
     "20/12 15:30 Ferroviária x Palmeiras [Paulistão Feminino]",
     "20/12 16:00 Logroño x Barcelona [Copa da Rainha]",
-    "22/12 17:00 Inter de Milão x Lazio [Supercopa da Itália]"
+    "21/12 14:00 Wolfsburg x Union Berlin [Bundesliga Feminina]",
+    "22/12 17:00 Inter de Milão x Lazio [Supercopa da Itália]",
+    "23/12 10:00 Modena x Palermo [Serie B Italiana]",
+    "23/12 13:00 Al-Ahli x Adversário a definir [Supercopa Saudita]"
    ]
   }
  },
