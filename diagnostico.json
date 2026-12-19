@@ -22,7 +22,7 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 18/12 19:55 BRT — janela 2026-12-18 a 2026-12-24",
+   "Coleta 18/12 23:22 BRT — janela 2026-12-18 a 2026-12-24",
    "  ✓ mantosdofutebol: 43 evento(s)",
    "  ✓ goal (2º guia): 65 evento(s)",
    "  ↺ mantos: 4 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
@@ -85,7 +85,7 @@
   },
   "goal": {
    "http": 200,
-   "bytes": 529543,
+   "bytes": 529738,
    "tabelas": 7,
    "dias": [
     {
