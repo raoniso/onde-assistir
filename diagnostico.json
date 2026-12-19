@@ -9,8 +9,8 @@
    "Copa Sul-Americana": 0,
    "Premier League": 10,
    "La Liga": 10,
-   "Bundesliga": 9,
-   "Campeonato Italiano": 10,
+   "Bundesliga": 8,
+   "Campeonato Italiano": 8,
    "Campeonato Francês": 0,
    "Amistoso": 0,
    "UEFA Nations League": 0,
@@ -22,17 +22,15 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 18/12 23:22 BRT — janela 2026-12-18 a 2026-12-24",
-   "  ✓ mantosdofutebol: 43 evento(s)",
-   "  ✓ goal (2º guia): 65 evento(s)",
-   "  ↺ mantos: 4 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 39 evento(s)",
-   "  ✓ ESPN NBA: 54 evento(s)",
-   "  ✓ ESPN NFL: 16 evento(s)",
+   "Coleta 19/12 05:18 BRT — janela 2026-12-19 a 2026-12-25",
+   "  ✓ mantosdofutebol: 76 evento(s)",
+   "  ✓ goal (2º guia): 58 evento(s)",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 36 evento(s)",
+   "  ✓ ESPN NBA: 46 evento(s)",
+   "  ✓ ESPN NFL: 19 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 141 jogo(s) com endereço na ESPN, 12 sem",
-   "  ! data: 1 jogo(s) com a data divergente — Almere City x Vitesse: a fonte lista em 18/12 16:00; a ESPN, em 19/12 16:00 → vale a ESPN",
-   "TOTAL: 153 eventos → eventos.json",
+   "  ✓ placar: 136 jogo(s) com endereço na ESPN, 13 sem",
+   "TOTAL: 149 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -44,21 +42,8 @@
      {
       "cabecalho": "Sexta – 18/12",
       "data": "2026-12-18",
-      "jogos": 10
-     }
-    ],
-    "jogos_sem_cabecalho": 0,
-    "jogos_sem_canal": 0,
-    "jogos_sem_competicao": 0,
-    "futsal_descartados": 1,
-    "linhas_emendadas": [],
-    "madrugada_no_dia_seguinte": [],
-    "linhas_com_data_ignoradas": [],
-    "linhas_de_jogo_nao_lidas": []
-   },
-   {
-    "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
-    "dias": [
+      "jogos": 3
+     },
      {
       "cabecalho": "Sábado – 19/12",
       "data": "2026-12-19",
@@ -73,26 +58,36 @@
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
     "linhas_de_jogo_nao_lidas": []
+   },
+   {
+    "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "dias": [
+     {
+      "cabecalho": "Sábado – 19/12",
+      "data": "2026-12-19",
+      "jogos": 33
+     },
+     {
+      "cabecalho": "Domingo – 20/12",
+      "data": "2026-12-20",
+      "jogos": 40
+     }
+    ],
+    "jogos_sem_cabecalho": 0,
+    "jogos_sem_canal": 0,
+    "jogos_sem_competicao": 0,
+    "futsal_descartados": 0,
+    "linhas_emendadas": [],
+    "madrugada_no_dia_seguinte": [],
+    "linhas_com_data_ignoradas": [],
+    "linhas_de_jogo_nao_lidas": []
    }
   ],
-  "encerrados_mantidos": {
-   "mantos": [
-    "13:00 Al-Ain x Al-Sadd",
-    "14:00 Kasimpasa x Fenerbahçe",
-    "14:30 Frosinone x Lazio",
-    "14:30 Eintracht Frankfurt x Freiburg"
-   ]
-  },
   "goal": {
    "http": 200,
-   "bytes": 529738,
-   "tabelas": 7,
+   "bytes": 494973,
+   "tabelas": 6,
    "dias": [
-    {
-     "titulo": "Jogos de sexta, 18 de dezembro de 2026",
-     "data": "2026-12-18",
-     "jogos": 7
-    },
     {
      "titulo": "Jogos de sábado, 19 de dezembro de 2026",
      "data": "2026-12-19",
@@ -126,37 +121,34 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 28,
+   "nos_dois": 45,
    "so_no_segundo": [
-    "12-18 11:45 Al Taawoun x Al Faisaly [Campeonato Saudita]",
     "12-19 15:00 Argual x Real Madrid [Copa de la Reina]",
-    "12-20 08:30 Fiorentina x Bologna [Campeonato Italiano]",
-    "12-20 09:00 Manchester City x Everton [Campeonato Inglês Feminino]",
-    "12-20 10:00 Rayo Vallecano x Málaga [Campeonato Espanhol]",
-    "12-20 11:00 Brighton x Ipswich Town [Campeonato Inglês]",
-    "12-20 11:00 Nottingham Forest x Everton [Campeonato Inglês]",
-    "12-20 11:00 Sunderland x Crystal Palace [Campeonato Inglês]",
-    "12-20 11:00 Torino x Cagliari [Campeonato Italiano]",
-    "12-20 11:00 Venezia x Monza [Campeonato Italiano]",
-    "12-20 11:30 Freiburg x Stuttgart [Campeonato Alemão]",
-    "12-20 12:15 Celta de Vigo x Atlético de Madrid [Campeonato Espanhol]",
-    "12-20 12:45 Go Ahead Eagles x Ajax [Campeonato Holandês]",
-    "12-20 13:00 Besiktas x Rizespor [Campeonato Turco]",
-    "12-20 13:00 Al Nassr x Al Kholood [Supercopa Saudita]"
+    "12-20 16:00 Logroño x Barcelona [Copa de la Reina]",
+    "12-21 11:45 Al Riyadh x Al Hilal [Campeonato Saudita]",
+    "12-21 14:00 Trabzonspor x Kocaelispor [Campeonato Turco]",
+    "12-21 14:00 Al Ittihad x Al Shabab [Campeonato Saudita]",
+    "12-21 15:45 Rio Ave x Benfica [Campeonato Português]",
+    "12-21 17:00 Chelsea x Aston Villa [Campeonato Inglês]",
+    "12-21 17:00 Athletic Bilbao x Real Betis [Campeonato Espanhol]",
+    "12-21 17:45 Famalicão x Porto [Campeonato Português]",
+    "12-22 15:45 Braga x Académico de Viseu [Campeonato Português]",
+    "12-22 17:00 Inter de Milão x Lazio [Supercopa da Itália]",
+    "12-22 17:45 Sporting x Estoril [Campeonato Português]",
+    "12-23 15:00 Olympiacos x AEK Atenas [Campeonato Grego]"
    ],
    "horario_diferente": []
   },
   "horario_divergente": [],
   "nba_broadcasts": [
-   "Oklahoma City Thunder x Charlotte Hornets :: NBA LEAGUE PASS | KSBI | THUNDER APP | KSBI | THUNDER APP",
-   "New York Knicks x Washington Wizards :: NBA LEAGUE PASS | MNMT | MNMT",
-   "Golden State Warriors x Toronto Raptors :: PRIME VIDEO | PRIME VIDEO",
-   "Utah Jazz x Boston Celtics :: NBA LEAGUE PASS | KJZZ-TV | JAZZ+ | KJZZ-TV | JAZZ+"
+   "Portland Trail Blazers x Charlotte Hornets :: NBA LEAGUE PASS | KUNP 16 | BLAZERVISION | KUNP 16 | BLAZERVISION",
+   "Orlando Magic x Atlanta Hawks :: NBA LEAGUE PASS",
+   "Chicago Bulls x Dallas Mavericks :: NBA LEAGUE PASS | KFAA-TV | MAVSTV | KFAA-TV | MAVSTV",
+   "Los Angeles Lakers x Denver Nuggets :: NBA TV | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET + | NBA TV | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET +"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-17": 33,
     "2026-12-18": 47,
     "2026-12-19": 165,
     "2026-12-20": 95,
@@ -165,24 +157,23 @@
     "2026-12-23": 13,
     "2026-12-24": 1
    },
-   "data_divergente": [
-    "Almere City x Vitesse: a fonte lista em 18/12 16:00; a ESPN, em 19/12 16:00 → vale a ESPN"
-   ],
-   "com": 141,
-   "sem": 12,
+   "data_divergente": [],
+   "com": 136,
+   "sem": 13,
    "da_memoria": 0,
    "sem_placar": [
-    "18/12 13:00 Al-Ain x Al-Sadd [Supercopa Catar-Emirados Árabes Unidos]",
-    "18/12 14:30 Eintracht Frankfurt x Freiburg [Bundesliga Feminina]",
-    "18/12 15:00 Mixto-PB x Sport Recife [Copa Maria Bonita]",
     "19/12 08:00 Colônia x Stuttgart [Bundesliga Feminina]",
     "19/12 13:00 Al-Qadsiah x Al-Ahli [Supercopa Saudita]",
     "19/12 13:00 Galatasaray x Antalyaspor [Campeonato Turco]",
     "19/12 15:00 Argual x Real Madrid [Copa da Rainha]",
     "19/12 15:00 Vitória x Sampaio Corrêa [Copa Maria Bonita]",
     "19/12 20:00 Juventude-SE x Ceará [Copa Maria Bonita]",
-    "20/12 13:00 Al Nassr x Al Kholood [Supercopa Saudita]",
-    "20/12 15:30 Ferroviária x Palmeiras [Campeonato Paulista Feminino]",
+    "20/12 10:00 Vaduz x Lugano [Liga Suíça]",
+    "20/12 11:30 Rangers x Hearts [Campeonato Escocês]",
+    "20/12 12:00 Hamburgo x Bayern de Munique [Bundesliga Feminina]",
+    "20/12 13:00 Al-Nassr x Al-Kholood [Supercopa Saudita]",
+    "20/12 15:30 Ferroviária x Palmeiras [Paulistão Feminino]",
+    "20/12 16:00 Logroño x Barcelona [Copa da Rainha]",
     "22/12 17:00 Inter de Milão x Lazio [Supercopa da Itália]"
    ]
   }
