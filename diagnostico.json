@@ -22,9 +22,10 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 19/12 16:11 BRT — janela 2026-12-19 a 2026-12-25",
-   "  ✓ mantosdofutebol: 88 evento(s)",
+   "Coleta 19/12 19:22 BRT — janela 2026-12-19 a 2026-12-25",
+   "  ✓ mantosdofutebol: 68 evento(s)",
    "  ✓ goal (2º guia): 65 evento(s)",
+   "  ↺ mantos: 20 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 36 evento(s)",
    "  ✓ ESPN NBA: 46 evento(s)",
    "  ✓ ESPN NFL: 19 evento(s)",
@@ -42,7 +43,7 @@
      {
       "cabecalho": "Sábado – 19/12",
       "data": "2026-12-19",
-      "jogos": 33
+      "jogos": 13
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -88,9 +89,33 @@
     "linhas_de_jogo_nao_lidas": []
    }
   ],
+  "encerrados_mantidos": {
+   "mantos": [
+    "03:00 Kashima Antlers x Tokyo Verdy",
+    "08:00 Colônia x Stuttgart",
+    "09:00 Wolfsburg x Arminia Bielefeld",
+    "09:00 St. Pauli x Hertha Berlin",
+    "09:00 Karlsruher x Dynamo Dresden",
+    "09:30 Brentford x Newcastle",
+    "09:30 Birmingham City x West Ham",
+    "09:45 Aston Villa x London City Lioneses",
+    "10:00 Sevilla x Racing Santander",
+    "11:00 Sassuolo x Parma",
+    "11:30 Bayer Leverkusen x Eintracht Frankfurt",
+    "11:30 Mainz 05 x Colônia",
+    "11:30 Elversberg x Hamburgo",
+    "11:30 Augsburg x Paderborn",
+    "12:00 Bournemouth x Coventry City",
+    "12:00 Leeds United x Fulham",
+    "12:00 Manchester City x Hull City",
+    "12:15 Valencia x Espanyol",
+    "13:00 Al-Qadsiah x Al-Ahli",
+    "13:00 Galatasaray x Antalyaspor"
+   ]
+  },
   "goal": {
    "http": 200,
-   "bytes": 529732,
+   "bytes": 529735,
    "tabelas": 7,
    "dias": [
     {
