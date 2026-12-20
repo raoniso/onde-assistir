@@ -22,7 +22,7 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 20/12 15:39 BRT — janela 2026-12-20 a 2026-12-26",
+   "Coleta 20/12 19:35 BRT — janela 2026-12-20 a 2026-12-26",
    "  ✓ mantosdofutebol: 55 evento(s)",
    "  ✓ goal (2º guia): 35 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 26 evento(s)",
@@ -58,11 +58,6 @@
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
      {
-      "cabecalho": "Domingo – 20/12",
-      "data": "2026-12-20",
-      "jogos": 40
-     },
-     {
       "cabecalho": "Segunda – 21/12",
       "data": "2026-12-21",
       "jogos": 9
@@ -90,7 +85,7 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 407972,
+   "bytes": 408082,
    "tabelas": 5,
    "dias": [
     {
