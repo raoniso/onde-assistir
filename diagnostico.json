@@ -7,10 +7,10 @@
    "Brasileirão Série B": 0,
    "Copa Libertadores": 0,
    "Copa Sul-Americana": 0,
-   "Premier League": 10,
-   "La Liga": 10,
-   "Bundesliga": 8,
-   "Campeonato Italiano": 8,
+   "Premier League": 12,
+   "La Liga": 6,
+   "Bundesliga": 3,
+   "Campeonato Italiano": 5,
    "Campeonato Francês": 0,
    "Amistoso": 0,
    "UEFA Nations League": 0,
@@ -22,16 +22,15 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 19/12 22:16 BRT — janela 2026-12-19 a 2026-12-25",
+   "Coleta 20/12 03:40 BRT — janela 2026-12-20 a 2026-12-26",
    "  ✓ mantosdofutebol: 61 evento(s)",
    "  ✓ goal (2º guia): 65 evento(s)",
-   "  ↺ mantos: 27 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 36 evento(s)",
-   "  ✓ ESPN NBA: 46 evento(s)",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 26 evento(s)",
+   "  ✓ ESPN NBA: 50 evento(s)",
    "  ✓ ESPN NFL: 19 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 137 jogo(s) com endereço na ESPN, 16 sem",
-   "TOTAL: 153 eventos → eventos.json",
+   "  ✓ placar: 121 jogo(s) com endereço na ESPN, 10 sem",
+   "TOTAL: 131 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -89,37 +88,6 @@
     "linhas_de_jogo_nao_lidas": []
    }
   ],
-  "encerrados_mantidos": {
-   "mantos": [
-    "14:00 Milan x Como 1907",
-    "14:30 Liverpool x Tottenham",
-    "14:30 RB Leipzig x Borussia Dortmund",
-    "14:30 Osasuna x Villarreal",
-    "14:30 Asteras Tripolis x PAOK",
-    "15:00 Argual x Real Madrid",
-    "15:00 Vitória x Sampaio Corrêa",
-    "03:00 Kashima Antlers x Tokyo Verdy",
-    "08:00 Colônia x Stuttgart",
-    "09:00 Wolfsburg x Arminia Bielefeld",
-    "09:00 St. Pauli x Hertha Berlin",
-    "09:00 Karlsruher x Dynamo Dresden",
-    "09:30 Brentford x Newcastle",
-    "09:30 Birmingham City x West Ham",
-    "09:45 Aston Villa x London City Lioneses",
-    "10:00 Sevilla x Racing Santander",
-    "11:00 Sassuolo x Parma",
-    "11:30 Bayer Leverkusen x Eintracht Frankfurt",
-    "11:30 Mainz 05 x Colônia",
-    "11:30 Elversberg x Hamburgo",
-    "11:30 Augsburg x Paderborn",
-    "12:00 Bournemouth x Coventry City",
-    "12:00 Leeds United x Fulham",
-    "12:00 Manchester City x Hull City",
-    "12:15 Valencia x Espanyol",
-    "13:00 Al-Qadsiah x Al-Ahli",
-    "13:00 Galatasaray x Antalyaspor"
-   ]
-  },
   "goal": {
    "http": 200,
    "bytes": 529680,
@@ -163,42 +131,36 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 56,
+   "nos_dois": 34,
    "so_no_segundo": [
-    "12-19 15:00 Argual x Real Madrid [Copa de la Reina]",
     "12-20 16:00 Logroño x Barcelona [Copa de la Reina]"
    ],
    "horario_diferente": []
   },
   "horario_divergente": [],
   "nba_broadcasts": [
-   "Portland Trail Blazers x Charlotte Hornets :: NBA LEAGUE PASS | KUNP 16 | BLAZERVISION | KUNP 16 | BLAZERVISION",
-   "Orlando Magic x Atlanta Hawks :: NBA LEAGUE PASS",
-   "Chicago Bulls x Dallas Mavericks :: NBA LEAGUE PASS | KFAA-TV | MAVSTV | KFAA-TV | MAVSTV",
-   "Los Angeles Lakers x Denver Nuggets :: NBA TV | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET + | NBA TV | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET +"
+   "Washington Wizards x Brooklyn Nets :: NBA LEAGUE PASS | MNMT | DAZN (YES) | DAZN (YES) | MNMT",
+   "Houston Rockets x Toronto Raptors :: NBA LEAGUE PASS",
+   "Phoenix Suns x Memphis Grizzlies :: NBA LEAGUE PASS | SUNS LIVE | ARIZONA'S FAMILY 3TV | DAZN MEM | SUNS LIVE | DAZN MEM | ARIZONA'S FAMILY 3TV",
+   "Utah Jazz x Cleveland Cavaliers :: NBA LEAGUE PASS | KJZZ-TV | JAZZ+ | DAZN CLE | DAZN CLE | KJZZ-TV | JAZZ+"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-18": 47,
-    "2026-12-19": 163,
+    "2026-12-19": 160,
     "2026-12-20": 97,
     "2026-12-21": 12,
     "2026-12-22": 13,
     "2026-12-23": 14,
-    "2026-12-24": 1
+    "2026-12-24": 1,
+    "2026-12-26": 70,
+    "2026-12-27": 1
    },
    "data_divergente": [],
-   "com": 137,
-   "sem": 16,
+   "com": 121,
+   "sem": 10,
    "da_memoria": 0,
    "sem_placar": [
-    "19/12 08:00 Colônia x Stuttgart [Bundesliga Feminina]",
-    "19/12 13:00 Al-Qadsiah x Al-Ahli [Supercopa Saudita]",
-    "19/12 13:00 Galatasaray x Antalyaspor [Campeonato Turco]",
-    "19/12 15:00 Argual x Real Madrid [Copa da Rainha]",
-    "19/12 15:00 Vitória x Sampaio Corrêa [Copa Maria Bonita]",
-    "19/12 20:00 Juventude-SE x Ceará [Copa Maria Bonita]",
     "20/12 10:00 Vaduz x Lugano [Liga Suíça]",
     "20/12 11:30 Rangers x Hearts [Campeonato Escocês]",
     "20/12 12:00 Hamburgo x Bayern de Munique [Bundesliga Feminina]",
