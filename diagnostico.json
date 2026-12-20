@@ -22,9 +22,9 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 20/12 10:35 BRT — janela 2026-12-20 a 2026-12-26",
+   "Coleta 20/12 15:39 BRT — janela 2026-12-20 a 2026-12-26",
    "  ✓ mantosdofutebol: 55 evento(s)",
-   "  ✓ goal (2º guia): 65 evento(s)",
+   "  ✓ goal (2º guia): 35 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 26 evento(s)",
    "  ✓ ESPN NBA: 50 evento(s)",
    "  ✓ ESPN NFL: 19 evento(s)",
@@ -90,19 +90,9 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 529609,
-   "tabelas": 7,
+   "bytes": 407972,
+   "tabelas": 5,
    "dias": [
-    {
-     "titulo": "Jogos de sexta, 18 de dezembro de 2026",
-     "data": "2026-12-18",
-     "jogos": 7
-    },
-    {
-     "titulo": "Jogos de sábado, 19 de dezembro de 2026",
-     "data": "2026-12-19",
-     "jogos": 23
-    },
     {
      "titulo": "Jogos de domingo, 20 de dezembro de 2026",
      "data": "2026-12-20",
