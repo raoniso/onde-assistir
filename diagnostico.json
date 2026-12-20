@@ -22,10 +22,10 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 19/12 19:22 BRT — janela 2026-12-19 a 2026-12-25",
-   "  ✓ mantosdofutebol: 68 evento(s)",
+   "Coleta 19/12 22:16 BRT — janela 2026-12-19 a 2026-12-25",
+   "  ✓ mantosdofutebol: 61 evento(s)",
    "  ✓ goal (2º guia): 65 evento(s)",
-   "  ↺ mantos: 20 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
+   "  ↺ mantos: 27 jogo(s) de hoje já saíram da página e seguem na lista (encerrados)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 36 evento(s)",
    "  ✓ ESPN NBA: 46 evento(s)",
    "  ✓ ESPN NFL: 19 evento(s)",
@@ -43,7 +43,7 @@
      {
       "cabecalho": "Sábado – 19/12",
       "data": "2026-12-19",
-      "jogos": 13
+      "jogos": 6
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -91,6 +91,13 @@
   ],
   "encerrados_mantidos": {
    "mantos": [
+    "14:00 Milan x Como 1907",
+    "14:30 Liverpool x Tottenham",
+    "14:30 RB Leipzig x Borussia Dortmund",
+    "14:30 Osasuna x Villarreal",
+    "14:30 Asteras Tripolis x PAOK",
+    "15:00 Argual x Real Madrid",
+    "15:00 Vitória x Sampaio Corrêa",
     "03:00 Kashima Antlers x Tokyo Verdy",
     "08:00 Colônia x Stuttgart",
     "09:00 Wolfsburg x Arminia Bielefeld",
@@ -115,7 +122,7 @@
   },
   "goal": {
    "http": 200,
-   "bytes": 529735,
+   "bytes": 529680,
    "tabelas": 7,
    "dias": [
     {
