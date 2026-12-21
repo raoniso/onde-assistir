@@ -22,9 +22,10 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 20/12 19:35 BRT — janela 2026-12-20 a 2026-12-26",
-   "  ✓ mantosdofutebol: 55 evento(s)",
+   "Coleta 20/12 23:22 BRT — janela 2026-12-20 a 2026-12-26",
+   "  ✓ mantosdofutebol: 15 evento(s)",
    "  ✓ goal (2º guia): 35 evento(s)",
+   "  ↺ mantosdofutebol: a página não listou 2026-12-20 (lido em 20/12 19:35) — vale a última leitura",
    "  ✓ ESPN tabelas (futebol, 7 dias): 26 evento(s)",
    "  ✓ ESPN NBA: 50 evento(s)",
    "  ✓ ESPN NFL: 19 evento(s)",
@@ -40,13 +41,13 @@
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
     "dias": [
      {
-      "cabecalho": "Domingo – 20/12",
-      "data": "2026-12-20",
-      "jogos": 40
+      "cabecalho": "Segunda – 21/12",
+      "data": "2026-12-21",
+      "jogos": 9
      }
     ],
     "jogos_sem_cabecalho": 0,
-    "jogos_sem_canal": 0,
+    "jogos_sem_canal": 1,
     "jogos_sem_competicao": 0,
     "futsal_descartados": 0,
     "linhas_emendadas": [],
@@ -85,7 +86,7 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 408082,
+   "bytes": 407905,
    "tabelas": 5,
    "dias": [
     {
@@ -112,7 +113,9 @@
    "linhas_nao_lidas": []
   },
   "memoria": {
-   "mantos": [],
+   "mantos": [
+    "2026-12-20 (lido em 20/12 19:35)"
+   ],
    "goal": []
   },
   "guias": {
@@ -155,7 +158,7 @@
     "21/12 14:00 Wolfsburg x Union Berlin [Bundesliga Feminina]",
     "22/12 17:00 Inter de Milão x Lazio [Supercopa da Itália]",
     "23/12 10:00 Modena x Palermo [Serie B Italiana]",
-    "23/12 13:00 Al-Ahli x Adversário a definir [Supercopa Saudita]"
+    "23/12 13:00 Al-Ahli x Al-Nassr [Supercopa Saudita]"
    ]
   }
  },
