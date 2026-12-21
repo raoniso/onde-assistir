@@ -7,10 +7,10 @@
    "Brasileirão Série B": 0,
    "Copa Libertadores": 0,
    "Copa Sul-Americana": 0,
-   "Premier League": 12,
-   "La Liga": 6,
-   "Bundesliga": 3,
-   "Campeonato Italiano": 5,
+   "Premier League": 11,
+   "La Liga": 1,
+   "Bundesliga": 0,
+   "Campeonato Italiano": 0,
    "Campeonato Francês": 0,
    "Amistoso": 0,
    "UEFA Nations League": 0,
@@ -22,16 +22,15 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 20/12 23:22 BRT — janela 2026-12-20 a 2026-12-26",
+   "Coleta 21/12 06:23 BRT — janela 2026-12-21 a 2026-12-27",
    "  ✓ mantosdofutebol: 15 evento(s)",
-   "  ✓ goal (2º guia): 35 evento(s)",
-   "  ↺ mantosdofutebol: a página não listou 2026-12-20 (lido em 20/12 19:35) — vale a última leitura",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 26 evento(s)",
-   "  ✓ ESPN NBA: 50 evento(s)",
-   "  ✓ ESPN NFL: 19 evento(s)",
+   "  ✓ goal (2º guia): 11 evento(s)",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 12 evento(s)",
+   "  ✓ ESPN NBA: 54 evento(s)",
+   "  ✓ ESPN NFL: 16 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 121 jogo(s) com endereço na ESPN, 10 sem",
-   "TOTAL: 131 eventos → eventos.json",
+   "  ✓ placar: 91 jogo(s) com endereço na ESPN, 4 sem",
+   "TOTAL: 95 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -86,14 +85,9 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 407905,
-   "tabelas": 5,
+   "bytes": 316919,
+   "tabelas": 4,
    "dias": [
-    {
-     "titulo": "Jogos de domingo, 20 de dezembro de 2026",
-     "data": "2026-12-20",
-     "jogos": 24
-    },
     {
      "titulo": "Jogos de segunda, 21 de dezembro de 2026",
      "data": "2026-12-21",
@@ -113,48 +107,37 @@
    "linhas_nao_lidas": []
   },
   "memoria": {
-   "mantos": [
-    "2026-12-20 (lido em 20/12 19:35)"
-   ],
+   "mantos": [],
    "goal": []
   },
   "guias": {
-   "nos_dois": 34,
-   "so_no_segundo": [
-    "12-20 16:00 Logroño x Barcelona [Copa de la Reina]"
-   ],
+   "nos_dois": 11,
+   "so_no_segundo": [],
    "horario_diferente": []
   },
   "horario_divergente": [],
   "nba_broadcasts": [
-   "Washington Wizards x Brooklyn Nets :: NBA LEAGUE PASS | MNMT | DAZN (YES) | DAZN (YES) | MNMT",
-   "Houston Rockets x Toronto Raptors :: NBA LEAGUE PASS",
-   "Phoenix Suns x Memphis Grizzlies :: NBA LEAGUE PASS | SUNS LIVE | ARIZONA'S FAMILY 3TV | DAZN MEM | SUNS LIVE | DAZN MEM | ARIZONA'S FAMILY 3TV",
-   "Utah Jazz x Cleveland Cavaliers :: NBA LEAGUE PASS | KJZZ-TV | JAZZ+ | DAZN CLE | DAZN CLE | KJZZ-TV | JAZZ+"
+   "Indiana Pacers x LA Clippers :: NBA LEAGUE PASS | DAZN IND | CLIPPERVISION | CLIPPERVISION | DAZN IND",
+   "Philadelphia 76ers x Charlotte Hornets :: NBA LEAGUE PASS",
+   "New York Knicks x Cleveland Cavaliers :: NBCSN | NBCSN",
+   "Sacramento Kings x Orlando Magic :: NBA LEAGUE PASS"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-19": 160,
     "2026-12-20": 97,
     "2026-12-21": 12,
     "2026-12-22": 13,
     "2026-12-23": 14,
     "2026-12-24": 1,
     "2026-12-26": 70,
-    "2026-12-27": 1
+    "2026-12-27": 24
    },
    "data_divergente": [],
-   "com": 121,
-   "sem": 10,
+   "com": 91,
+   "sem": 4,
    "da_memoria": 0,
    "sem_placar": [
-    "20/12 10:00 Vaduz x Lugano [Liga Suíça]",
-    "20/12 11:30 Rangers x Hearts [Campeonato Escocês]",
-    "20/12 12:00 Hamburgo x Bayern de Munique [Bundesliga Feminina]",
-    "20/12 13:00 Al-Nassr x Al-Kholood [Supercopa Saudita]",
-    "20/12 15:30 Ferroviária x Palmeiras [Paulistão Feminino]",
-    "20/12 16:00 Logroño x Barcelona [Copa da Rainha]",
     "21/12 14:00 Wolfsburg x Union Berlin [Bundesliga Feminina]",
     "22/12 17:00 Inter de Milão x Lazio [Supercopa da Itália]",
     "23/12 10:00 Modena x Palermo [Serie B Italiana]",
