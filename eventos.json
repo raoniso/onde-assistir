@@ -107,6 +107,33 @@
  },
  {
   "date": "2026-12-21",
+  "t": "15:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Copa Maria Bonita",
+  "detail": "Semifinal",
+  "match": "Sport Recife x Sampaio Corrêa",
+  "ch": [
+   {
+    "n": "Globo (Pe)",
+    "y": "free"
+   },
+   {
+    "n": "Canal GOAT (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgoatbr"
+   },
+   {
+    "n": "Canalgolbrasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgolbrasil"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-12-21",
   "t": "15:45",
   "sport": "Futebol",
   "g": "M",
@@ -215,6 +242,29 @@
   "v": 2,
   "pl": "soccer/por.1|20261221|401885362|c",
   "espn": "FC Famalicao x FC Porto"
+ },
+ {
+  "date": "2026-12-21",
+  "t": "20:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Copa Maria Bonita",
+  "detail": "Semifinal",
+  "match": "ABC/União x Piripiri",
+  "ch": [
+   {
+    "n": "Canal GOAT (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgoatbr"
+   },
+   {
+    "n": "Canalgolbrasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgolbrasil"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2026-12-21",

@@ -22,15 +22,15 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 21/12 06:23 BRT — janela 2026-12-21 a 2026-12-27",
-   "  ✓ mantosdofutebol: 15 evento(s)",
+   "Coleta 21/12 16:18 BRT — janela 2026-12-21 a 2026-12-27",
+   "  ✓ mantosdofutebol: 17 evento(s)",
    "  ✓ goal (2º guia): 11 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 12 evento(s)",
    "  ✓ ESPN NBA: 54 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 91 jogo(s) com endereço na ESPN, 4 sem",
-   "TOTAL: 95 eventos → eventos.json",
+   "  ✓ placar: 91 jogo(s) com endereço na ESPN, 6 sem",
+   "TOTAL: 97 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -42,7 +42,7 @@
      {
       "cabecalho": "Segunda – 21/12",
       "data": "2026-12-21",
-      "jogos": 9
+      "jogos": 11
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -58,11 +58,6 @@
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
      {
-      "cabecalho": "Segunda – 21/12",
-      "data": "2026-12-21",
-      "jogos": 9
-     },
-     {
       "cabecalho": "Terça – 22/12",
       "data": "2026-12-22",
       "jogos": 3
@@ -74,7 +69,7 @@
      }
     ],
     "jogos_sem_cabecalho": 0,
-    "jogos_sem_canal": 1,
+    "jogos_sem_canal": 0,
     "jogos_sem_competicao": 0,
     "futsal_descartados": 0,
     "linhas_emendadas": [],
@@ -85,7 +80,7 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 316919,
+   "bytes": 317444,
    "tabelas": 4,
    "dias": [
     {
@@ -135,10 +130,12 @@
    },
    "data_divergente": [],
    "com": 91,
-   "sem": 4,
+   "sem": 6,
    "da_memoria": 0,
    "sem_placar": [
     "21/12 14:00 Wolfsburg x Union Berlin [Bundesliga Feminina]",
+    "21/12 15:30 Sport Recife x Sampaio Corrêa [Copa Maria Bonita]",
+    "21/12 20:30 ABC/União x Piripiri [Copa Maria Bonita]",
     "22/12 17:00 Inter de Milão x Lazio [Supercopa da Itália]",
     "23/12 10:00 Modena x Palermo [Serie B Italiana]",
     "23/12 13:00 Al-Ahli x Al-Nassr [Supercopa Saudita]"
