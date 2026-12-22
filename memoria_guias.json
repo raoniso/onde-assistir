@@ -1,242 +1,8 @@
 {
  "build": "2026-11-21-b",
  "mantos": {
-  "2026-12-21": {
-   "lido_em": "21/12 22:40",
-   "jogos": [
-    {
-     "date": "2026-12-21",
-     "t": "11:45",
-     "sport": "Futebol",
-     "g": "M",
-     "country": "Mundial",
-     "league": "Liga Saudita",
-     "detail": "—",
-     "match": "Al-Riyadh x Al-Hilal",
-     "ch": [
-      {
-       "n": "Canal GOAT (YouTube)",
-       "y": "free",
-       "u": "https://www.youtube.com/@canalgoatbr"
-      }
-     ],
-     "v": 1
-    },
-    {
-     "date": "2026-12-21",
-     "t": "14:00",
-     "sport": "Futebol",
-     "g": "M",
-     "country": "Mundial",
-     "league": "Liga Saudita",
-     "detail": "—",
-     "match": "Al-Ittihad x Al-Shabab",
-     "ch": [
-      {
-       "n": "Canal GOAT (YouTube)",
-       "y": "free",
-       "u": "https://www.youtube.com/@canalgoatbr"
-      },
-      {
-       "n": "XSports",
-       "y": "free"
-      },
-      {
-       "n": "SporTV 2",
-       "y": "tv"
-      }
-     ],
-     "v": 1
-    },
-    {
-     "date": "2026-12-21",
-     "t": "14:00",
-     "sport": "Futebol",
-     "g": "M",
-     "country": "Europa (demais)",
-     "league": "Campeonato Turco",
-     "detail": "—",
-     "match": "Trabzonspor x Kocaelispor",
-     "ch": [
-      {
-       "n": "ESPN 3",
-       "y": "tv"
-      },
-      {
-       "n": "Disney+",
-       "y": "stream"
-      }
-     ],
-     "v": 1
-    },
-    {
-     "date": "2026-12-21",
-     "t": "14:00",
-     "sport": "Futebol",
-     "g": "F",
-     "country": "Alemanha",
-     "league": "Bundesliga Feminina",
-     "detail": "—",
-     "match": "Wolfsburg x Union Berlin",
-     "ch": [
-      {
-       "n": "DAZN",
-       "y": "stream"
-      }
-     ],
-     "v": 1
-    },
-    {
-     "date": "2026-12-21",
-     "t": "15:30",
-     "sport": "Futebol",
-     "g": "M",
-     "country": "Mundial",
-     "league": "Copa Maria Bonita",
-     "detail": "Semifinal",
-     "match": "Sport Recife x Sampaio Corrêa",
-     "ch": [
-      {
-       "n": "Globo (Pe)",
-       "y": "free"
-      },
-      {
-       "n": "Canal GOAT (YouTube)",
-       "y": "free",
-       "u": "https://www.youtube.com/@canalgoatbr"
-      },
-      {
-       "n": "Canalgolbrasil (YouTube)",
-       "y": "free",
-       "u": "https://www.youtube.com/@canalgolbrasil"
-      }
-     ],
-     "v": 1
-    },
-    {
-     "date": "2026-12-21",
-     "t": "15:45",
-     "sport": "Futebol",
-     "g": "M",
-     "country": "Europa (demais)",
-     "league": "Liga Portugal",
-     "detail": "—",
-     "match": "Rio Ave x Benfica",
-     "ch": [
-      {
-       "n": "ESPN 4",
-       "y": "tv"
-      },
-      {
-       "n": "Disney+",
-       "y": "stream"
-      }
-     ],
-     "v": 1
-    },
-    {
-     "date": "2026-12-21",
-     "t": "16:30",
-     "sport": "Futebol",
-     "g": "M",
-     "country": "Espanha",
-     "league": "LaLiga 2",
-     "detail": "—",
-     "match": "Celta de Vigo B x Eldense",
-     "ch": [
-      {
-       "n": "DAZN",
-       "y": "stream"
-      }
-     ],
-     "v": 1
-    },
-    {
-     "date": "2026-12-21",
-     "t": "17:00",
-     "sport": "Futebol",
-     "g": "M",
-     "country": "Inglaterra",
-     "league": "Premier League",
-     "detail": "—",
-     "match": "Chelsea x Aston Villa",
-     "ch": [
-      {
-       "n": "ESPN",
-       "y": "tv"
-      },
-      {
-       "n": "Disney+",
-       "y": "stream"
-      }
-     ],
-     "v": 1
-    },
-    {
-     "date": "2026-12-21",
-     "t": "17:00",
-     "sport": "Futebol",
-     "g": "M",
-     "country": "Espanha",
-     "league": "LaLiga",
-     "detail": "—",
-     "match": "Athletic Bilbao x Real Bétis",
-     "ch": [
-      {
-       "n": "Transmissão a confirmar",
-       "y": "tv"
-      }
-     ],
-     "v": 1
-    },
-    {
-     "date": "2026-12-21",
-     "t": "17:45",
-     "sport": "Futebol",
-     "g": "M",
-     "country": "Europa (demais)",
-     "league": "Liga Portugal",
-     "detail": "—",
-     "match": "Famalicão x Porto",
-     "ch": [
-      {
-       "n": "ESPN 4",
-       "y": "tv"
-      },
-      {
-       "n": "Disney+",
-       "y": "stream"
-      }
-     ],
-     "v": 1
-    },
-    {
-     "date": "2026-12-21",
-     "t": "20:30",
-     "sport": "Futebol",
-     "g": "M",
-     "country": "Mundial",
-     "league": "Copa Maria Bonita",
-     "detail": "Semifinal",
-     "match": "ABC/União x Piripiri",
-     "ch": [
-      {
-       "n": "Canal GOAT (YouTube)",
-       "y": "free",
-       "u": "https://www.youtube.com/@canalgoatbr"
-      },
-      {
-       "n": "Canalgolbrasil (YouTube)",
-       "y": "free",
-       "u": "https://www.youtube.com/@canalgolbrasil"
-      }
-     ],
-     "v": 1
-    }
-   ]
-  },
   "2026-12-22": {
-   "lido_em": "21/12 22:40",
+   "lido_em": "22/12 06:14",
    "jogos": [
     {
      "date": "2026-12-22",
@@ -305,7 +71,7 @@
    ]
   },
   "2026-12-23": {
-   "lido_em": "21/12 22:40",
+   "lido_em": "22/12 06:14",
    "jogos": [
     {
      "date": "2026-12-23",
@@ -380,107 +146,98 @@
       }
      ],
      "v": 1
+    },
+    {
+     "date": "2026-12-23",
+     "t": "15:00",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Mundial",
+     "league": "Campeonato Egípcio",
+     "detail": "—",
+     "match": "Smouha x Pyramids",
+     "ch": [
+      {
+       "n": "LINKALVIVERDE (YouTube)",
+       "y": "free",
+       "u": "https://www.youtube.com/@LINKALVIVERDE"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-23",
+     "t": "15:00",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Mundial",
+     "league": "Campeonato Egípcio",
+     "detail": "—",
+     "match": "Zamalek x El Gaish",
+     "ch": [
+      {
+       "n": "LINKALVIVERDE (YouTube)",
+       "y": "free",
+       "u": "https://www.youtube.com/@LINKALVIVERDE"
+      }
+     ],
+     "v": 1
     }
    ]
-  }
- },
- "goal": {
-  "2026-12-21": {
-   "lido_em": "21/12 22:40",
+  },
+  "2026-12-24": {
+   "lido_em": "22/12 06:14",
    "jogos": [
     {
-     "date": "2026-12-21",
-     "t": "11:45",
+     "date": "2026-12-24",
+     "t": "15:00",
      "sport": "Futebol",
      "g": "M",
      "country": "Mundial",
-     "league": "Campeonato Saudita",
+     "league": "Campeonato Egípcio",
      "detail": "—",
-     "match": "Al Riyadh x Al Hilal",
+     "match": "Ceramica Cleopatra x Al Ahly",
      "ch": [
       {
-       "n": "Canal GOAT",
-       "y": "free"
+       "n": "LINKALVIVERDE (YouTube)",
+       "y": "free",
+       "u": "https://www.youtube.com/@LINKALVIVERDE"
       }
      ],
      "v": 1
     },
     {
-     "date": "2026-12-21",
-     "t": "14:00",
-     "sport": "Futebol",
-     "g": "M",
-     "country": "Europa (demais)",
-     "league": "Campeonato Turco",
-     "detail": "—",
-     "match": "Trabzonspor x Kocaelispor",
-     "ch": [
-      {
-       "n": "ESPN 3",
-       "y": "tv"
-      },
-      {
-       "n": "Disney+",
-       "y": "stream"
-      }
-     ],
-     "v": 1
-    },
-    {
-     "date": "2026-12-21",
-     "t": "14:00",
+     "date": "2026-12-24",
+     "t": "15:00",
      "sport": "Futebol",
      "g": "M",
      "country": "Mundial",
-     "league": "Campeonato Saudita",
+     "league": "Campeonato Egípcio",
      "detail": "—",
-     "match": "Al Ittihad x Al Shabab",
+     "match": "Petrojet x Modern Sport",
      "ch": [
       {
-       "n": "Canal GOAT",
-       "y": "free"
-      },
-      {
-       "n": "XSports",
-       "y": "free"
-      },
-      {
-       "n": "SporTV",
-       "y": "tv"
+       "n": "LINKALVIVERDE (YouTube)",
+       "y": "free",
+       "u": "https://www.youtube.com/@LINKALVIVERDE"
       }
      ],
      "v": 1
-    },
+    }
+   ]
+  },
+  "2026-12-26": {
+   "lido_em": "22/12 06:14",
+   "jogos": [
     {
-     "date": "2026-12-21",
-     "t": "15:45",
-     "sport": "Futebol",
-     "g": "M",
-     "country": "Europa (demais)",
-     "league": "Campeonato Português",
-     "detail": "—",
-     "match": "Rio Ave x Benfica",
-     "ch": [
-      {
-       "n": "ESPN 4",
-       "y": "tv"
-      },
-      {
-       "n": "Disney+",
-       "y": "stream"
-      }
-     ],
-     "v": 1
-    },
-    {
-     "date": "2026-12-21",
-     "t": "17:00",
+     "date": "2026-12-26",
+     "t": "09:30",
      "sport": "Futebol",
      "g": "M",
      "country": "Inglaterra",
-     "league": "Campeonato Inglês",
+     "league": "Premier League",
      "detail": "—",
-     "match": "Chelsea x Aston Villa",
+     "match": "Aston Villa x Leeds United",
      "ch": [
       {
        "n": "ESPN",
@@ -494,35 +251,31 @@
      "v": 1
     },
     {
-     "date": "2026-12-21",
-     "t": "17:00",
+     "date": "2026-12-26",
+     "t": "09:30",
      "sport": "Futebol",
      "g": "M",
-     "country": "Espanha",
-     "league": "Campeonato Espanhol",
+     "country": "Europa (demais)",
+     "league": "Campeonato Belga",
      "detail": "—",
-     "match": "Athletic Bilbao x Real Betis",
+     "match": "Club Brugge x Sporting Charleroi",
      "ch": [
       {
-       "n": "SportyNet",
-       "y": "free"
-      },
-      {
-       "n": "SportyNet (YouTube)",
-       "y": "free"
+       "n": "DAZN",
+       "y": "stream"
       }
      ],
      "v": 1
     },
     {
-     "date": "2026-12-21",
-     "t": "17:45",
+     "date": "2026-12-26",
+     "t": "09:30",
      "sport": "Futebol",
      "g": "M",
-     "country": "Europa (demais)",
-     "league": "Campeonato Português",
+     "country": "Inglaterra",
+     "league": "Championship",
      "detail": "—",
-     "match": "Famalicão x Porto",
+     "match": "Sheffield United x Middlesbrough",
      "ch": [
       {
        "n": "ESPN 4",
@@ -534,11 +287,449 @@
       }
      ],
      "v": 1
+    },
+    {
+     "date": "2026-12-26",
+     "t": "12:00",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Inglaterra",
+     "league": "Premier League",
+     "detail": "—",
+     "match": "Everton x Sunderland",
+     "ch": [
+      {
+       "n": "ESPN Brasil (YouTube)",
+       "y": "free",
+       "u": "https://www.youtube.com/@espnbrasil"
+      },
+      {
+       "n": "Disney+",
+       "y": "stream"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-26",
+     "t": "12:00",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Inglaterra",
+     "league": "Premier League",
+     "detail": "—",
+     "match": "Fulham x Brighton",
+     "ch": [
+      {
+       "n": "ESPN",
+       "y": "tv"
+      },
+      {
+       "n": "Disney+",
+       "y": "stream"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-26",
+     "t": "12:00",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Inglaterra",
+     "league": "Premier League",
+     "detail": "—",
+     "match": "Ipswich Town x Bretford",
+     "ch": [
+      {
+       "n": "ESPN 4",
+       "y": "tv"
+      },
+      {
+       "n": "Disney+",
+       "y": "stream"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-26",
+     "t": "12:00",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Inglaterra",
+     "league": "Premier League",
+     "detail": "—",
+     "match": "Tottenham x Bournemouth",
+     "ch": [
+      {
+       "n": "Disney+",
+       "y": "stream"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-26",
+     "t": "12:00",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Europa (demais)",
+     "league": "Campeonato Escocês",
+     "detail": "—",
+     "match": "Celtic x Motherwell",
+     "ch": [
+      {
+       "n": "Canalgolbrasil (YouTube)",
+       "y": "free",
+       "u": "https://www.youtube.com/@canalgolbrasil"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-26",
+     "t": "12:00",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Inglaterra",
+     "league": "Championship",
+     "detail": "—",
+     "match": "Blackburn Rovers x Birmingham City",
+     "ch": [
+      {
+       "n": "ESPN 2",
+       "y": "tv"
+      },
+      {
+       "n": "Disney+",
+       "y": "stream"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-26",
+     "t": "14:30",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Inglaterra",
+     "league": "Premier League",
+     "detail": "—",
+     "match": "Hull City x Liverpool",
+     "ch": [
+      {
+       "n": "ESPN",
+       "y": "tv"
+      },
+      {
+       "n": "Disney+",
+       "y": "stream"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-26",
+     "t": "14:45",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Europa (demais)",
+     "league": "Campeonato Escocês",
+     "detail": "—",
+     "match": "Kilmarnock x Rangers",
+     "ch": [
+      {
+       "n": "Canalgolbrasil (YouTube)",
+       "y": "free",
+       "u": "https://www.youtube.com/@canalgolbrasil"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-26",
+     "t": "16:45",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Europa (demais)",
+     "league": "Campeonato Belga",
+     "detail": "—",
+     "match": "Standard Liége x Union Saint-Gilloise",
+     "ch": [
+      {
+       "n": "DAZN",
+       "y": "stream"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-26",
+     "t": "17:00",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Inglaterra",
+     "league": "Premier League",
+     "detail": "—",
+     "match": "Newcastle x Manchester City",
+     "ch": [
+      {
+       "n": "ESPN",
+       "y": "tv"
+      },
+      {
+       "n": "Disney+",
+       "y": "stream"
+      }
+     ],
+     "v": 1
     }
    ]
   },
+  "2026-12-27": {
+   "lido_em": "22/12 06:14",
+   "jogos": [
+    {
+     "date": "2026-12-27",
+     "t": "08:30",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Itália",
+     "league": "Serie B Italiana",
+     "detail": "—",
+     "match": "Modena x Palermo",
+     "ch": [
+      {
+       "n": "SportyNet (YouTube)",
+       "y": "free",
+       "u": "https://www.youtube.com/@SportyNetBrasil"
+      },
+      {
+       "n": "SportyNet",
+       "y": "free"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-27",
+     "t": "09:00",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Europa (demais)",
+     "league": "Campeonato Escocês",
+     "detail": "—",
+     "match": "Hearts x Hibernian",
+     "ch": [
+      {
+       "n": "YouTube.Com/Canalgolbrasil",
+       "y": "free"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-27",
+     "t": "09:30",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Europa (demais)",
+     "league": "Campeonato Belga",
+     "detail": "—",
+     "match": "Anderlecht x St. Truiden",
+     "ch": [
+      {
+       "n": "DAZN",
+       "y": "stream"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-27",
+     "t": "11:00",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Inglaterra",
+     "league": "Premier League",
+     "detail": "—",
+     "match": "Coventry City x Chelsea",
+     "ch": [
+      {
+       "n": "ESPN",
+       "y": "tv"
+      },
+      {
+       "n": "Disney+",
+       "y": "stream"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-27",
+     "t": "12:00",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Mundial",
+     "league": "Campeonato Egípcio",
+     "detail": "—",
+     "match": "Enppi x National Bank",
+     "ch": [
+      {
+       "n": "LINKALVIVERDE (YouTube)",
+       "y": "free",
+       "u": "https://www.youtube.com/@LINKALVIVERDE"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-27",
+     "t": "12:30",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Europa (demais)",
+     "league": "Liga Portugal",
+     "detail": "—",
+     "match": "Santa Clara x Estrela Amadora",
+     "ch": [
+      {
+       "n": "ESPN Brasil (YouTube)",
+       "y": "free",
+       "u": "https://www.youtube.com/@espnbrasil"
+      },
+      {
+       "n": "Disney+",
+       "y": "stream"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-27",
+     "t": "13:00",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Mundial",
+     "league": "AFC Champions League",
+     "detail": "—",
+     "match": "Al-Nassr x Al Wasl",
+     "ch": [
+      {
+       "n": "ESPN 4",
+       "y": "tv"
+      },
+      {
+       "n": "Disney+",
+       "y": "stream"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-27",
+     "t": "13:30",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Inglaterra",
+     "league": "Premier League",
+     "detail": "—",
+     "match": "Manchester United x Nottingham Forest",
+     "ch": [
+      {
+       "n": "ESPN",
+       "y": "tv"
+      },
+      {
+       "n": "Disney+",
+       "y": "stream"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-27",
+     "t": "14:30",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Europa (demais)",
+     "league": "Campeonato Belga",
+     "detail": "—",
+     "match": "Gent x Royal Antwerp",
+     "ch": [
+      {
+       "n": "DAZN",
+       "y": "stream"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-27",
+     "t": "15:00",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Brasil",
+     "league": "Supercopa Maranhense",
+     "detail": "—",
+     "match": "IAPE x Olimpia",
+     "ch": [
+      {
+       "n": "Totalesportes (YouTube)",
+       "y": "free",
+       "u": "https://www.youtube.com/@totalesportes"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-27",
+     "t": "15:00",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Mundial",
+     "league": "Campeonato Egípcio",
+     "detail": "—",
+     "match": "Pyramids x Zamalek",
+     "ch": [
+      {
+       "n": "LINKALVIVERDE (YouTube)",
+       "y": "free",
+       "u": "https://www.youtube.com/@LINKALVIVERDE"
+      }
+     ],
+     "v": 1
+    },
+    {
+     "date": "2026-12-27",
+     "t": "16:00",
+     "sport": "Futebol",
+     "g": "M",
+     "country": "Inglaterra",
+     "league": "Premier League",
+     "detail": "—",
+     "match": "Crystal Palace x Arsenal",
+     "ch": [
+      {
+       "n": "CazéTV (YouTube)",
+       "y": "free",
+       "u": "https://www.youtube.com/@CazeTV"
+      },
+      {
+       "n": "Disney+",
+       "y": "stream"
+      }
+     ],
+     "v": 1
+    }
+   ]
+  }
+ },
+ "goal": {
   "2026-12-22": {
-   "lido_em": "21/12 22:40",
+   "lido_em": "22/12 06:14",
    "jogos": [
     {
      "date": "2026-12-22",
@@ -606,7 +797,7 @@
    ]
   },
   "2026-12-23": {
-   "lido_em": "21/12 22:40",
+   "lido_em": "22/12 06:14",
    "jogos": [
     {
      "date": "2026-12-23",
@@ -634,276 +825,251 @@
  },
  "espn": {
   "Champions League": {
-   "2026-12-21": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
-    "jogos": []
-   },
    "2026-12-22": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-23": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-24": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-25": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-26": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-27": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
+    "jogos": []
+   },
+   "2026-12-28": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    }
   },
   "Copa do Brasil": {
-   "2026-12-21": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
-    "jogos": []
-   },
    "2026-12-22": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-23": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-24": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-25": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-26": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-27": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
+    "jogos": []
+   },
+   "2026-12-28": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    }
   },
   "Brasileirão Série A": {
-   "2026-12-21": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
-    "jogos": []
-   },
    "2026-12-22": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-23": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-24": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-25": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-26": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-27": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
+    "jogos": []
+   },
+   "2026-12-28": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    }
   },
   "Brasileirão Série B": {
-   "2026-12-21": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
-    "jogos": []
-   },
    "2026-12-22": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-23": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-24": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-25": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-26": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-27": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
+    "jogos": []
+   },
+   "2026-12-28": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    }
   },
   "Copa Libertadores": {
-   "2026-12-21": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
-    "jogos": []
-   },
    "2026-12-22": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-23": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-24": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-25": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-26": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-27": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
+    "jogos": []
+   },
+   "2026-12-28": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    }
   },
   "Copa Sul-Americana": {
-   "2026-12-21": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
-    "jogos": []
-   },
    "2026-12-22": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-23": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-24": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-25": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-26": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-27": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
+    "jogos": []
+   },
+   "2026-12-28": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    }
   },
   "Premier League": {
-   "2026-12-21": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
-    "jogos": [
-     {
-      "date": "2026-12-21",
-      "t": "17:00",
-      "sport": "Futebol",
-      "g": "M",
-      "country": "Inglaterra",
-      "league": "Premier League",
-      "detail": "Tabela oficial",
-      "match": "Chelsea x Aston Villa",
-      "ch": [
-       {
-        "n": "Transmissão a confirmar",
-        "y": "tv"
-       }
-      ],
-      "v": 1,
-      "_id": "401879202",
-      "_q": "20261221"
-     }
-    ]
-   },
    "2026-12-22": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-23": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-24": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-25": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-26": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": [
      {
       "date": "2026-12-26",
@@ -1041,8 +1207,8 @@
     ]
    },
    "2026-12-27": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": [
      {
       "date": "2026-12-27",
@@ -1102,506 +1268,314 @@
       "_q": "20261227"
      }
     ]
+   },
+   "2026-12-28": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
+    "jogos": []
    }
   },
   "La Liga": {
-   "2026-12-21": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
-    "jogos": [
-     {
-      "date": "2026-12-21",
-      "t": "17:00",
-      "sport": "Futebol",
-      "g": "M",
-      "country": "Espanha",
-      "league": "La Liga",
-      "detail": "Tabela oficial",
-      "match": "Athletic Club x Real Betis",
-      "ch": [
-       {
-        "n": "Transmissão a confirmar",
-        "y": "tv"
-       }
-      ],
-      "v": 1,
-      "_id": "401882765",
-      "_q": "20261221"
-     }
-    ]
-   },
    "2026-12-22": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-23": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-24": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-25": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-26": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-27": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
+    "jogos": []
+   },
+   "2026-12-28": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    }
   },
   "Bundesliga": {
-   "2026-12-21": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
-    "jogos": []
-   },
    "2026-12-22": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-23": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-24": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-25": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-26": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-27": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
+    "jogos": []
+   },
+   "2026-12-28": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    }
   },
   "Campeonato Italiano": {
-   "2026-12-21": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
-    "jogos": []
-   },
    "2026-12-22": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-23": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-24": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-25": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-26": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-27": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
+    "jogos": []
+   },
+   "2026-12-28": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    }
   },
   "Campeonato Francês": {
-   "2026-12-21": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
-    "jogos": []
-   },
    "2026-12-22": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-23": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-24": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-25": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-26": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-27": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
+    "jogos": []
+   },
+   "2026-12-28": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    }
   },
   "Amistoso": {
-   "2026-12-21": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
-    "jogos": []
-   },
    "2026-12-22": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-23": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-24": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-25": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-26": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-27": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
+    "jogos": []
+   },
+   "2026-12-28": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    }
   },
   "UEFA Nations League": {
-   "2026-12-21": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
-    "jogos": []
-   },
    "2026-12-22": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-23": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-24": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-25": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-26": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-27": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
+    "jogos": []
+   },
+   "2026-12-28": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    }
   },
   "Eliminatórias Sul-Americanas": {
-   "2026-12-21": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
-    "jogos": []
-   },
    "2026-12-22": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-23": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-24": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-25": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-26": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-27": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
+    "jogos": []
+   },
+   "2026-12-28": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    }
   },
   "Eliminatórias da Euro": {
-   "2026-12-21": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
-    "jogos": []
-   },
    "2026-12-22": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-23": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-24": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-25": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-26": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-27": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
+    "jogos": []
+   },
+   "2026-12-28": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    }
   },
   "NBA": {
-   "2026-12-20": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
-    "jogos": [
-     {
-      "date": "2026-12-21",
-      "t": "00:00",
-      "sport": "Basquete",
-      "g": "M",
-      "country": "EUA/Canadá",
-      "league": "NBA",
-      "detail": "—",
-      "match": "Indiana Pacers x LA Clippers",
-      "ch": [
-       {
-        "n": "NBA League Pass",
-        "y": "stream"
-       }
-      ],
-      "v": 1,
-      "_id": "401910158",
-      "_q": "20261220"
-     }
-    ]
-   },
    "2026-12-21": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": [
-     {
-      "date": "2026-12-21",
-      "t": "21:00",
-      "sport": "Basquete",
-      "g": "M",
-      "country": "EUA/Canadá",
-      "league": "NBA",
-      "detail": "—",
-      "match": "Philadelphia 76ers x Charlotte Hornets",
-      "ch": [
-       {
-        "n": "NBA League Pass",
-        "y": "stream"
-       }
-      ],
-      "v": 1,
-      "_id": "401910159",
-      "_q": "20261221"
-     },
-     {
-      "date": "2026-12-21",
-      "t": "21:00",
-      "sport": "Basquete",
-      "g": "M",
-      "country": "EUA/Canadá",
-      "league": "NBA",
-      "detail": "—",
-      "match": "New York Knicks x Cleveland Cavaliers",
-      "ch": [
-       {
-        "n": "NBA League Pass",
-        "y": "stream"
-       }
-      ],
-      "v": 1,
-      "_id": "401910160",
-      "_q": "20261221"
-     },
-     {
-      "date": "2026-12-21",
-      "t": "21:00",
-      "sport": "Basquete",
-      "g": "M",
-      "country": "EUA/Canadá",
-      "league": "NBA",
-      "detail": "—",
-      "match": "Sacramento Kings x Orlando Magic",
-      "ch": [
-       {
-        "n": "NBA League Pass",
-        "y": "stream"
-       }
-      ],
-      "v": 1,
-      "_id": "401910161",
-      "_q": "20261221"
-     },
-     {
-      "date": "2026-12-21",
-      "t": "21:30",
-      "sport": "Basquete",
-      "g": "M",
-      "country": "EUA/Canadá",
-      "league": "NBA",
-      "detail": "—",
-      "match": "Portland Trail Blazers x Brooklyn Nets",
-      "ch": [
-       {
-        "n": "NBA League Pass",
-        "y": "stream"
-       }
-      ],
-      "v": 1,
-      "_id": "401910162",
-      "_q": "20261221"
-     },
-     {
-      "date": "2026-12-21",
-      "t": "21:30",
-      "sport": "Basquete",
-      "g": "M",
-      "country": "EUA/Canadá",
-      "league": "NBA",
-      "detail": "—",
-      "match": "Chicago Bulls x Miami Heat",
-      "ch": [
-       {
-        "n": "NBA League Pass",
-        "y": "stream"
-       }
-      ],
-      "v": 1,
-      "_id": "401910163",
-      "_q": "20261221"
-     },
-     {
-      "date": "2026-12-21",
-      "t": "22:00",
-      "sport": "Basquete",
-      "g": "M",
-      "country": "EUA/Canadá",
-      "league": "NBA",
-      "detail": "—",
-      "match": "Phoenix Suns x Minnesota Timberwolves",
-      "ch": [
-       {
-        "n": "NBA League Pass",
-        "y": "stream"
-       }
-      ],
-      "v": 1,
-      "_id": "401910164",
-      "_q": "20261221"
-     },
-     {
-      "date": "2026-12-21",
-      "t": "22:00",
-      "sport": "Basquete",
-      "g": "M",
-      "country": "EUA/Canadá",
-      "league": "NBA",
-      "detail": "—",
-      "match": "Memphis Grizzlies x New Orleans Pelicans",
-      "ch": [
-       {
-        "n": "NBA League Pass",
-        "y": "stream"
-       }
-      ],
-      "v": 1,
-      "_id": "401910165",
-      "_q": "20261221"
-     },
-     {
-      "date": "2026-12-21",
-      "t": "22:00",
-      "sport": "Basquete",
-      "g": "M",
-      "country": "EUA/Canadá",
-      "league": "NBA",
-      "detail": "—",
-      "match": "Milwaukee Bucks x San Antonio Spurs",
-      "ch": [
-       {
-        "n": "NBA League Pass",
-        "y": "stream"
-       }
-      ],
-      "v": 1,
-      "_id": "401910166",
-      "_q": "20261221"
-     },
      {
       "date": "2026-12-22",
       "t": "00:00",
@@ -1643,8 +1617,8 @@
     ]
    },
    "2026-12-22": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": [
      {
       "date": "2026-12-22",
@@ -1706,8 +1680,8 @@
     ]
    },
    "2026-12-23": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": [
      {
       "date": "2026-12-23",
@@ -2005,13 +1979,13 @@
     ]
    },
    "2026-12-24": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-25": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": [
      {
       "date": "2026-12-25",
@@ -2151,8 +2125,8 @@
     ]
    },
    "2026-12-26": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": [
      {
       "date": "2026-12-26",
@@ -2309,8 +2283,8 @@
     ]
    },
    "2026-12-27": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": [
      {
       "date": "2026-12-27",
@@ -2541,60 +2515,90 @@
       "_q": "20261227"
      }
     ]
-   }
-  },
-  "NFL": {
-   "2026-12-20": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
-    "jogos": []
    },
-   "2026-12-21": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+   "2026-12-28": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": [
      {
-      "date": "2026-12-21",
-      "t": "22:15",
-      "sport": "Futebol Americano",
+      "date": "2026-12-28",
+      "t": "21:30",
+      "sport": "Basquete",
       "g": "M",
       "country": "EUA/Canadá",
-      "league": "NFL",
+      "league": "NBA",
       "detail": "—",
-      "match": "New England Patriots x Kansas City Chiefs",
+      "match": "New Orleans Pelicans x Toronto Raptors",
       "ch": [
        {
-        "n": "ESPN",
-        "y": "tv"
-       },
-       {
-        "n": "Disney+",
-        "y": "stream"
-       },
-       {
-        "n": "NFL Game Pass",
+        "n": "NBA League Pass",
         "y": "stream"
        }
       ],
       "v": 1,
-      "_id": "401873139",
-      "_q": "20261221"
+      "_id": "401910207",
+      "_q": "20261228"
+     },
+     {
+      "date": "2026-12-28",
+      "t": "22:00",
+      "sport": "Basquete",
+      "g": "M",
+      "country": "EUA/Canadá",
+      "league": "NBA",
+      "detail": "—",
+      "match": "Cleveland Cavaliers x Boston Celtics",
+      "ch": [
+       {
+        "n": "NBA League Pass",
+        "y": "stream"
+       }
+      ],
+      "v": 1,
+      "_id": "401910208",
+      "_q": "20261228"
+     },
+     {
+      "date": "2026-12-28",
+      "t": "23:00",
+      "sport": "Basquete",
+      "g": "M",
+      "country": "EUA/Canadá",
+      "league": "NBA",
+      "detail": "—",
+      "match": "Golden State Warriors x Phoenix Suns",
+      "ch": [
+       {
+        "n": "NBA League Pass",
+        "y": "stream"
+       }
+      ],
+      "v": 1,
+      "_id": "401910209",
+      "_q": "20261228"
      }
     ]
+   }
+  },
+  "NFL": {
+   "2026-12-21": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
+    "jogos": []
    },
    "2026-12-22": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-23": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-24": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": [
      {
       "date": "2026-12-24",
@@ -2626,8 +2630,8 @@
     ]
    },
    "2026-12-25": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": [
      {
       "date": "2026-12-25",
@@ -2689,8 +2693,8 @@
     ]
    },
    "2026-12-26": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": [
      {
       "date": "2026-12-26",
@@ -2733,8 +2737,8 @@
     ]
    },
    "2026-12-27": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": [
      {
       "date": "2026-12-27",
@@ -2948,105 +2952,140 @@
       "_q": "20261227"
      }
     ]
+   },
+   "2026-12-28": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
+    "jogos": [
+     {
+      "date": "2026-12-28",
+      "t": "22:15",
+      "sport": "Futebol Americano",
+      "g": "M",
+      "country": "EUA/Canadá",
+      "league": "NFL",
+      "detail": "—",
+      "match": "New York Giants x Detroit Lions",
+      "ch": [
+       {
+        "n": "ESPN",
+        "y": "tv"
+       },
+       {
+        "n": "Disney+",
+        "y": "stream"
+       },
+       {
+        "n": "NFL Game Pass",
+        "y": "stream"
+       }
+      ],
+      "v": 1,
+      "_id": "401873155",
+      "_q": "20261228"
+     }
+    ]
    }
   },
   "Tênis ATP": {
-   "2026-12-21": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
-    "jogos": []
-   },
    "2026-12-22": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-23": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-24": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-25": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-26": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-27": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
+    "jogos": []
+   },
+   "2026-12-28": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    }
   },
   "Tênis WTA": {
-   "2026-12-21": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
-    "jogos": []
-   },
    "2026-12-22": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-23": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-24": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-25": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-26": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    },
    "2026-12-27": {
-    "lido_em": "21/12 22:40",
-    "em": "2026-12-21T22:40-03:00",
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
+    "jogos": []
+   },
+   "2026-12-28": {
+    "lido_em": "22/12 06:14",
+    "em": "2026-12-22T06:14-03:00",
     "jogos": []
    }
   }
  },
  "datas": {},
  "pl": {
-  "2026-12-21|alriyadh x alhilal|principal": "soccer/ksa.1|20261221|401900900|c",
-  "2026-12-21|alittihad x alshabab|principal": "soccer/ksa.1|20261221|401900903|c",
-  "2026-12-21|trabzonspor x kocaelispor|principal": "soccer/tur.1|20261221|401888220|c",
-  "2026-12-21|rio ave x benfica|principal": "soccer/por.1|20261221|401885360|c",
-  "2026-12-21|celta de vigo b x eldense|B": "soccer/esp.2|20261221|401883300|c",
-  "2026-12-21|chelsea x aston villa|principal": "soccer/eng.1|20261221|401879202|c",
-  "2026-12-21|athletic bilbao x real betis|principal": "soccer/esp.1|20261221|401882765|c",
-  "2026-12-21|famalicao x porto|principal": "soccer/por.1|20261221|401885362|c",
   "2026-12-22|braga x academico de viseu|principal": "soccer/por.1|20261222|401885363|c",
   "2026-12-22|sporting x estoril praia|principal": "soccer/por.1|20261222|401885358|c",
   "2026-12-23|olympiacos x aek atenas|principal": "soccer/gre.1|20261223|401896717|c",
   "2026-12-26|aston villa x leeds united|principal": "soccer/eng.1|20261226|401878737|c",
+  "2026-12-26|club brugge x sporting charleroi|principal": "soccer/bel.1|20261226|401878906|c",
+  "2026-12-26|sheffield united x middlesbrough|principal": "soccer/eng.2|20261226|401879681|c",
   "2026-12-26|everton x sunderland|principal": "soccer/eng.1|20261226|401879197|c",
-  "2026-12-26|fulham x brighton  hove albion|principal": "soccer/eng.1|20261226|401878734|c",
-  "2026-12-26|ipswich town x brentford|principal": "soccer/eng.1|20261226|401879196|c",
-  "2026-12-26|tottenham hotspur x afc bournemouth|principal": "soccer/eng.1|20261226|401878731|c",
+  "2026-12-26|fulham x brighton|principal": "soccer/eng.1|20261226|401878734|c",
+  "2026-12-26|ipswich town x bretford|principal": "soccer/eng.1|20261226|401879196|c",
+  "2026-12-26|tottenham x bournemouth|principal": "soccer/eng.1|20261226|401878731|c",
+  "2026-12-26|celtic x motherwell|principal": "soccer/sco.1|20261226|401878302|c",
+  "2026-12-26|blackburn rovers x birmingham city|principal": "soccer/eng.2|20261226|401880076|c",
   "2026-12-26|hull city x liverpool|principal": "soccer/eng.1|20261226|401878733|c",
-  "2026-12-26|newcastle united x manchester city|principal": "soccer/eng.1|20261226|401878732|c",
+  "2026-12-26|kilmarnock x rangers|principal": "soccer/sco.1|20261226|401878298|c",
+  "2026-12-26|standard liege x union saintgilloise|principal": "soccer/bel.1|20261226|401878898|c",
+  "2026-12-26|newcastle x manchester city|principal": "soccer/eng.1|20261226|401878732|c",
+  "2026-12-27|modena x palermo|principal": "soccer/ita.2|20261227|401899473|c",
   "2026-12-27|coventry city x chelsea|principal": "soccer/eng.1|20261227|401878736|c",
+  "2026-12-27|santa clara x estrela amadora|principal": "soccer/por.1|20261227|401885351|c",
+  "2026-12-27|alnassr x al wasl|principal": "soccer/afc.champions|20261227|401912622|c",
   "2026-12-27|manchester united x nottingham forest|principal": "soccer/eng.1|20261227|401879195|c",
+  "2026-12-27|gent x royal antwerp|principal": "soccer/bel.1|20261227|401878904|c",
   "2026-12-27|crystal palace x arsenal|principal": "soccer/eng.1|20261227|401878735|c"
  }
 }

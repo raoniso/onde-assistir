@@ -7,8 +7,8 @@
    "Brasileirão Série B": 0,
    "Copa Libertadores": 0,
    "Copa Sul-Americana": 0,
-   "Premier League": 11,
-   "La Liga": 1,
+   "Premier League": 10,
+   "La Liga": 0,
    "Bundesliga": 0,
    "Campeonato Italiano": 0,
    "Campeonato Francês": 0,
@@ -22,15 +22,15 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 21/12 22:40 BRT — janela 2026-12-21 a 2026-12-27",
-   "  ✓ mantosdofutebol: 17 evento(s)",
-   "  ✓ goal (2º guia): 11 evento(s)",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 12 evento(s)",
-   "  ✓ ESPN NBA: 54 evento(s)",
+   "Coleta 22/12 06:14 BRT — janela 2026-12-22 a 2026-12-28",
+   "  ✓ mantosdofutebol: 42 evento(s)",
+   "  ✓ goal (2º guia): 4 evento(s)",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 10 evento(s)",
+   "  ✓ ESPN NBA: 48 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 91 jogo(s) com endereço na ESPN, 6 sem",
-   "TOTAL: 97 eventos → eventos.json",
+   "  ✓ placar: 87 jogo(s) com endereço na ESPN, 12 sem",
+   "TOTAL: 99 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -42,7 +42,7 @@
      {
       "cabecalho": "Segunda – 21/12",
       "data": "2026-12-21",
-      "jogos": 11
+      "jogos": 7
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -65,7 +65,22 @@
      {
       "cabecalho": "Quarta – 23/12",
       "data": "2026-12-23",
-      "jogos": 3
+      "jogos": 5
+     },
+     {
+      "cabecalho": "Quinta – 24/12",
+      "data": "2026-12-24",
+      "jogos": 2
+     },
+     {
+      "cabecalho": "Sábado – 26/12",
+      "data": "2026-12-26",
+      "jogos": 13
+     },
+     {
+      "cabecalho": "Domingo – 27/12",
+      "data": "2026-12-27",
+      "jogos": 12
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -80,14 +95,9 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 317354,
-   "tabelas": 4,
+   "bytes": 285443,
+   "tabelas": 3,
    "dias": [
-    {
-     "titulo": "Jogos de segunda, 21 de dezembro de 2026",
-     "data": "2026-12-21",
-     "jogos": 7
-    },
     {
      "titulo": "Jogos de terça, 22 de dezembro de 2026",
      "data": "2026-12-22",
@@ -106,39 +116,45 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 11,
+   "nos_dois": 4,
    "so_no_segundo": [],
    "horario_diferente": []
   },
   "horario_divergente": [],
   "nba_broadcasts": [
-   "Indiana Pacers x LA Clippers :: NBA LEAGUE PASS | DAZN IND | CLIPPERVISION | CLIPPERVISION | DAZN IND",
-   "Philadelphia 76ers x Charlotte Hornets :: NBA LEAGUE PASS",
-   "New York Knicks x Cleveland Cavaliers :: NBCSN | NBCSN",
-   "Sacramento Kings x Orlando Magic :: NBA LEAGUE PASS"
+   "Indiana Pacers x Los Angeles Lakers :: NBA TV | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET + | DAZN IND | NBA TV | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET + | DAZN IND",
+   "Denver Nuggets x LA Clippers :: NBA LEAGUE PASS | CLIPPERVISION | CLIPPERVISION",
+   "Toronto Raptors x Washington Wizards :: NBA LEAGUE PASS | MNMT | MNMT",
+   "Detroit Pistons x Oklahoma City Thunder :: NBC | KSBI | THUNDER APP | NBC | KSBI | THUNDER APP"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-20": 97,
     "2026-12-21": 12,
     "2026-12-22": 13,
-    "2026-12-23": 14,
+    "2026-12-23": 15,
     "2026-12-24": 1,
-    "2026-12-26": 70,
-    "2026-12-27": 24
+    "2026-12-26": 71,
+    "2026-12-27": 24,
+    "2026-12-28": 16
    },
    "data_divergente": [],
-   "com": 91,
-   "sem": 6,
+   "com": 87,
+   "sem": 12,
    "da_memoria": 0,
    "sem_placar": [
-    "21/12 14:00 Wolfsburg x Union Berlin [Bundesliga Feminina]",
-    "21/12 15:30 Sport Recife x Sampaio Corrêa [Copa Maria Bonita]",
-    "21/12 20:30 ABC/União x Piripiri [Copa Maria Bonita]",
     "22/12 17:00 Inter de Milão x Lazio [Supercopa da Itália]",
     "23/12 10:00 Modena x Palermo [Serie B Italiana]",
-    "23/12 13:00 Al-Ahli x Al-Nassr [Supercopa Saudita]"
+    "23/12 13:00 Al-Ahli x Al-Nassr [Supercopa Saudita]",
+    "23/12 15:00 Smouha x Pyramids [Campeonato Egípcio]",
+    "23/12 15:00 Zamalek x El Gaish [Campeonato Egípcio]",
+    "24/12 15:00 Ceramica Cleopatra x Al Ahly [Campeonato Egípcio]",
+    "24/12 15:00 Petrojet x Modern Sport [Campeonato Egípcio]",
+    "27/12 09:00 Hearts x Hibernian [Campeonato Escocês]",
+    "27/12 09:30 Anderlecht x St. Truiden [Campeonato Belga]",
+    "27/12 12:00 Enppi x National Bank [Campeonato Egípcio]",
+    "27/12 15:00 IAPE x Olimpia [Supercopa Maranhense]",
+    "27/12 15:00 Pyramids x Zamalek [Campeonato Egípcio]"
    ]
   }
  },
