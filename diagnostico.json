@@ -22,9 +22,10 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 22/12 19:13 BRT — janela 2026-12-22 a 2026-12-28",
-   "  ✓ mantosdofutebol: 35 evento(s)",
+   "Coleta 22/12 23:38 BRT — janela 2026-12-22 a 2026-12-28",
+   "  ✓ mantosdofutebol: 32 evento(s)",
    "  ✓ goal (2º guia): 4 evento(s)",
+   "  ↺ mantosdofutebol: a página não listou 2026-12-22 (lido em 22/12 19:13) — vale a última leitura",
    "  ✓ ESPN tabelas (futebol, 7 dias): 10 evento(s)",
    "  ✓ ESPN NBA: 48 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
@@ -40,9 +41,9 @@
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
     "dias": [
      {
-      "cabecalho": "Terça – 22/12",
-      "data": "2026-12-22",
-      "jogos": 3
+      "cabecalho": "Quarta – 23/12",
+      "data": "2026-12-23",
+      "jogos": 5
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -90,7 +91,7 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 285466,
+   "bytes": 285597,
    "tabelas": 3,
    "dias": [
     {
@@ -107,7 +108,9 @@
    "linhas_nao_lidas": []
   },
   "memoria": {
-   "mantos": [],
+   "mantos": [
+    "2026-12-22 (lido em 22/12 19:13)"
+   ],
    "goal": []
   },
   "guias": {
@@ -127,8 +130,7 @@
    "lista_geral": {
     "2026-12-21": 12,
     "2026-12-22": 13,
-    "2026-12-23": 15,
-    "2026-12-24": 1,
+    "2026-12-23": 16,
     "2026-12-26": 71,
     "2026-12-27": 24,
     "2026-12-28": 16
@@ -139,10 +141,10 @@
    "da_memoria": 0,
    "sem_placar": [
     "22/12 17:00 Inter de Milão x Lazio [Supercopa da Itália]",
-    "23/12 10:00 Modena x Palermo [Serie B Italiana]",
     "23/12 13:00 Al-Ahli x Al-Nassr [Supercopa Saudita]",
     "23/12 15:00 Smouha x Pyramids [Campeonato Egípcio]",
     "23/12 15:00 Zamalek x El Gaish [Campeonato Egípcio]",
+    "23/12 15:30 Sport Recife x Piripiri-PI [Copa Maria Bonita]",
     "24/12 15:00 Ceramica Cleopatra x Al Ahly [Campeonato Egípcio]",
     "24/12 15:00 Petrojet x Modern Sport [Campeonato Egípcio]",
     "27/12 09:00 Hearts x Hibernian [Campeonato Escocês]",

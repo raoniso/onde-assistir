@@ -159,28 +159,6 @@
  },
  {
   "date": "2026-12-23",
-  "t": "10:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Itália",
-  "league": "Serie B Italiana",
-  "detail": "—",
-  "match": "Modena x Palermo",
-  "ch": [
-   {
-    "n": "SportyNet (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@SportyNetBrasil"
-   },
-   {
-    "n": "SportyNet",
-    "y": "free"
-   }
-  ],
-  "v": 1
- },
- {
-  "date": "2026-12-23",
   "t": "13:00",
   "sport": "Futebol",
   "g": "M",
@@ -203,7 +181,7 @@
     "y": "tv"
    },
    {
-    "n": "SporTV",
+    "n": "SporTV 2",
     "y": "tv"
    }
   ],
@@ -265,6 +243,42 @@
     "n": "LINKALVIVERDE (YouTube)",
     "y": "free",
     "u": "https://www.youtube.com/@LINKALVIVERDE"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2026-12-23",
+  "t": "15:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Copa Maria Bonita",
+  "detail": "FINAL",
+  "match": "Sport Recife x Piripiri-PI",
+  "ch": [
+   {
+    "n": "GE TV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@getv"
+   },
+   {
+    "n": "Canal GOAT (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgoatbr"
+   },
+   {
+    "n": "Canalgolbrasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgolbrasil"
+   },
+   {
+    "n": "Globo (Pe)",
+    "y": "free"
+   },
+   {
+    "n": "SporTV",
+    "y": "tv"
    }
   ],
   "v": 1
