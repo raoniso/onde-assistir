@@ -22,15 +22,16 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 23/12 07:31 BRT — janela 2026-12-23 a 2026-12-29",
-   "  ✓ mantosdofutebol: 32 evento(s)",
-   "  ✓ goal (2º guia): 1 evento(s)",
+   "Coleta 23/12 20:17 BRT — janela 2026-12-23 a 2026-12-29",
+   "  ✓ mantosdofutebol: 50 evento(s)",
+   "  ✓ goal (2º guia): 11 evento(s)",
+   "  ↺ goal (2º guia): a página não listou 2026-12-23 (lido em 23/12 07:31) — vale a última leitura",
    "  ✓ ESPN tabelas (futebol, 7 dias): 13 evento(s)",
    "  ✓ ESPN NBA: 51 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 91 jogo(s) com endereço na ESPN, 11 sem",
-   "TOTAL: 102 eventos → eventos.json",
+   "  ✓ placar: 95 jogo(s) com endereço na ESPN, 12 sem",
+   "TOTAL: 107 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -58,14 +59,9 @@
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
      {
-      "cabecalho": "Quarta – 23/12",
-      "data": "2026-12-23",
-      "jogos": 5
-     },
-     {
       "cabecalho": "Quinta – 24/12",
       "data": "2026-12-24",
-      "jogos": 2
+      "jogos": 1
      },
      {
       "cabecalho": "Sábado – 26/12",
@@ -76,12 +72,27 @@
       "cabecalho": "Domingo – 27/12",
       "data": "2026-12-27",
       "jogos": 12
+     },
+     {
+      "cabecalho": "Segunda – 28/12",
+      "data": "2026-12-28",
+      "jogos": 3
+     },
+     {
+      "cabecalho": "Terça – 29/12",
+      "data": "2026-12-29",
+      "jogos": 6
+     },
+     {
+      "cabecalho": "Quarta – 30/12",
+      "data": "2026-12-30",
+      "jogos": 10
      }
     ],
     "jogos_sem_cabecalho": 0,
     "jogos_sem_canal": 0,
     "jogos_sem_competicao": 0,
-    "futsal_descartados": 0,
+    "futsal_descartados": 1,
     "linhas_emendadas": [],
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
@@ -90,23 +101,30 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 267124,
-   "tabelas": 2,
+   "bytes": 306276,
+   "tabelas": 3,
    "dias": [
     {
-     "titulo": "Jogos de quarta, 23 de dezembro de 2026",
-     "data": "2026-12-23",
-     "jogos": 1
+     "titulo": "Jogos de sábado, 26 de dezembro de 2026",
+     "data": "2026-12-26",
+     "jogos": 7
+    },
+    {
+     "titulo": "Jogos de domingo, 27 de dezembro de 2026",
+     "data": "2026-12-27",
+     "jogos": 4
     }
    ],
    "linhas_nao_lidas": []
   },
   "memoria": {
    "mantos": [],
-   "goal": []
+   "goal": [
+    "2026-12-23 (lido em 23/12 07:31)"
+   ]
   },
   "guias": {
-   "nos_dois": 1,
+   "nos_dois": 12,
    "so_no_segundo": [],
    "horario_diferente": []
   },
@@ -125,11 +143,11 @@
     "2026-12-26": 71,
     "2026-12-27": 24,
     "2026-12-28": 16,
-    "2026-12-29": 47
+    "2026-12-29": 48
    },
    "data_divergente": [],
-   "com": 91,
-   "sem": 11,
+   "com": 95,
+   "sem": 12,
    "da_memoria": 0,
    "sem_placar": [
     "23/12 13:00 Al-Ahli x Al-Nassr [Supercopa Saudita]",
@@ -137,12 +155,13 @@
     "23/12 15:00 Zamalek x El Gaish [Campeonato Egípcio]",
     "23/12 15:30 Sport Recife x Piripiri-PI [Copa Maria Bonita]",
     "24/12 15:00 Ceramica Cleopatra x Al Ahly [Campeonato Egípcio]",
-    "24/12 15:00 Petrojet x Modern Sport [Campeonato Egípcio]",
     "27/12 09:00 Hearts x Hibernian [Campeonato Escocês]",
     "27/12 09:30 Anderlecht x St. Truiden [Campeonato Belga]",
     "27/12 12:00 Enppi x National Bank [Campeonato Egípcio]",
     "27/12 15:00 IAPE x Olimpia [Supercopa Maranhense]",
-    "27/12 15:00 Pyramids x Zamalek [Campeonato Egípcio]"
+    "27/12 15:00 Pyramids x Zamalek [Campeonato Egípcio]",
+    "28/12 15:00 Al Ahly x Al Ittihad [Campeonato Egípcio]",
+    "28/12 17:45 Porto x Nacional da Madeira [Liga Portugal]"
    ]
   }
  },
