@@ -7,7 +7,7 @@
    "Brasileirão Série B": 0,
    "Copa Libertadores": 0,
    "Copa Sul-Americana": 0,
-   "Premier League": 10,
+   "Premier League": 13,
    "La Liga": 0,
    "Bundesliga": 0,
    "Campeonato Italiano": 0,
@@ -22,16 +22,15 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 22/12 23:38 BRT — janela 2026-12-22 a 2026-12-28",
+   "Coleta 23/12 07:31 BRT — janela 2026-12-23 a 2026-12-29",
    "  ✓ mantosdofutebol: 32 evento(s)",
-   "  ✓ goal (2º guia): 4 evento(s)",
-   "  ↺ mantosdofutebol: a página não listou 2026-12-22 (lido em 22/12 19:13) — vale a última leitura",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 10 evento(s)",
-   "  ✓ ESPN NBA: 48 evento(s)",
+   "  ✓ goal (2º guia): 1 evento(s)",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 13 evento(s)",
+   "  ✓ ESPN NBA: 51 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 87 jogo(s) com endereço na ESPN, 12 sem",
-   "TOTAL: 99 eventos → eventos.json",
+   "  ✓ placar: 91 jogo(s) com endereço na ESPN, 11 sem",
+   "TOTAL: 102 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -91,14 +90,9 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 285597,
-   "tabelas": 3,
+   "bytes": 267124,
+   "tabelas": 2,
    "dias": [
-    {
-     "titulo": "Jogos de terça, 22 de dezembro de 2026",
-     "data": "2026-12-22",
-     "jogos": 3
-    },
     {
      "titulo": "Jogos de quarta, 23 de dezembro de 2026",
      "data": "2026-12-23",
@@ -108,39 +102,36 @@
    "linhas_nao_lidas": []
   },
   "memoria": {
-   "mantos": [
-    "2026-12-22 (lido em 22/12 19:13)"
-   ],
+   "mantos": [],
    "goal": []
   },
   "guias": {
-   "nos_dois": 4,
+   "nos_dois": 1,
    "so_no_segundo": [],
    "horario_diferente": []
   },
   "horario_divergente": [],
   "nba_broadcasts": [
-   "Indiana Pacers x Los Angeles Lakers :: NBA TV | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET + | DAZN IND | NBA TV | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET + | DAZN IND",
-   "Denver Nuggets x LA Clippers :: NBA LEAGUE PASS | CLIPPERVISION | CLIPPERVISION",
-   "Toronto Raptors x Washington Wizards :: NBA LEAGUE PASS | MNMT | MNMT",
-   "Detroit Pistons x Oklahoma City Thunder :: NBC | KSBI | THUNDER APP | NBC | KSBI | THUNDER APP"
+   "Dallas Mavericks x Golden State Warriors :: NBC | KFAA-TV | MAVSTV | NBC | KFAA-TV | MAVSTV",
+   "Detroit Pistons x Atlanta Hawks :: NBA LEAGUE PASS",
+   "Charlotte Hornets x Orlando Magic :: NBA LEAGUE PASS",
+   "Cleveland Cavaliers x Washington Wizards :: NBA LEAGUE PASS | MNMT | MNMT"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-21": 12,
     "2026-12-22": 13,
     "2026-12-23": 16,
     "2026-12-26": 71,
     "2026-12-27": 24,
-    "2026-12-28": 16
+    "2026-12-28": 16,
+    "2026-12-29": 47
    },
    "data_divergente": [],
-   "com": 87,
-   "sem": 12,
+   "com": 91,
+   "sem": 11,
    "da_memoria": 0,
    "sem_placar": [
-    "22/12 17:00 Inter de Milão x Lazio [Supercopa da Itália]",
     "23/12 13:00 Al-Ahli x Al-Nassr [Supercopa Saudita]",
     "23/12 15:00 Smouha x Pyramids [Campeonato Egípcio]",
     "23/12 15:00 Zamalek x El Gaish [Campeonato Egípcio]",
