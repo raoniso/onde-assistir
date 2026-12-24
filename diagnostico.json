@@ -22,8 +22,8 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 24/12 08:44 BRT — janela 2026-12-24 a 2026-12-30",
-   "  ✓ mantosdofutebol: 45 evento(s)",
+   "Coleta 24/12 15:59 BRT — janela 2026-12-24 a 2026-12-30",
+   "  ✓ mantosdofutebol: 44 evento(s)",
    "  ✓ goal (2º guia): 11 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 20 evento(s)",
    "  ✓ ESPN NBA: 46 evento(s)",
@@ -39,11 +39,6 @@
    {
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
     "dias": [
-     {
-      "cabecalho": "Quarta – 23/12",
-      "data": "2026-12-23",
-      "jogos": 1
-     },
      {
       "cabecalho": "Quinta – 24/12",
       "data": "2026-12-24",
@@ -105,7 +100,7 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 306442,
+   "bytes": 306439,
    "tabelas": 3,
    "dias": [
     {
