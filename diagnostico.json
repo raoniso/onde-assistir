@@ -7,7 +7,7 @@
    "Brasileirão Série B": 0,
    "Copa Libertadores": 0,
    "Copa Sul-Americana": 0,
-   "Premier League": 13,
+   "Premier League": 20,
    "La Liga": 0,
    "Bundesliga": 0,
    "Campeonato Italiano": 0,
@@ -22,16 +22,15 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 23/12 20:17 BRT — janela 2026-12-23 a 2026-12-29",
-   "  ✓ mantosdofutebol: 50 evento(s)",
+   "Coleta 24/12 00:30 BRT — janela 2026-12-24 a 2026-12-30",
+   "  ✓ mantosdofutebol: 45 evento(s)",
    "  ✓ goal (2º guia): 11 evento(s)",
-   "  ↺ goal (2º guia): a página não listou 2026-12-23 (lido em 23/12 07:31) — vale a última leitura",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 13 evento(s)",
-   "  ✓ ESPN NBA: 51 evento(s)",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 20 evento(s)",
+   "  ✓ ESPN NBA: 46 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 95 jogo(s) com endereço na ESPN, 12 sem",
-   "TOTAL: 107 eventos → eventos.json",
+   "  ✓ placar: 99 jogo(s) com endereço na ESPN, 7 sem",
+   "TOTAL: 106 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -43,7 +42,17 @@
      {
       "cabecalho": "Quarta – 23/12",
       "data": "2026-12-23",
-      "jogos": 5
+      "jogos": 1
+     },
+     {
+      "cabecalho": "Quinta – 24/12",
+      "data": "2026-12-24",
+      "jogos": 0
+     },
+     {
+      "cabecalho": "Sexta – 25/12",
+      "data": "2026-12-25",
+      "jogos": 0
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -58,11 +67,6 @@
    {
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
-     {
-      "cabecalho": "Quinta – 24/12",
-      "data": "2026-12-24",
-      "jogos": 1
-     },
      {
       "cabecalho": "Sábado – 26/12",
       "data": "2026-12-26",
@@ -101,7 +105,7 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 306276,
+   "bytes": 306254,
    "tabelas": 3,
    "dias": [
     {
@@ -119,42 +123,35 @@
   },
   "memoria": {
    "mantos": [],
-   "goal": [
-    "2026-12-23 (lido em 23/12 07:31)"
-   ]
+   "goal": []
   },
   "guias": {
-   "nos_dois": 12,
+   "nos_dois": 11,
    "so_no_segundo": [],
    "horario_diferente": []
   },
   "horario_divergente": [],
   "nba_broadcasts": [
-   "Dallas Mavericks x Golden State Warriors :: NBC | KFAA-TV | MAVSTV | NBC | KFAA-TV | MAVSTV",
-   "Detroit Pistons x Atlanta Hawks :: NBA LEAGUE PASS",
-   "Charlotte Hornets x Orlando Magic :: NBA LEAGUE PASS",
-   "Cleveland Cavaliers x Washington Wizards :: NBA LEAGUE PASS | MNMT | MNMT"
+   "Denver Nuggets x Los Angeles Lakers :: PRIME VIDEO | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET + | PRIME VIDEO | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET +",
+   "Dallas Mavericks x Sacramento Kings :: NBA LEAGUE PASS | KFAA-TV | MAVSTV | KFAA-TV | MAVSTV",
+   "Golden State Warriors x LA Clippers :: NBA LEAGUE PASS | CLIPPERVISION | CLIPPERVISION",
+   "San Antonio Spurs x New York Knicks :: ABC | ESPN | ABC | ERADM | ESPN"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-22": 13,
     "2026-12-23": 16,
     "2026-12-26": 71,
     "2026-12-27": 24,
     "2026-12-28": 16,
-    "2026-12-29": 48
+    "2026-12-29": 48,
+    "2026-12-30": 31
    },
    "data_divergente": [],
-   "com": 95,
-   "sem": 12,
+   "com": 99,
+   "sem": 7,
    "da_memoria": 0,
    "sem_placar": [
-    "23/12 13:00 Al-Ahli x Al-Nassr [Supercopa Saudita]",
-    "23/12 15:00 Smouha x Pyramids [Campeonato Egípcio]",
-    "23/12 15:00 Zamalek x El Gaish [Campeonato Egípcio]",
-    "23/12 15:30 Sport Recife x Piripiri-PI [Copa Maria Bonita]",
-    "24/12 15:00 Ceramica Cleopatra x Al Ahly [Campeonato Egípcio]",
     "27/12 09:00 Hearts x Hibernian [Campeonato Escocês]",
     "27/12 09:30 Anderlecht x St. Truiden [Campeonato Belga]",
     "27/12 12:00 Enppi x National Bank [Campeonato Egípcio]",
