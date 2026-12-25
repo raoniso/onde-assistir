@@ -22,15 +22,15 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 24/12 20:37 BRT — janela 2026-12-24 a 2026-12-30",
+   "Coleta 25/12 03:33 BRT — janela 2026-12-25 a 2026-12-31",
    "  ✓ mantosdofutebol: 44 evento(s)",
    "  ✓ goal (2º guia): 11 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 20 evento(s)",
-   "  ✓ ESPN NBA: 46 evento(s)",
+   "  ✓ ESPN NBA: 53 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 99 jogo(s) com endereço na ESPN, 7 sem",
-   "TOTAL: 106 eventos → eventos.json",
+   "  ✓ placar: 106 jogo(s) com endereço na ESPN, 7 sem",
+   "TOTAL: 113 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -100,7 +100,7 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 306485,
+   "bytes": 306506,
    "tabelas": 3,
    "dias": [
     {
@@ -127,23 +127,24 @@
   },
   "horario_divergente": [],
   "nba_broadcasts": [
-   "Denver Nuggets x Los Angeles Lakers :: PRIME VIDEO | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET + | PRIME VIDEO | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET +",
-   "Dallas Mavericks x Sacramento Kings :: NBA LEAGUE PASS | KFAA-TV | MAVSTV | KFAA-TV | MAVSTV",
-   "Golden State Warriors x LA Clippers :: NBA LEAGUE PASS | CLIPPERVISION | CLIPPERVISION",
-   "San Antonio Spurs x New York Knicks :: ABC | ESPN | ABC | ERADM | ESPN"
+   "San Antonio Spurs x New York Knicks :: ABC | ESPN | ABC | ERADM | ESPN",
+   "Miami Heat x Boston Celtics :: ABC | ESPN | ABC | ERADM | ESPN",
+   "Philadelphia 76ers x Los Angeles Lakers :: ABC | ESPN | ABC | ESPN",
+   "Oklahoma City Thunder x Minnesota Timberwolves :: ABC | ESPN | ABC | ESPN"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-23": 16,
     "2026-12-26": 71,
     "2026-12-27": 24,
     "2026-12-28": 16,
     "2026-12-29": 48,
-    "2026-12-30": 31
+    "2026-12-30": 31,
+    "2026-12-31": 9,
+    "2027-01-01": 1
    },
    "data_divergente": [],
-   "com": 99,
+   "com": 106,
    "sem": 7,
    "da_memoria": 0,
    "sem_placar": [
