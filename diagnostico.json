@@ -22,7 +22,7 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 26/12 12:47 BRT — janela 2026-12-26 a 2027-01-01",
+   "Coleta 26/12 17:13 BRT — janela 2026-12-26 a 2027-01-01",
    "  ✓ mantosdofutebol: 44 evento(s)",
    "  ✓ goal (2º guia): 11 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 21 evento(s)",
@@ -90,7 +90,7 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 306286,
+   "bytes": 306297,
    "tabelas": 3,
    "dias": [
     {
