@@ -7,7 +7,7 @@
    "Brasileirão Série B": 0,
    "Copa Libertadores": 0,
    "Copa Sul-Americana": 0,
-   "Premier League": 20,
+   "Premier League": 21,
    "La Liga": 0,
    "Bundesliga": 0,
    "Campeonato Italiano": 0,
@@ -22,12 +22,13 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 25/12 22:24 BRT — janela 2026-12-25 a 2026-12-31",
-   "  ✓ mantosdofutebol: 44 evento(s)",
+   "Coleta 26/12 05:49 BRT — janela 2026-12-26 a 2027-01-01",
+   "  ✓ mantosdofutebol: 31 evento(s)",
    "  ✓ goal (2º guia): 11 evento(s)",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 20 evento(s)",
-   "  ✓ ESPN NBA: 53 evento(s)",
-   "  ✓ ESPN NFL: 16 evento(s)",
+   "  ↺ mantosdofutebol: a página não listou 2026-12-26 (lido em 25/12 22:24) — vale a última leitura",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 21 evento(s)",
+   "  ✓ ESPN NBA: 55 evento(s)",
+   "  ✓ ESPN NFL: 13 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
    "  ✓ placar: 106 jogo(s) com endereço na ESPN, 7 sem",
    "TOTAL: 113 eventos → eventos.json",
@@ -57,16 +58,6 @@
    {
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
-     {
-      "cabecalho": "Sexta – 25/12",
-      "data": "2026-12-25",
-      "jogos": 0
-     },
-     {
-      "cabecalho": "Sábado – 26/12",
-      "data": "2026-12-26",
-      "jogos": 13
-     },
      {
       "cabecalho": "Domingo – 27/12",
       "data": "2026-12-27",
@@ -100,7 +91,7 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 306226,
+   "bytes": 306283,
    "tabelas": 3,
    "dias": [
     {
@@ -117,7 +108,9 @@
    "linhas_nao_lidas": []
   },
   "memoria": {
-   "mantos": [],
+   "mantos": [
+    "2026-12-26 (lido em 25/12 22:24)"
+   ],
    "goal": []
   },
   "guias": {
@@ -127,10 +120,10 @@
   },
   "horario_divergente": [],
   "nba_broadcasts": [
-   "San Antonio Spurs x New York Knicks :: ABC | ESPN | ABC | ERADM | ESPN",
-   "Miami Heat x Boston Celtics :: ABC | ESPN | ABC | ERADM | ESPN",
-   "Philadelphia 76ers x Los Angeles Lakers :: ABC | ESPN | ABC | ESPN",
-   "Oklahoma City Thunder x Minnesota Timberwolves :: ABC | ESPN | ABC | ESPN"
+   "Denver Nuggets x Golden State Warriors :: ABC | ESPN | ABC | ESPN",
+   "Portland Trail Blazers x Washington Wizards :: NBA LEAGUE PASS | KUNP 16 | BLAZERVISION | MNMT | KUNP 16 | BLAZERVISION | MNMT",
+   "Charlotte Hornets x Atlanta Hawks :: NBA LEAGUE PASS",
+   "Indiana Pacers x Utah Jazz :: NBA LEAGUE PASS | DAZN IND | KJZZ-TV | JAZZ+ | KJZZ-TV | JAZZ+ | DAZN IND"
   ],
   "espn_faltas": [],
   "placar": {
@@ -141,7 +134,8 @@
     "2026-12-29": 48,
     "2026-12-30": 31,
     "2026-12-31": 9,
-    "2027-01-01": 1
+    "2027-01-01": 38,
+    "2027-01-02": 1
    },
    "data_divergente": [],
    "com": 106,
