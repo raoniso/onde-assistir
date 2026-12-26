@@ -526,7 +526,7 @@
     "y": "free"
    }
   ],
-  "v": 1
+  "v": 2
  },
  {
   "date": "2026-12-27",
@@ -606,7 +606,7 @@
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/por.1|20261227|401885351|c",
   "espn": "Santa Clara x Estrela"
  },
@@ -1158,6 +1158,29 @@
   "t": "15:00",
   "sport": "Futebol",
   "g": "M",
+  "country": "Europa (demais)",
+  "league": "Liga Portugal",
+  "detail": "—",
+  "match": "Marítimo x Braga",
+  "ch": [
+   {
+    "n": "ESPN",
+    "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 2,
+  "pl": "soccer/por.1|20261228|401885354|c",
+  "espn": "Maritimo x Braga"
+ },
+ {
+  "date": "2026-12-28",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
   "country": "Mundial",
   "league": "Campeonato Egípcio",
   "detail": "—",
@@ -1173,26 +1196,22 @@
  },
  {
   "date": "2026-12-28",
-  "t": "15:00",
+  "t": "15:45",
   "sport": "Futebol",
   "g": "M",
   "country": "Europa (demais)",
-  "league": "Liga Portugal",
+  "league": "Campeonato Português",
   "detail": "—",
-  "match": "Marítimo x Braga",
+  "match": "Gil Vicente x Arouca",
   "ch": [
-   {
-    "n": "ESPN",
-    "y": "tv"
-   },
    {
     "n": "Disney+",
     "y": "stream"
    }
   ],
   "v": 1,
-  "pl": "soccer/por.1|20261228|401885354|c",
-  "espn": "Maritimo x Braga"
+  "pl": "soccer/por.1|20261228|401885355|c",
+  "espn": "Gil Vicente x Arouca"
  },
  {
   "date": "2026-12-28",
@@ -1213,7 +1232,7 @@
     "y": "stream"
    }
   ],
-  "v": 1
+  "v": 2
  },
  {
   "date": "2026-12-28",

@@ -22,15 +22,15 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 26/12 17:13 BRT — janela 2026-12-26 a 2027-01-01",
+   "Coleta 26/12 20:48 BRT — janela 2026-12-26 a 2027-01-01",
    "  ✓ mantosdofutebol: 44 evento(s)",
-   "  ✓ goal (2º guia): 11 evento(s)",
+   "  ✓ goal (2º guia): 16 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 21 evento(s)",
    "  ✓ ESPN NBA: 55 evento(s)",
    "  ✓ ESPN NFL: 13 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 106 jogo(s) com endereço na ESPN, 7 sem",
-   "TOTAL: 113 eventos → eventos.json",
+   "  ✓ placar: 107 jogo(s) com endereço na ESPN, 7 sem",
+   "TOTAL: 114 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -90,8 +90,8 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 306297,
-   "tabelas": 3,
+   "bytes": 337040,
+   "tabelas": 4,
    "dias": [
     {
      "titulo": "Jogos de sábado, 26 de dezembro de 2026",
@@ -101,7 +101,12 @@
     {
      "titulo": "Jogos de domingo, 27 de dezembro de 2026",
      "data": "2026-12-27",
-     "jogos": 4
+     "jogos": 6
+    },
+    {
+     "titulo": "Jogos de segunda, 28 de dezembro de 2026",
+     "data": "2026-12-28",
+     "jogos": 3
     }
    ],
    "linhas_nao_lidas": []
@@ -111,8 +116,10 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 11,
-   "so_no_segundo": [],
+   "nos_dois": 15,
+   "so_no_segundo": [
+    "12-28 15:45 Gil Vicente x Arouca [Campeonato Português]"
+   ],
    "horario_diferente": []
   },
   "horario_divergente": [],
@@ -129,13 +136,13 @@
     "2026-12-27": 24,
     "2026-12-28": 16,
     "2026-12-29": 49,
-    "2026-12-30": 31,
+    "2026-12-30": 33,
     "2026-12-31": 9,
     "2027-01-01": 38,
     "2027-01-02": 1
    },
    "data_divergente": [],
-   "com": 106,
+   "com": 107,
    "sem": 7,
    "da_memoria": 0,
    "sem_placar": [
