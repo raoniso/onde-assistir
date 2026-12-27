@@ -22,7 +22,7 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 27/12 10:41 BRT — janela 2026-12-27 a 2027-01-02",
+   "Coleta 27/12 15:58 BRT — janela 2026-12-27 a 2027-01-02",
    "  ✓ mantosdofutebol: 31 evento(s)",
    "  ✓ goal (2º guia): 9 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 35 evento(s)",
@@ -58,11 +58,6 @@
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
      {
-      "cabecalho": "Domingo – 27/12",
-      "data": "2026-12-27",
-      "jogos": 12
-     },
-     {
       "cabecalho": "Segunda – 28/12",
       "data": "2026-12-28",
       "jogos": 3
@@ -81,7 +76,7 @@
     "jogos_sem_cabecalho": 0,
     "jogos_sem_canal": 0,
     "jogos_sem_competicao": 0,
-    "futsal_descartados": 1,
+    "futsal_descartados": 0,
     "linhas_emendadas": [],
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
@@ -90,7 +85,7 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 304236,
+   "bytes": 304255,
    "tabelas": 3,
    "dias": [
     {
