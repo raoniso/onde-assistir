@@ -881,9 +881,28 @@
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/eng.2|20261229|401879666|c",
   "espn": "Wrexham x Blackburn Rovers"
+ },
+ {
+  "date": "2026-12-29",
+  "t": "15:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Campeonato Português",
+  "detail": "—",
+  "match": "Casa Pia x Famalicão",
+  "ch": [
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/por.1|20261229|401885357|c",
+  "espn": "Casa Pia x FC Famalicao"
  },
  {
   "date": "2026-12-29",
@@ -965,7 +984,7 @@
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/eng.2|20261229|401879670|c",
   "espn": "Southampton x West Ham United"
  },
@@ -988,7 +1007,7 @@
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/por.1|20261229|401885350|c",
   "espn": "Benfica x Sporting CP"
  },
