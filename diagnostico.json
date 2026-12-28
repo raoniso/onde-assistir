@@ -22,9 +22,9 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 28/12 08:57 BRT — janela 2026-12-28 a 2027-01-03",
+   "Coleta 28/12 19:46 BRT — janela 2026-12-28 a 2027-01-03",
    "  ✓ mantosdofutebol: 19 evento(s)",
-   "  ✓ goal (2º guia): 10 evento(s)",
+   "  ✓ goal (2º guia): 19 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 48 evento(s)",
    "  ✓ ESPN NBA: 52 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
@@ -58,11 +58,6 @@
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
      {
-      "cabecalho": "Segunda – 28/12",
-      "data": "2026-12-28",
-      "jogos": 3
-     },
-     {
       "cabecalho": "Terça – 29/12",
       "data": "2026-12-29",
       "jogos": 6
@@ -85,8 +80,8 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 307292,
-   "tabelas": 3,
+   "bytes": 346487,
+   "tabelas": 4,
    "dias": [
     {
      "titulo": "Jogos de segunda, 28 de dezembro de 2026",
@@ -97,6 +92,11 @@
      "titulo": "Jogos de terça, 29 de dezembro de 2026",
      "data": "2026-12-29",
      "jogos": 7
+    },
+    {
+     "titulo": "Jogos de quarta, 30 de dezembro de 2026",
+     "data": "2026-12-30",
+     "jogos": 9
     }
    ],
    "linhas_nao_lidas": []
@@ -106,7 +106,7 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 8,
+   "nos_dois": 17,
    "so_no_segundo": [
     "12-28 15:45 Gil Vicente x Arouca [Campeonato Português]",
     "12-29 15:45 Casa Pia x Famalicão [Campeonato Português]"
@@ -126,11 +126,11 @@
     "2026-12-27": 23,
     "2026-12-28": 16,
     "2026-12-29": 49,
-    "2026-12-30": 33,
+    "2026-12-30": 34,
     "2026-12-31": 9,
     "2027-01-01": 38,
     "2027-01-02": 68,
-    "2027-01-03": 36
+    "2027-01-03": 37
    },
    "data_divergente": [],
    "com": 125,
