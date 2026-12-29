@@ -472,7 +472,7 @@
     "u": "https://www.youtube.com/@canalgolbrasil"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/sco.1|20261230|401878292|c",
   "espn": "Rangers x Dundee"
  },
@@ -661,7 +661,7 @@
     "u": "https://www.youtube.com/@canalgoatbr"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/ksa.1|20261231|401900844|c",
   "espn": "Al Ettifaq x Al Fayha"
  },
@@ -685,7 +685,7 @@
     "y": "tv"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/ksa.1|20261231|401900843|c",
   "espn": "Al Ittihad x Al Taawoun"
  },
@@ -914,6 +914,14 @@
     "n": "Canal GOAT (YouTube)",
     "y": "free",
     "u": "https://www.youtube.com/@canalgoatbr"
+   },
+   {
+    "n": "Canal GOAT",
+    "y": "free"
+   },
+   {
+    "n": "XSports",
+    "y": "free"
    }
   ],
   "v": 1,
@@ -953,6 +961,18 @@
     "n": "Canal GOAT (YouTube)",
     "y": "free",
     "u": "https://www.youtube.com/@canalgoatbr"
+   },
+   {
+    "n": "Canal GOAT",
+    "y": "free"
+   },
+   {
+    "n": "Bandsports",
+    "y": "tv"
+   },
+   {
+    "n": "XSports",
+    "y": "free"
    }
   ],
   "v": 1,

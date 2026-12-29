@@ -22,14 +22,15 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 29/12 10:45 BRT — janela 2026-12-29 a 2027-01-04",
+   "Coleta 29/12 18:23 BRT — janela 2026-12-29 a 2027-01-04",
    "  ✓ mantosdofutebol: 24 evento(s)",
-   "  ✓ goal (2º guia): 16 evento(s)",
+   "  ✓ goal (2º guia): 23 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 49 evento(s)",
    "  ✓ ESPN NBA: 54 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
    "  ✓ placar: 133 jogo(s) com endereço na ESPN, 0 sem",
+   "  ! data: 4 jogo(s) com a data divergente — Neom x Al Ahli: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12; Al Nassr x Al Hilal: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12; Burnley x Sheffield United: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12",
    "TOTAL: 133 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
@@ -85,8 +86,8 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 328383,
-   "tabelas": 3,
+   "bytes": 368534,
+   "tabelas": 5,
    "dias": [
     {
      "titulo": "Jogos de terça, 29 de dezembro de 2026",
@@ -96,7 +97,12 @@
     {
      "titulo": "Jogos de quarta, 30 de dezembro de 2026",
      "data": "2026-12-30",
-     "jogos": 9
+     "jogos": 10
+    },
+    {
+     "titulo": "Jogos de quinta, 31 de dezembro de 2026",
+     "data": "2026-12-31",
+     "jogos": 6
     }
    ],
    "linhas_nao_lidas": []
@@ -106,9 +112,13 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 15,
+   "nos_dois": 18,
    "so_no_segundo": [
-    "12-29 15:45 Casa Pia x Famalicão [Campeonato Português]"
+    "12-29 15:45 Casa Pia x Famalicão [Campeonato Português]",
+    "12-31 11:00 Neom x Al Ahli [Campeonato Saudita]",
+    "12-31 13:30 Al Nassr x Al Hilal [Campeonato Saudita]",
+    "12-31 14:30 Burnley x Sheffield United [Campeonato Inglês (segunda divisão)]",
+    "12-31 17:00 Leeds x Everton [Campeonato Inglês]"
    ],
    "horario_diferente": []
   },
@@ -131,7 +141,12 @@
     "2027-01-03": 36,
     "2027-01-04": 10
    },
-   "data_divergente": [],
+   "data_divergente": [
+    "Neom x Al Ahli: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12",
+    "Al Nassr x Al Hilal: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12",
+    "Burnley x Sheffield United: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12",
+    "Leeds x Everton: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12"
+   ],
    "com": 133,
    "sem": 0,
    "da_memoria": 0,
