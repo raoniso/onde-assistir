@@ -8,7 +8,7 @@
    "Copa Libertadores": 0,
    "Copa Sul-Americana": 0,
    "Premier League": 20,
-   "La Liga": 9,
+   "La Liga": 10,
    "Bundesliga": 0,
    "Campeonato Italiano": 10,
    "Campeonato Francês": 9,
@@ -22,15 +22,15 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 28/12 19:46 BRT — janela 2026-12-28 a 2027-01-03",
-   "  ✓ mantosdofutebol: 19 evento(s)",
-   "  ✓ goal (2º guia): 19 evento(s)",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 48 evento(s)",
-   "  ✓ ESPN NBA: 52 evento(s)",
+   "Coleta 29/12 01:44 BRT — janela 2026-12-29 a 2027-01-04",
+   "  ✓ mantosdofutebol: 24 evento(s)",
+   "  ✓ goal (2º guia): 16 evento(s)",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 49 evento(s)",
+   "  ✓ ESPN NBA: 54 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 125 jogo(s) com endereço na ESPN, 2 sem",
-   "TOTAL: 127 eventos → eventos.json",
+   "  ✓ placar: 133 jogo(s) com endereço na ESPN, 0 sem",
+   "TOTAL: 133 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -40,15 +40,15 @@
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
     "dias": [
      {
-      "cabecalho": "Segunda – 28/12",
-      "data": "2026-12-28",
-      "jogos": 3
+      "cabecalho": "Terça – 29/12",
+      "data": "2026-12-29",
+      "jogos": 6
      }
     ],
     "jogos_sem_cabecalho": 0,
     "jogos_sem_canal": 0,
     "jogos_sem_competicao": 0,
-    "futsal_descartados": 0,
+    "futsal_descartados": 1,
     "linhas_emendadas": [],
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
@@ -58,14 +58,19 @@
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
      {
-      "cabecalho": "Terça – 29/12",
-      "data": "2026-12-29",
-      "jogos": 6
-     },
-     {
       "cabecalho": "Quarta – 30/12",
       "data": "2026-12-30",
       "jogos": 10
+     },
+     {
+      "cabecalho": "Quinta – 31/12",
+      "data": "2026-12-31",
+      "jogos": 2
+     },
+     {
+      "cabecalho": "Sexta – 01/01",
+      "data": "2027-01-01",
+      "jogos": 6
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -80,14 +85,9 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 346487,
-   "tabelas": 4,
+   "bytes": 328383,
+   "tabelas": 3,
    "dias": [
-    {
-     "titulo": "Jogos de segunda, 28 de dezembro de 2026",
-     "data": "2026-12-28",
-     "jogos": 3
-    },
     {
      "titulo": "Jogos de terça, 29 de dezembro de 2026",
      "data": "2026-12-29",
@@ -106,40 +106,36 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 17,
+   "nos_dois": 15,
    "so_no_segundo": [
-    "12-28 15:45 Gil Vicente x Arouca [Campeonato Português]",
     "12-29 15:45 Casa Pia x Famalicão [Campeonato Português]"
    ],
    "horario_diferente": []
   },
   "horario_divergente": [],
   "nba_broadcasts": [
-   "New Orleans Pelicans x Toronto Raptors :: NBA LEAGUE PASS | GCSEN | PELICANS.COM | GCSEN | PELICANS.COM",
-   "Cleveland Cavaliers x Boston Celtics :: NBC | NBC",
-   "Golden State Warriors x Phoenix Suns :: NBA LEAGUE PASS | ARIZONA'S FAMILY CBS5 | SUNS LIVE | KPHE | KPHO | ARIZONA'S FAMILY CBS5 | SUNS LIVE | KPHE | KPHO",
-   "Minnesota Timberwolves x Denver Nuggets :: NBC | DAZN MIN | NBC | DAZN MIN"
+   "Minnesota Timberwolves x Denver Nuggets :: NBC | DAZN MIN | NBC | DAZN MIN",
+   "Chicago Bulls x Atlanta Hawks :: NBA LEAGUE PASS",
+   "Orlando Magic x Charlotte Hornets :: NBA LEAGUE PASS",
+   "LA Clippers x Indiana Pacers :: NBA LEAGUE PASS | CLIPPERVISION | DAZN IND | CLIPPERVISION | DAZN IND"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-27": 23,
     "2026-12-28": 16,
     "2026-12-29": 49,
     "2026-12-30": 34,
     "2026-12-31": 9,
     "2027-01-01": 38,
     "2027-01-02": 68,
-    "2027-01-03": 37
+    "2027-01-03": 37,
+    "2027-01-04": 10
    },
    "data_divergente": [],
-   "com": 125,
-   "sem": 2,
+   "com": 133,
+   "sem": 0,
    "da_memoria": 0,
-   "sem_placar": [
-    "28/12 15:00 Al Ahly x Al Ittihad [Campeonato Egípcio]",
-    "28/12 17:45 Porto x Nacional da Madeira [Liga Portugal]"
-   ]
+   "sem_placar": []
   }
  },
  "build": "2026-11-21-b",

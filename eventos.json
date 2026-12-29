@@ -1,166 +1,5 @@
 [
  {
-  "date": "2026-12-28",
-  "t": "15:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Europa (demais)",
-  "league": "Liga Portugal",
-  "detail": "—",
-  "match": "Marítimo x Braga",
-  "ch": [
-   {
-    "n": "ESPN",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "pl": "soccer/por.1|20261228|401885354|c",
-  "espn": "Maritimo x Braga"
- },
- {
-  "date": "2026-12-28",
-  "t": "15:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Mundial",
-  "league": "Campeonato Egípcio",
-  "detail": "—",
-  "match": "Al Ahly x Al Ittihad",
-  "ch": [
-   {
-    "n": "LINKALVIVERDE (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@LINKALVIVERDE"
-   }
-  ],
-  "v": 1
- },
- {
-  "date": "2026-12-28",
-  "t": "15:45",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Europa (demais)",
-  "league": "Campeonato Português",
-  "detail": "—",
-  "match": "Gil Vicente x Arouca",
-  "ch": [
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "soccer/por.1|20261228|401885355|c",
-  "espn": "Gil Vicente x Arouca"
- },
- {
-  "date": "2026-12-28",
-  "t": "17:45",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Europa (demais)",
-  "league": "Liga Portugal",
-  "detail": "—",
-  "match": "Porto x Nacional da Madeira",
-  "ch": [
-   {
-    "n": "ESPN",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2
- },
- {
-  "date": "2026-12-28",
-  "t": "21:30",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "New Orleans Pelicans x Toronto Raptors",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261228|401910207|v"
- },
- {
-  "date": "2026-12-28",
-  "t": "22:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Cleveland Cavaliers x Boston Celtics",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261228|401910208|v"
- },
- {
-  "date": "2026-12-28",
-  "t": "22:15",
-  "sport": "Futebol Americano",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NFL",
-  "detail": "—",
-  "match": "New York Giants x Detroit Lions",
-  "ch": [
-   {
-    "n": "ESPN",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   },
-   {
-    "n": "NFL Game Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "football/nfl|20261228|401873155|v"
- },
- {
-  "date": "2026-12-28",
-  "t": "23:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Golden State Warriors x Phoenix Suns",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261228|401910209|v"
- },
- {
   "date": "2026-12-29",
   "t": "00:30",
   "sport": "Basquete",
@@ -808,6 +647,50 @@
  },
  {
   "date": "2026-12-31",
+  "t": "10:10",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Liga Saudita",
+  "detail": "—",
+  "match": "Al-Ettifaq x Al-Fayha",
+  "ch": [
+   {
+    "n": "Canal GOAT (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgoatbr"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ksa.1|20261231|401900844|c",
+  "espn": "Al Ettifaq x Al Fayha"
+ },
+ {
+  "date": "2026-12-31",
+  "t": "14:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Liga Saudita",
+  "detail": "—",
+  "match": "Al-Ittihad x Al-Taawoun",
+  "ch": [
+   {
+    "n": "Canal GOAT (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgoatbr"
+   },
+   {
+    "n": "SporTV",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ksa.1|20261231|401900843|c",
+  "espn": "Al Ittihad x Al Taawoun"
+ },
+ {
+  "date": "2026-12-31",
   "t": "15:00",
   "sport": "Basquete",
   "g": "M",
@@ -1000,20 +883,126 @@
  },
  {
   "date": "2027-01-01",
+  "t": "09:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Inglaterra",
+  "league": "Championship",
+  "detail": "—",
+  "match": "Millwall x Wolverhampton",
+  "ch": [
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/eng.2|20270101|401879660|c",
+  "espn": "Millwall x Wolverhampton Wanderers"
+ },
+ {
+  "date": "2027-01-01",
+  "t": "11:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Liga Saudita",
+  "detail": "—",
+  "match": "Neom x Al-Ahli",
+  "ch": [
+   {
+    "n": "Canal GOAT (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgoatbr"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ksa.1|20270101|401900838|c",
+  "espn": "Neom SC x Al Ahli"
+ },
+ {
+  "date": "2027-01-01",
+  "t": "12:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Inglaterra",
+  "league": "EFL League Two",
+  "detail": "—",
+  "match": "Accrington Stanley x Shrewsbury Town",
+  "ch": [
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/eng.4|20270101|401880676|c",
+  "espn": "Accrington Stanley x Shrewsbury Town"
+ },
+ {
+  "date": "2027-01-01",
+  "t": "13:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Mundial",
+  "league": "Liga Saudita",
+  "detail": "—",
+  "match": "Al-Nassr x Al-Hilal",
+  "ch": [
+   {
+    "n": "Canal GOAT (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgoatbr"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ksa.1|20270101|401900840|c",
+  "espn": "Al Nassr x Al Hilal"
+ },
+ {
+  "date": "2027-01-01",
+  "t": "14:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Inglaterra",
+  "league": "Championship",
+  "detail": "—",
+  "match": "Burnley x Sheffield United",
+  "ch": [
+   {
+    "n": "ESPN",
+    "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/eng.2|20270101|401879663|c",
+  "espn": "Burnley x Sheffield United"
+ },
+ {
+  "date": "2027-01-01",
   "t": "17:00",
   "sport": "Futebol",
   "g": "M",
   "country": "Inglaterra",
   "league": "Premier League",
-  "detail": "Tabela oficial",
+  "detail": "—",
   "match": "Leeds United x Everton",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
+    "n": "ESPN",
     "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Leeds United x Everton",
   "pl": "soccer/eng.1|20270101|401879182|c"
  },
  {
@@ -2417,5 +2406,139 @@
   ],
   "v": 1,
   "pl": "football/nfl|20270103|401873157|v"
+ },
+ {
+  "date": "2027-01-04",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "La Liga",
+  "detail": "Tabela oficial",
+  "match": "Real Betis x Alavés",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.1|20270104|401882756|c"
+ },
+ {
+  "date": "2027-01-04",
+  "t": "21:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Chicago Bulls x Indiana Pacers",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270104|401910259|v"
+ },
+ {
+  "date": "2027-01-04",
+  "t": "21:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Atlanta Hawks x Philadelphia 76ers",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270104|401910260|v"
+ },
+ {
+  "date": "2027-01-04",
+  "t": "22:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Dallas Mavericks x New Orleans Pelicans",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270104|401910261|v"
+ },
+ {
+  "date": "2027-01-04",
+  "t": "22:15",
+  "sport": "Futebol Americano",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NFL",
+  "detail": "—",
+  "match": "Houston Texans x Green Bay Packers",
+  "ch": [
+   {
+    "n": "ESPN",
+    "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
+   },
+   {
+    "n": "NFL Game Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "football/nfl|20270104|401873171|v"
+ },
+ {
+  "date": "2027-01-04",
+  "t": "23:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Boston Celtics x Phoenix Suns",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270104|401910262|v"
+ },
+ {
+  "date": "2027-01-04",
+  "t": "23:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Brooklyn Nets x Utah Jazz",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270104|401910263|v"
  }
 ]
