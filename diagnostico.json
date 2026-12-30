@@ -2,15 +2,15 @@
  "fontes": {
   "espn_tabelas_por_liga": {
    "Champions League": 0,
-   "Copa do Brasil": 0,
+   "Copa do Brasil": 5,
    "Brasileirão Série A": 0,
    "Brasileirão Série B": 0,
    "Copa Libertadores": 0,
    "Copa Sul-Americana": 0,
-   "Premier League": 20,
+   "Premier League": 22,
    "La Liga": 10,
    "Bundesliga": 0,
-   "Campeonato Italiano": 10,
+   "Campeonato Italiano": 13,
    "Campeonato Francês": 9,
    "Amistoso": 0,
    "UEFA Nations League": 0,
@@ -22,17 +22,16 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 29/12 23:49 BRT — janela 2026-12-29 a 2027-01-04",
-   "  ✓ mantosdofutebol: 14 evento(s)",
-   "  ✓ goal (2º guia): 23 evento(s)",
-   "  ↺ mantosdofutebol: a página não listou 2026-12-30 (lido em 29/12 18:23) — vale a última leitura",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 49 evento(s)",
-   "  ✓ ESPN NBA: 54 evento(s)",
+   "Coleta 30/12 07:57 BRT — janela 2026-12-30 a 2027-01-05",
+   "  ✓ mantosdofutebol: 18 evento(s)",
+   "  ✓ goal (2º guia): 16 evento(s)",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 59 evento(s)",
+   "  ✓ ESPN NBA: 55 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 133 jogo(s) com endereço na ESPN, 0 sem",
+   "  ✓ placar: 140 jogo(s) com endereço na ESPN, 0 sem",
    "  ! data: 4 jogo(s) com a data divergente — Neom x Al Ahli: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12; Al Nassr x Al Hilal: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12; Burnley x Sheffield United: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12",
-   "TOTAL: 133 eventos → eventos.json",
+   "TOTAL: 140 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -42,15 +41,15 @@
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
     "dias": [
      {
-      "cabecalho": "Terça – 29/12",
-      "data": "2026-12-29",
-      "jogos": 6
+      "cabecalho": "Quarta – 30/12",
+      "data": "2026-12-30",
+      "jogos": 10
      }
     ],
     "jogos_sem_cabecalho": 0,
     "jogos_sem_canal": 0,
     "jogos_sem_competicao": 0,
-    "futsal_descartados": 1,
+    "futsal_descartados": 0,
     "linhas_emendadas": [],
     "madrugada_no_dia_seguinte": [],
     "linhas_com_data_ignoradas": [],
@@ -82,14 +81,9 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 368716,
-   "tabelas": 5,
+   "bytes": 335805,
+   "tabelas": 4,
    "dias": [
-    {
-     "titulo": "Jogos de terça, 29 de dezembro de 2026",
-     "data": "2026-12-29",
-     "jogos": 7
-    },
     {
      "titulo": "Jogos de quarta, 30 de dezembro de 2026",
      "data": "2026-12-30",
@@ -104,15 +98,12 @@
    "linhas_nao_lidas": []
   },
   "memoria": {
-   "mantos": [
-    "2026-12-30 (lido em 29/12 18:23)"
-   ],
+   "mantos": [],
    "goal": []
   },
   "guias": {
-   "nos_dois": 18,
+   "nos_dois": 12,
    "so_no_segundo": [
-    "12-29 15:45 Casa Pia x Famalicão [Campeonato Português]",
     "12-31 11:00 Neom x Al Ahli [Campeonato Saudita]",
     "12-31 13:30 Al Nassr x Al Hilal [Campeonato Saudita]",
     "12-31 14:30 Burnley x Sheffield United [Campeonato Inglês (segunda divisão)]",
@@ -122,22 +113,22 @@
   },
   "horario_divergente": [],
   "nba_broadcasts": [
-   "Minnesota Timberwolves x Denver Nuggets :: NBC | DAZN MIN | NBC | DAZN MIN",
-   "Chicago Bulls x Atlanta Hawks :: NBA LEAGUE PASS",
-   "Orlando Magic x Charlotte Hornets :: NBA LEAGUE PASS",
-   "LA Clippers x Indiana Pacers :: NBA LEAGUE PASS | CLIPPERVISION | DAZN IND | CLIPPERVISION | DAZN IND"
+   "Brooklyn Nets x Portland Trail Blazers :: NBA LEAGUE PASS | DAZN (YES) | KUNP 16 | BLAZERVISION | KUNP 16 | DAZN (YES) | BLAZERVISION",
+   "Philadelphia 76ers x Sacramento Kings :: NBA LEAGUE PASS",
+   "Houston Rockets x Los Angeles Lakers :: NBC | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET + | NBC | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET +",
+   "New Orleans Pelicans x Detroit Pistons :: NBA LEAGUE PASS | GCSEN | PELICANS.COM | GCSEN | PELICANS.COM"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-28": 16,
     "2026-12-29": 48,
     "2026-12-30": 35,
     "2026-12-31": 9,
     "2027-01-01": 38,
     "2027-01-02": 68,
     "2027-01-03": 36,
-    "2027-01-04": 10
+    "2027-01-04": 10,
+    "2027-01-05": 26
    },
    "data_divergente": [
     "Neom x Al Ahli: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12",
@@ -145,7 +136,7 @@
     "Burnley x Sheffield United: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12",
     "Leeds x Everton: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12"
    ],
-   "com": 133,
+   "com": 140,
    "sem": 0,
    "da_memoria": 0,
    "sem_placar": []
