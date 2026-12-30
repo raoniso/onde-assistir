@@ -22,16 +22,16 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 30/12 07:57 BRT — janela 2026-12-30 a 2027-01-05",
+   "Coleta 30/12 15:34 BRT — janela 2026-12-30 a 2027-01-05",
    "  ✓ mantosdofutebol: 18 evento(s)",
-   "  ✓ goal (2º guia): 16 evento(s)",
+   "  ✓ goal (2º guia): 45 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 59 evento(s)",
    "  ✓ ESPN NBA: 55 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 140 jogo(s) com endereço na ESPN, 0 sem",
+   "  ✓ placar: 144 jogo(s) com endereço na ESPN, 4 sem",
    "  ! data: 4 jogo(s) com a data divergente — Neom x Al Ahli: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12; Al Nassr x Al Hilal: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12; Burnley x Sheffield United: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12",
-   "TOTAL: 140 eventos → eventos.json",
+   "TOTAL: 148 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -81,8 +81,8 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 335805,
-   "tabelas": 4,
+   "bytes": 443299,
+   "tabelas": 5,
    "dias": [
     {
      "titulo": "Jogos de quarta, 30 de dezembro de 2026",
@@ -93,6 +93,11 @@
      "titulo": "Jogos de quinta, 31 de dezembro de 2026",
      "data": "2026-12-31",
      "jogos": 6
+    },
+    {
+     "titulo": "Jogos de sábado, 2 de janeiro de 2027",
+     "data": "2027-01-02",
+     "jogos": 29
     }
    ],
    "linhas_nao_lidas": []
@@ -107,7 +112,18 @@
     "12-31 11:00 Neom x Al Ahli [Campeonato Saudita]",
     "12-31 13:30 Al Nassr x Al Hilal [Campeonato Saudita]",
     "12-31 14:30 Burnley x Sheffield United [Campeonato Inglês (segunda divisão)]",
-    "12-31 17:00 Leeds x Everton [Campeonato Inglês]"
+    "12-31 17:00 Leeds x Everton [Campeonato Inglês]",
+    "01-02 08:30 Cagliari x Genoa [Campeonato Italiano]",
+    "01-02 09:30 Brighton x Manchester United [Campeonato Inglês]",
+    "01-02 09:30 Dundee x Dundee United [Campeonato Escocês]",
+    "01-02 10:00 Rayo Vallecano x Atlético de Madrid [Campeonato Espanhol]",
+    "01-02 11:00 Torino x Venezia [Campeonato Italiano]",
+    "01-02 11:00 Fiorentina x Lazio [Campeonato Italiano]",
+    "01-02 11:55 Al Diriyah x Al Shabab [Campeonato Saudita]",
+    "01-02 12:00 Arsenal x Ipswich Town [Campeonato Inglês]",
+    "01-02 12:00 Liverpool x Coventry City [Campeonato Inglês]",
+    "01-02 12:00 Brentford x Crystal Palace [Campeonato Inglês]",
+    "01-02 12:00 Nottingham Forest x Fulham [Campeonato Inglês]"
    ],
    "horario_diferente": []
   },
@@ -123,10 +139,10 @@
    "lista_geral": {
     "2026-12-29": 48,
     "2026-12-30": 35,
-    "2026-12-31": 9,
+    "2026-12-31": 10,
     "2027-01-01": 38,
     "2027-01-02": 68,
-    "2027-01-03": 36,
+    "2027-01-03": 37,
     "2027-01-04": 10,
     "2027-01-05": 26
    },
@@ -136,10 +152,15 @@
     "Burnley x Sheffield United: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12",
     "Leeds x Everton: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12"
    ],
-   "com": 140,
-   "sem": 0,
+   "com": 144,
+   "sem": 4,
    "da_memoria": 0,
-   "sem_placar": []
+   "sem_placar": [
+    "02/01 12:45 América-SP Sub-20 x Athletic Club-MG Sub-20 [Copinha]",
+    "02/01 15:00 Grêmio Sub-20 x Araucária Sub-20 [Copinha]",
+    "02/01 19:00 Atlético-MG Sub-20 x Ponte Preta Sub-20 [Copinha]",
+    "02/01 21:15 Francana Sub-20 x União-TO Sub-20 [Copinha]"
+   ]
   }
  },
  "build": "2026-11-21-b",
