@@ -22,9 +22,10 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 29/12 18:23 BRT — janela 2026-12-29 a 2027-01-04",
-   "  ✓ mantosdofutebol: 24 evento(s)",
+   "Coleta 29/12 23:49 BRT — janela 2026-12-29 a 2027-01-04",
+   "  ✓ mantosdofutebol: 14 evento(s)",
    "  ✓ goal (2º guia): 23 evento(s)",
+   "  ↺ mantosdofutebol: a página não listou 2026-12-30 (lido em 29/12 18:23) — vale a última leitura",
    "  ✓ ESPN tabelas (futebol, 7 dias): 49 evento(s)",
    "  ✓ ESPN NBA: 54 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
@@ -59,11 +60,6 @@
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
      {
-      "cabecalho": "Quarta – 30/12",
-      "data": "2026-12-30",
-      "jogos": 10
-     },
-     {
       "cabecalho": "Quinta – 31/12",
       "data": "2026-12-31",
       "jogos": 2
@@ -86,7 +82,7 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 368534,
+   "bytes": 368716,
    "tabelas": 5,
    "dias": [
     {
@@ -108,7 +104,9 @@
    "linhas_nao_lidas": []
   },
   "memoria": {
-   "mantos": [],
+   "mantos": [
+    "2026-12-30 (lido em 29/12 18:23)"
+   ],
    "goal": []
   },
   "guias": {
