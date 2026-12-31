@@ -1589,7 +1589,7 @@
     "u": "https://www.youtube.com/@canalgolbrasil"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/sco.1|20270103|401878286|c",
   "espn": "Rangers x Celtic"
  },
@@ -1745,7 +1745,7 @@
     "y": "tv"
    }
   ],
-  "v": 1
+  "v": 2
  },
  {
   "date": "2027-01-03",
@@ -1766,7 +1766,7 @@
     "y": "tv"
    }
   ],
-  "v": 1
+  "v": 2
  },
  {
   "date": "2027-01-03",
@@ -2357,7 +2357,7 @@
   "country": "Brasil",
   "league": "Copinha",
   "detail": "—",
-  "match": "Votuporanguense x Paulistano-MT",
+  "match": "Vitória x CSA",
   "ch": [
    {
     "n": "Paulistao (YouTube)",
@@ -2365,7 +2365,7 @@
     "u": "https://www.youtube.com/@paulistao"
    }
   ],
-  "v": 1
+  "v": 2
  },
  {
   "date": "2027-01-03",
@@ -2375,7 +2375,7 @@
   "country": "Brasil",
   "league": "Copinha",
   "detail": "—",
-  "match": "Vitória x CSA",
+  "match": "Votuporanguense x Paulistano-MT",
   "ch": [
    {
     "n": "Paulistao (YouTube)",
@@ -2448,7 +2448,7 @@
     "u": "https://www.youtube.com/@paulistao"
    }
   ],
-  "v": 1
+  "v": 2
  },
  {
   "date": "2027-01-03",
@@ -2497,6 +2497,24 @@
   "country": "Brasil",
   "league": "Copinha",
   "detail": "—",
+  "match": "Náutico x Ituano",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 2
+ },
+ {
+  "date": "2027-01-03",
+  "t": "17:15",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
   "match": "Grêmio Prudente x Rio Branco-ES",
   "ch": [
    {
@@ -2516,24 +2534,6 @@
   "league": "Copinha",
   "detail": "—",
   "match": "América de Natal x Sertãozinho",
-  "ch": [
-   {
-    "n": "Paulistao (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@paulistao"
-   }
-  ],
-  "v": 1
- },
- {
-  "date": "2027-01-03",
-  "t": "17:15",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Brasil",
-  "league": "Copinha",
-  "detail": "—",
-  "match": "Náutico x Ituano",
   "ch": [
    {
     "n": "Paulistao (YouTube)",
@@ -2599,7 +2599,7 @@
     "u": "https://www.youtube.com/@paulistao"
    }
   ],
-  "v": 1
+  "v": 2
  },
  {
   "date": "2027-01-03",
@@ -2697,7 +2697,7 @@
     "u": "https://www.youtube.com/@CazeTV"
    }
   ],
-  "v": 1
+  "v": 2
  },
  {
   "date": "2027-01-03",
@@ -2769,7 +2769,7 @@
     "u": "https://www.youtube.com/@paulistao"
    }
   ],
-  "v": 1
+  "v": 2
  },
  {
   "date": "2027-01-03",
@@ -2805,7 +2805,7 @@
     "u": "https://www.youtube.com/@CazeTV"
    }
   ],
-  "v": 1
+  "v": 2
  },
  {
   "date": "2027-01-03",

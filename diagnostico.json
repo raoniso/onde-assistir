@@ -22,9 +22,9 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 31/12 05:03 BRT — janela 2026-12-31 a 2027-01-06",
+   "Coleta 31/12 13:33 BRT — janela 2026-12-31 a 2027-01-06",
    "  ✓ mantosdofutebol: 145 evento(s)",
-   "  ✓ goal (2º guia): 35 evento(s)",
+   "  ✓ goal (2º guia): 61 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 71 evento(s)",
    "  ✓ ESPN NBA: 53 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
@@ -96,8 +96,8 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 400395,
-   "tabelas": 4,
+   "bytes": 491917,
+   "tabelas": 5,
    "dias": [
     {
      "titulo": "Jogos de quinta, 31 de dezembro de 2026",
@@ -108,6 +108,11 @@
      "titulo": "Jogos de sábado, 2 de janeiro de 2027",
      "data": "2027-01-02",
      "jogos": 29
+    },
+    {
+     "titulo": "Jogos de domingo, 3 de janeiro de 2027",
+     "data": "2027-01-03",
+     "jogos": 26
     }
    ],
    "linhas_nao_lidas": []
@@ -117,7 +122,7 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 31,
+   "nos_dois": 57,
    "so_no_segundo": [
     "12-31 11:00 Neom x Al Ahli [Campeonato Saudita]",
     "12-31 13:30 Al Nassr x Al Hilal [Campeonato Saudita]",
@@ -143,7 +148,7 @@
     "2027-01-03": 37,
     "2027-01-04": 10,
     "2027-01-05": 26,
-    "2027-01-06": 35
+    "2027-01-06": 36
    },
    "data_divergente": [
     "Neom x Al Ahli: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12",
@@ -179,12 +184,12 @@
     "03/01 15:00 Comercial Tietê x Macapá [Copinha]",
     "03/01 15:00 Avaí x Noroeste [Copinha]",
     "03/01 15:00 Criciúma x EC São Bernardo [Copinha]",
-    "03/01 16:00 Votuporanguense x Paulistano-MT [Copinha]",
     "03/01 16:00 Vitória x CSA [Copinha]",
+    "03/01 16:00 Votuporanguense x Paulistano-MT [Copinha]",
     "03/01 16:45 Coritiba x Botafogo-SP [Copinha]",
+    "03/01 17:15 Náutico x Ituano [Copinha]",
     "03/01 17:15 Grêmio Prudente x Rio Branco-ES [Copinha]",
     "03/01 17:15 América de Natal x Sertãozinho [Copinha]",
-    "03/01 17:15 Náutico x Ituano [Copinha]",
     "03/01 17:45 Olímpia x Juventude Samas [Copinha]",
     "03/01 18:15 Fortaleza x Mirassol [Copinha]",
     "03/01 18:15 VOCEM x Fluminense-PI [Copinha]",
