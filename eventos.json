@@ -1,358 +1,5 @@
 [
  {
-  "date": "2026-12-30",
-  "t": "00:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Brooklyn Nets x Portland Trail Blazers",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261229|401910217|v"
- },
- {
-  "date": "2026-12-30",
-  "t": "00:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Philadelphia 76ers x Sacramento Kings",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261229|401910218|v"
- },
- {
-  "date": "2026-12-30",
-  "t": "00:30",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Houston Rockets x Los Angeles Lakers",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261229|401910219|v"
- },
- {
-  "date": "2026-12-30",
-  "t": "16:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Inglaterra",
-  "league": "Premier League",
-  "detail": "—",
-  "match": "Crystal Palace x Bournemouth",
-  "ch": [
-   {
-    "n": "ESPN Brasil (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@espnbrasil"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "Crystal Palace x AFC Bournemouth",
-  "pl": "soccer/eng.1|20261230|401879193|c"
- },
- {
-  "date": "2026-12-30",
-  "t": "16:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Inglaterra",
-  "league": "Premier League",
-  "detail": "—",
-  "match": "Fulham x Arsenal",
-  "ch": [
-   {
-    "n": "ESPN",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "Fulham x Arsenal",
-  "pl": "soccer/eng.1|20261230|401879191|c"
- },
- {
-  "date": "2026-12-30",
-  "t": "16:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Inglaterra",
-  "league": "Premier League",
-  "detail": "—",
-  "match": "Manchester United x Sunderland",
-  "ch": [
-   {
-    "n": "ESPN 2",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "Manchester United x Sunderland",
-  "pl": "soccer/eng.1|20261230|401879188|c"
- },
- {
-  "date": "2026-12-30",
-  "t": "16:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Inglaterra",
-  "league": "Premier League",
-  "detail": "—",
-  "match": "Newcastle x Nottingham Forest",
-  "ch": [
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "Newcastle United x Nottingham Forest",
-  "pl": "soccer/eng.1|20261230|401879187|c"
- },
- {
-  "date": "2026-12-30",
-  "t": "16:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Inglaterra",
-  "league": "Premier League",
-  "detail": "—",
-  "match": "Coventry City x Brentford",
-  "ch": [
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "Coventry City x Brentford",
-  "pl": "soccer/eng.1|20261230|401878730|c"
- },
- {
-  "date": "2026-12-30",
-  "t": "16:45",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Europa (demais)",
-  "league": "Campeonato Escocês",
-  "detail": "—",
-  "match": "Dundee United x Celtic",
-  "ch": [
-   {
-    "n": "Canalgolbrasil (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@canalgolbrasil"
-   }
-  ],
-  "v": 2,
-  "pl": "soccer/sco.1|20261230|401878295|c",
-  "espn": "Dundee United x Celtic"
- },
- {
-  "date": "2026-12-30",
-  "t": "16:45",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Europa (demais)",
-  "league": "Campeonato Escocês",
-  "detail": "—",
-  "match": "Rangers x Dundee FC",
-  "ch": [
-   {
-    "n": "Canalgolbrasil (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@canalgolbrasil"
-   }
-  ],
-  "v": 2,
-  "pl": "soccer/sco.1|20261230|401878292|c",
-  "espn": "Rangers x Dundee"
- },
- {
-  "date": "2026-12-30",
-  "t": "17:15",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Inglaterra",
-  "league": "Premier League",
-  "detail": "—",
-  "match": "Aston Villa x Liverpool",
-  "ch": [
-   {
-    "n": "ESPN 4",
-    "y": "tv"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "Aston Villa x Liverpool",
-  "pl": "soccer/eng.1|20261230|401879194|c"
- },
- {
-  "date": "2026-12-30",
-  "t": "17:15",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Inglaterra",
-  "league": "Premier League",
-  "detail": "—",
-  "match": "Ipswich Town x Chelsea",
-  "ch": [
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "Ipswich Town x Chelsea",
-  "pl": "soccer/eng.1|20261230|401879189|c"
- },
- {
-  "date": "2026-12-30",
-  "t": "17:15",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Europa (demais)",
-  "league": "Liga Portugal",
-  "detail": "—",
-  "match": "Estoril x Alverca",
-  "ch": [
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "pl": "soccer/por.1|20261230|401885356|c",
-  "espn": "Estoril x Alverca"
- },
- {
-  "date": "2026-12-30",
-  "t": "21:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "New Orleans Pelicans x Detroit Pistons",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261230|401910220|v"
- },
- {
-  "date": "2026-12-30",
-  "t": "21:30",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Washington Wizards x Toronto Raptors",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261230|401910221|v"
- },
- {
-  "date": "2026-12-30",
-  "t": "22:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Boston Celtics x Chicago Bulls",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261230|401910222|v"
- },
- {
-  "date": "2026-12-30",
-  "t": "23:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Philadelphia 76ers x Phoenix Suns",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261230|401910223|v"
- },
- {
-  "date": "2026-12-30",
-  "t": "23:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "New York Knicks x Utah Jazz",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261230|401910224|v"
- },
- {
   "date": "2026-12-31",
   "t": "00:00",
   "sport": "Basquete",
@@ -908,14 +555,15 @@
   "country": "Europa (demais)",
   "league": "Campeonato Escocês",
   "detail": "—",
-  "match": "Dundee x Dundee United",
+  "match": "Dundee FC x Dundee United",
   "ch": [
    {
-    "n": "Canal Gol Brasil (YouTube)",
-    "y": "free"
+    "n": "Canalgolbrasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgolbrasil"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/sco.1|20270102|401878290|c",
   "espn": "Dundee x Dundee United"
  },
@@ -930,13 +578,61 @@
   "match": "Rayo Vallecano x Atlético de Madrid",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
   "v": 2,
   "espn": "Rayo Vallecano x Atlético Madrid",
   "pl": "soccer/esp.1|20270102|401882750|c"
+ },
+ {
+  "date": "2027-01-02",
+  "t": "10:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "LaLiga 2",
+  "detail": "—",
+  "match": "Eibar x Real Sociedad II",
+  "ch": [
+   {
+    "n": "DAZN",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.2|20270102|401883077|c",
+  "espn": "Eibar x Real Sociedad II"
+ },
+ {
+  "date": "2027-01-02",
+  "t": "11:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Itália",
+  "league": "Campeonato Italiano",
+  "detail": "—",
+  "match": "Fiorentina x Lazio",
+  "ch": [
+   {
+    "n": "SportyNet (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   {
+    "n": "SportyNet",
+    "y": "free"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 2,
+  "espn": "Fiorentina x Lazio",
+  "pl": "soccer/ita.1|20270102|401875014|c"
  },
  {
   "date": "2027-01-02",
@@ -966,27 +662,18 @@
   "t": "11:00",
   "sport": "Futebol",
   "g": "M",
-  "country": "Itália",
-  "league": "Campeonato Italiano",
+  "country": "Brasil",
+  "league": "Campeonato Paranaense",
   "detail": "—",
-  "match": "Fiorentina x Lazio",
+  "match": "São Joseense x FC Cascavel",
   "ch": [
    {
-    "n": "SportyNet",
-    "y": "free"
-   },
-   {
-    "n": "SportyNet (YouTube)",
-    "y": "free"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
+    "n": "Federacaopr (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@federacaopr"
    }
   ],
-  "v": 2,
-  "espn": "Fiorentina x Lazio",
-  "pl": "soccer/ita.1|20270102|401875014|c"
+  "v": 1
  },
  {
   "date": "2027-01-02",
@@ -994,16 +681,17 @@
   "sport": "Futebol",
   "g": "M",
   "country": "Mundial",
-  "league": "Campeonato Saudita",
+  "league": "Liga Saudita",
   "detail": "—",
-  "match": "Al Diriyah x Al Shabab",
+  "match": "Al-Diriyah x Al-Shabab",
   "ch": [
    {
-    "n": "Canal GOAT",
-    "y": "free"
+    "n": "Canal GOAT (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgoatbr"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/ksa.1|20270102|401900438|c",
   "espn": "Al Diriyah x Al Shabab"
  },
@@ -1018,8 +706,9 @@
   "match": "Arsenal x Ipswich Town",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    },
    {
     "n": "Disney+",
@@ -1029,6 +718,30 @@
   "v": 2,
   "espn": "Arsenal x Ipswich Town",
   "pl": "soccer/eng.1|20270102|401879185|c"
+ },
+ {
+  "date": "2027-01-02",
+  "t": "12:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Inglaterra",
+  "league": "Premier League",
+  "detail": "—",
+  "match": "Nottingham Forest x Fulham",
+  "ch": [
+   {
+    "n": "ESPN Brasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@espnbrasil"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 2,
+  "espn": "Nottingham Forest x Fulham",
+  "pl": "soccer/eng.1|20270102|401879179|c"
  },
  {
   "date": "2027-01-02",
@@ -1084,29 +797,6 @@
   "country": "Inglaterra",
   "league": "Premier League",
   "detail": "—",
-  "match": "Nottingham Forest x Fulham",
-  "ch": [
-   {
-    "n": "ESPN Brasil (YouTube)",
-    "y": "free"
-   },
-   {
-    "n": "Disney+",
-    "y": "stream"
-   }
-  ],
-  "v": 2,
-  "espn": "Nottingham Forest x Fulham",
-  "pl": "soccer/eng.1|20270102|401879179|c"
- },
- {
-  "date": "2027-01-02",
-  "t": "12:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Inglaterra",
-  "league": "Premier League",
-  "detail": "—",
   "match": "Sunderland x Hull City",
   "ch": [
    {
@@ -1129,13 +819,33 @@
   "match": "Levante x Valencia",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
   "v": 2,
   "espn": "Levante x Valencia",
   "pl": "soccer/esp.1|20270102|401882753|c"
+ },
+ {
+  "date": "2027-01-02",
+  "t": "12:15",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "LaLiga 2",
+  "detail": "—",
+  "match": "Girona x Sabadell",
+  "ch": [
+   {
+    "n": "DAZN",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.2|20270102|401883075|c",
+  "espn": "Girona x CD Sabadell"
  },
  {
   "date": "2027-01-02",
@@ -1145,14 +855,15 @@
   "country": "Brasil",
   "league": "Copinha",
   "detail": "—",
-  "match": "América-SP Sub-20 x Athletic Club-MG Sub-20",
+  "match": "América-SP x Athletic",
   "ch": [
    {
-    "n": "Paulistão (YouTube)",
-    "y": "free"
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
    }
   ],
-  "v": 1
+  "v": 2
  },
  {
   "date": "2027-01-02",
@@ -1165,11 +876,12 @@
   "match": "Brest x Olympique de Marseille",
   "ch": [
    {
-    "n": "XSports",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    },
    {
-    "n": "CazéTV",
+    "n": "XSports",
     "y": "free"
    }
   ],
@@ -1183,24 +895,21 @@
   "sport": "Futebol",
   "g": "M",
   "country": "Mundial",
-  "league": "Campeonato Saudita",
+  "league": "Liga Saudita",
   "detail": "—",
-  "match": "Al Qadsiah x Al Khaleej",
+  "match": "Al-Qadsiah x Al-Khaleej",
   "ch": [
    {
-    "n": "Canal GOAT",
-    "y": "free"
-   },
-   {
-    "n": "Band",
-    "y": "free"
+    "n": "Canal GOAT (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgoatbr"
    },
    {
     "n": "Bandsports",
     "y": "tv"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/ksa.1|20270102|401900839|c",
   "espn": "Al Qadsiah x Al Khaleej"
  },
@@ -1214,10 +923,6 @@
   "detail": "—",
   "match": "Roma x Frosinone",
   "ch": [
-   {
-    "n": "CazéTV",
-    "y": "free"
-   },
    {
     "n": "Disney+",
     "y": "stream"
@@ -1261,13 +966,33 @@
   "match": "Real Sociedad x Osasuna",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
   "v": 2,
   "espn": "Real Sociedad x Osasuna",
   "pl": "soccer/esp.1|20270102|401882748|c"
+ },
+ {
+  "date": "2027-01-02",
+  "t": "14:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "LaLiga 2",
+  "detail": "—",
+  "match": "Real Valladolid x Burgos",
+  "ch": [
+   {
+    "n": "DAZN",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.2|20270102|401882284|c",
+  "espn": "Real Valladolid x Burgos"
  },
  {
   "date": "2027-01-02",
@@ -1277,14 +1002,15 @@
   "country": "Brasil",
   "league": "Copinha",
   "detail": "—",
-  "match": "Grêmio Sub-20 x Araucária Sub-20",
+  "match": "Grêmio x Araucária",
   "ch": [
    {
-    "n": "Paulistão (YouTube)",
-    "y": "free"
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
    }
   ],
-  "v": 1
+  "v": 2
  },
  {
   "date": "2027-01-02",
@@ -1306,6 +1032,42 @@
  },
  {
   "date": "2027-01-02",
+  "t": "16:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Campeonato Paranaense",
+  "detail": "—",
+  "match": "Paraná Clube x Paranavaí",
+  "ch": [
+   {
+    "n": "Federacaopr (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@federacaopr"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-02",
+  "t": "16:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Campeonato Pernambucano",
+  "detail": "—",
+  "match": "Sport Recife x Decisão",
+  "ch": [
+   {
+    "n": "TVFPFPE (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@TVFPFPE"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-02",
   "t": "16:45",
   "sport": "Futebol",
   "g": "M",
@@ -1315,11 +1077,12 @@
   "match": "Monza x Milan",
   "ch": [
    {
-    "n": "SportyNet",
-    "y": "free"
+    "n": "SportyNet (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@SportyNetBrasil"
    },
    {
-    "n": "SportyNet (YouTube)",
+    "n": "SportyNet",
     "y": "free"
    },
    {
@@ -1336,36 +1099,18 @@
   "t": "17:00",
   "sport": "Futebol",
   "g": "M",
-  "country": "Espanha",
-  "league": "La Liga",
-  "detail": "—",
-  "match": "Espanyol x Barcelona",
-  "ch": [
-   {
-    "n": "CazéTV",
-    "y": "free"
-   }
-  ],
-  "v": 2,
-  "espn": "Espanyol x Barcelona",
-  "pl": "soccer/esp.1|20270102|401882754|c"
- },
- {
-  "date": "2027-01-02",
-  "t": "17:00",
-  "sport": "Futebol",
-  "g": "M",
   "country": "Europa (demais)",
   "league": "Campeonato Francês",
   "detail": "—",
   "match": "Monaco x Nice",
   "ch": [
    {
-    "n": "XSports",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    },
    {
-    "n": "CazéTV",
+    "n": "XSports",
     "y": "free"
    }
   ],
@@ -1384,8 +1129,9 @@
   "match": "Lorient x Auxerre",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
   "v": 2,
@@ -1403,8 +1149,9 @@
   "match": "Toulouse x Angers",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
   "v": 2,
@@ -1422,8 +1169,9 @@
   "match": "Troyes x Rennes",
   "ch": [
    {
-    "n": "Cnn Esportes (YouTube)",
-    "y": "free"
+    "n": "CNN Esportes (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CNNEsportes"
    }
   ],
   "v": 2,
@@ -1432,11 +1180,90 @@
  },
  {
   "date": "2027-01-02",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "La Liga",
+  "detail": "—",
+  "match": "Espanyol x Barcelona",
+  "ch": [
+   {
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
+   }
+  ],
+  "v": 2,
+  "espn": "Espanyol x Barcelona",
+  "pl": "soccer/esp.1|20270102|401882754|c"
+ },
+ {
+  "date": "2027-01-02",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "LaLiga 2",
+  "detail": "—",
+  "match": "Granada x Almería",
+  "ch": [
+   {
+    "n": "DAZN",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.2|20270102|401883074|c",
+  "espn": "Granada x Almería"
+ },
+ {
+  "date": "2027-01-02",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Campeonato Goiano",
+  "detail": "—",
+  "match": "Anapolina x Agro",
+  "ch": [
+   {
+    "n": "Tvbrasilcentral (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@tvbrasilcentral"
+   },
+   {
+    "n": "Tv Brasil Central (Go)",
+    "y": "tv"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-02",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Campeonato Cearense",
+  "detail": "—",
+  "match": "Icasa x Maranguape",
+  "ch": [
+   {
+    "n": "TV Ceara-k9d (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@TVCeara-k9d"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-02",
   "t": "17:30",
   "sport": "Futebol",
   "g": "M",
   "country": "Europa (demais)",
-  "league": "Campeonato Português",
+  "league": "Liga Portugal",
   "detail": "—",
   "match": "Sporting x Santa Clara",
   "ch": [
@@ -1449,7 +1276,7 @@
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/por.1|20270102|401885340|c",
   "espn": "Sporting CP x Santa Clara"
  },
@@ -1479,14 +1306,15 @@
   "country": "Brasil",
   "league": "Copinha",
   "detail": "—",
-  "match": "Atlético-MG Sub-20 x Ponte Preta Sub-20",
+  "match": "Atlético-MG x Ponte Preta",
   "ch": [
    {
-    "n": "CazéTV",
-    "y": "free"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
-  "v": 1
+  "v": 2
  },
  {
   "date": "2027-01-02",
@@ -1550,14 +1378,15 @@
   "country": "Brasil",
   "league": "Copinha",
   "detail": "—",
-  "match": "Francana Sub-20 x União-TO Sub-20",
+  "match": "Francana x União-TO",
   "ch": [
    {
-    "n": "Paulistão (YouTube)",
-    "y": "free"
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
    }
   ],
-  "v": 1
+  "v": 2
  },
  {
   "date": "2027-01-02",
@@ -1692,16 +1521,77 @@
   "g": "M",
   "country": "Itália",
   "league": "Campeonato Italiano",
-  "detail": "Tabela oficial",
-  "match": "Internazionale x Sassuolo",
+  "detail": "—",
+  "match": "Inter de Milão x Sassuolo",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
+    "n": "ESPN",
     "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 2,
+  "espn": "Internazionale x Sassuolo",
+  "pl": "soccer/ita.1|20270103|401874793|c"
+ },
+ {
+  "date": "2027-01-03",
+  "t": "08:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Real Soccer x Tirol",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "08:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "União Mogi x Barra",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "09:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Europa (demais)",
+  "league": "Campeonato Escocês",
+  "detail": "—",
+  "match": "Rangers x Celtic",
+  "ch": [
+   {
+    "n": "Canalgolbrasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@canalgolbrasil"
    }
   ],
   "v": 1,
-  "pl": "soccer/ita.1|20270103|401874793|c"
+  "pl": "soccer/sco.1|20270103|401878286|c",
+  "espn": "Rangers x Celtic"
  },
  {
   "date": "2027-01-03",
@@ -1710,34 +1600,37 @@
   "g": "M",
   "country": "Espanha",
   "league": "La Liga",
-  "detail": "Tabela oficial",
+  "detail": "—",
   "match": "Villarreal x Sevilla",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
-    "y": "tv"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Villarreal x Sevilla",
   "pl": "soccer/esp.1|20270103|401882747|c"
  },
  {
   "date": "2027-01-03",
-  "t": "11:00",
+  "t": "10:00",
   "sport": "Futebol",
   "g": "M",
-  "country": "Inglaterra",
-  "league": "Premier League",
-  "detail": "Tabela oficial",
-  "match": "Chelsea x Newcastle United",
+  "country": "Espanha",
+  "league": "LaLiga 2",
+  "detail": "—",
+  "match": "Córdoba x FC Andorra",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
-    "y": "tv"
+    "n": "DAZN",
+    "y": "stream"
    }
   ],
   "v": 1,
-  "pl": "soccer/eng.1|20270103|401879183|c"
+  "pl": "soccer/esp.2|20270103|401883078|c",
+  "espn": "Córdoba x FC Andorra"
  },
  {
   "date": "2027-01-03",
@@ -1746,15 +1639,20 @@
   "g": "M",
   "country": "Itália",
   "league": "Campeonato Italiano",
-  "detail": "Tabela oficial",
-  "match": "Como x Lecce",
+  "detail": "—",
+  "match": "Como 1907 x Lecce",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
+    "n": "ESPN 4",
     "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Como x Lecce",
   "pl": "soccer/ita.1|20270103|401874830|c"
  },
  {
@@ -1764,16 +1662,45 @@
   "g": "M",
   "country": "Itália",
   "league": "Campeonato Italiano",
-  "detail": "Tabela oficial",
+  "detail": "—",
   "match": "Udinese x Atalanta",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
-    "y": "tv"
+    "n": "ESPN Brasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@espnbrasil"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Udinese x Atalanta",
   "pl": "soccer/ita.1|20270103|401874770|c"
+ },
+ {
+  "date": "2027-01-03",
+  "t": "11:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Inglaterra",
+  "league": "Premier League",
+  "detail": "—",
+  "match": "Chelsea x Newcastle United",
+  "ch": [
+   {
+    "n": "ESPN",
+    "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 2,
+  "espn": "Chelsea x Newcastle United",
+  "pl": "soccer/eng.1|20270103|401879183|c"
  },
  {
   "date": "2027-01-03",
@@ -1782,16 +1709,64 @@
   "g": "M",
   "country": "Europa (demais)",
   "league": "Campeonato Francês",
-  "detail": "Tabela oficial",
+  "detail": "—",
   "match": "Le Mans x Lyon",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
+   }
+  ],
+  "v": 2,
+  "espn": "Le Mans x Lyon",
+  "pl": "soccer/fra.1|20270103|401876366|c"
+ },
+ {
+  "date": "2027-01-03",
+  "t": "11:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Corinthians x Cerrado",
+  "ch": [
+   {
+    "n": "Record (Sp)",
+    "y": "free"
+   },
+   {
+    "n": "R7",
+    "y": "tv"
+   },
+   {
+    "n": "Record Plus",
     "y": "tv"
    }
   ],
-  "v": 1,
-  "pl": "soccer/fra.1|20270103|401876366|c"
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "11:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Vasco da Gama x Camaçariense",
+  "ch": [
+   {
+    "n": "Record (Rj). R7",
+    "y": "tv"
+   },
+   {
+    "n": "Record Plus",
+    "y": "tv"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2027-01-03",
@@ -1800,16 +1775,109 @@
   "g": "M",
   "country": "Espanha",
   "league": "La Liga",
-  "detail": "Tabela oficial",
+  "detail": "—",
   "match": "Real Madrid x Getafe",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
-    "y": "tv"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
+   }
+  ],
+  "v": 2,
+  "espn": "Real Madrid x Getafe",
+  "pl": "soccer/esp.1|20270103|401882749|c"
+ },
+ {
+  "date": "2027-01-03",
+  "t": "12:15",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "LaLiga 2",
+  "detail": "—",
+  "match": "Cádiz x Albacete",
+  "ch": [
+   {
+    "n": "DAZN",
+    "y": "stream"
    }
   ],
   "v": 1,
-  "pl": "soccer/esp.1|20270103|401882749|c"
+  "pl": "soccer/esp.2|20270103|401883079|c",
+  "espn": "Cádiz x Albacete"
+ },
+ {
+  "date": "2027-01-03",
+  "t": "12:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "José Bonifácio x Olímpico",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "12:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Meia Noite x CSE",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "12:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Paulinense x São José-RS",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "12:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Juventus da Mooca x Canaã",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2027-01-03",
@@ -1818,15 +1886,17 @@
   "g": "M",
   "country": "Europa (demais)",
   "league": "Campeonato Francês",
-  "detail": "Tabela oficial",
+  "detail": "—",
   "match": "Lille x Strasbourg",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
-    "y": "tv"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Lille x Strasbourg",
   "pl": "soccer/fra.1|20270103|401876365|c"
  },
  {
@@ -1836,15 +1906,17 @@
   "g": "M",
   "country": "Europa (demais)",
   "league": "Campeonato Francês",
-  "detail": "Tabela oficial",
-  "match": "Paris FC x Le Havre AC",
+  "detail": "—",
+  "match": "Paris FC x Le Havre",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
-    "y": "tv"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Paris FC x Le Havre AC",
   "pl": "soccer/fra.1|20270103|401876362|c"
  },
  {
@@ -1854,15 +1926,20 @@
   "g": "M",
   "country": "Inglaterra",
   "league": "Premier League",
-  "detail": "Tabela oficial",
-  "match": "Manchester City x Tottenham Hotspur",
+  "detail": "—",
+  "match": "Manchester City x Tottenham",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
+    "n": "ESPN",
     "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Manchester City x Tottenham Hotspur",
   "pl": "soccer/eng.1|20270103|401879180|c"
  },
  {
@@ -1872,15 +1949,20 @@
   "g": "M",
   "country": "Itália",
   "league": "Campeonato Italiano",
-  "detail": "Tabela oficial",
+  "detail": "—",
   "match": "Parma x Napoli",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
+    "n": "ESPN 3",
     "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Parma x Napoli",
   "pl": "soccer/ita.1|20270103|401875020|c"
  },
  {
@@ -1890,15 +1972,17 @@
   "g": "M",
   "country": "Espanha",
   "league": "La Liga",
-  "detail": "Tabela oficial",
+  "detail": "—",
   "match": "Málaga x Elche",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
-    "y": "tv"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Málaga x Elche",
   "pl": "soccer/esp.1|20270103|401882752|c"
  },
  {
@@ -1908,16 +1992,186 @@
   "g": "M",
   "country": "Espanha",
   "league": "La Liga",
-  "detail": "Tabela oficial",
-  "match": "Racing Santander x Athletic Club",
+  "detail": "—",
+  "match": "Racing Santander x Athletic Bilbao",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
-    "y": "tv"
+    "n": "SportyNet (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   {
+    "n": "SportyNet",
+    "y": "free"
+   }
+  ],
+  "v": 2,
+  "espn": "Racing Santander x Athletic Club",
+  "pl": "soccer/esp.1|20270103|401882751|c"
+ },
+ {
+  "date": "2027-01-03",
+  "t": "14:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "LaLiga 2",
+  "detail": "—",
+  "match": "Las Palmas x Tenerife",
+  "ch": [
+   {
+    "n": "DAZN",
+    "y": "stream"
    }
   ],
   "v": 1,
-  "pl": "soccer/esp.1|20270103|401882751|c"
+  "pl": "soccer/esp.2|20270103|401883073|c",
+  "espn": "Las Palmas x Tenerife"
+ },
+ {
+  "date": "2027-01-03",
+  "t": "14:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "LaLiga 2",
+  "detail": "—",
+  "match": "Real Oviedo x Castellón",
+  "ch": [
+   {
+    "n": "DAZN",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.2|20270103|401883071|c",
+  "espn": "Real Oviedo x Castellón"
+ },
+ {
+  "date": "2027-01-03",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "América-RJ x Guarani",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Chapecoense x Bangu",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Referência x Monte Roraima",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Cuiabá x Coimbra",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Comercial Tietê x Macapá",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Avaí x Noroeste",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Criciúma x EC São Bernardo",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2027-01-03",
@@ -2097,20 +2351,61 @@
  },
  {
   "date": "2027-01-03",
+  "t": "16:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Votuporanguense x Paulistano-MT",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "16:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Vitória x CSA",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
   "t": "16:45",
   "sport": "Futebol",
   "g": "M",
   "country": "Itália",
   "league": "Campeonato Italiano",
-  "detail": "Tabela oficial",
+  "detail": "—",
   "match": "Bologna x Juventus",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
+    "n": "ESPN",
     "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Bologna x Juventus",
   "pl": "soccer/ita.1|20270103|401875000|c"
  },
  {
@@ -2120,16 +2415,40 @@
   "g": "M",
   "country": "Europa (demais)",
   "league": "Campeonato Francês",
-  "detail": "Tabela oficial",
-  "match": "Lens x Paris Saint-Germain",
+  "detail": "—",
+  "match": "RC Lens x PSG",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
-    "y": "tv"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
+   },
+   {
+    "n": "XSports",
+    "y": "free"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Lens x Paris Saint-Germain",
   "pl": "soccer/fra.1|20270103|401876359|c"
+ },
+ {
+  "date": "2027-01-03",
+  "t": "16:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Coritiba x Botafogo-SP",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2027-01-03",
@@ -2138,16 +2457,109 @@
   "g": "M",
   "country": "Espanha",
   "league": "La Liga",
-  "detail": "Tabela oficial",
-  "match": "Celta Vigo x Deportivo",
+  "detail": "—",
+  "match": "Celta de Vigo x Deportivo A Coruña",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
-    "y": "tv"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
+   }
+  ],
+  "v": 2,
+  "espn": "Celta Vigo x Deportivo",
+  "pl": "soccer/esp.1|20270103|401882755|c"
+ },
+ {
+  "date": "2027-01-03",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "LaLiga 2",
+  "detail": "—",
+  "match": "Mallorca x Sporting Gijón",
+  "ch": [
+   {
+    "n": "DAZN",
+    "y": "stream"
    }
   ],
   "v": 1,
-  "pl": "soccer/esp.1|20270103|401882755|c"
+  "pl": "soccer/esp.2|20270103|401883072|c",
+  "espn": "Mallorca x Sporting Gijón"
+ },
+ {
+  "date": "2027-01-03",
+  "t": "17:15",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Grêmio Prudente x Rio Branco-ES",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "17:15",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "América de Natal x Sertãozinho",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "17:15",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Náutico x Ituano",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "17:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Olímpia x Juventude Samas",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2027-01-03",
@@ -2170,6 +2582,42 @@
   ],
   "v": 1,
   "pl": "football/nfl|20270103|401873168|v"
+ },
+ {
+  "date": "2027-01-03",
+  "t": "18:15",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Fortaleza x Mirassol",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "18:15",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "VOCEM x Fluminense-PI",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2027-01-03",
@@ -2217,6 +2665,60 @@
  },
  {
   "date": "2027-01-03",
+  "t": "18:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Comercial-RP x Quinho FC",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "19:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Santos x Itabaiana",
+  "ch": [
+   {
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "19:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "I9 FC x União ABC-MS",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
   "t": "19:00",
   "sport": "Basquete",
   "g": "M",
@@ -2254,6 +2756,24 @@
  {
   "date": "2027-01-03",
   "t": "20:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Goiás x Red Bull Bragantino",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
+  "t": "20:00",
   "sport": "Basquete",
   "g": "M",
   "country": "EUA/Canadá",
@@ -2268,6 +2788,24 @@
   ],
   "v": 1,
   "pl": "basketball/nba|20270103|401910253|v"
+ },
+ {
+  "date": "2027-01-03",
+  "t": "21:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Botafogo x Capivariano",
+  "ch": [
+   {
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2027-01-03",
@@ -2343,6 +2881,24 @@
  },
  {
   "date": "2027-01-03",
+  "t": "21:15",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "União São João x Porto Vitória",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-03",
   "t": "22:00",
   "sport": "Basquete",
   "g": "M",
@@ -2387,21 +2943,533 @@
  },
  {
   "date": "2027-01-04",
+  "t": "08:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Nacional-SP x Patriotas-PR",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "10:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Ibrachina x Paysandu",
+  "ch": [
+   {
+    "n": "Ulisses Costa TV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@UlissesCostaTV"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "11:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Sport Recife x São Bernardo FC",
+  "ch": [
+   {
+    "n": "Ulisses Costa TV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@UlissesCostaTV"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "12:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Cosmopolitano x Madureira",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "12:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Flamengo de Guarulhos x Campo Grande-MS",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "12:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Itaquaquecetuba x Sobradinho",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "12:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Atlético Guaratinguetá x Rio Grande-RN",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "13:15",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Atlético-GO x Brasiliense",
+  "ch": [
+   {
+    "n": "Ulisses Costa TV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@UlissesCostaTV"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "LaLiga 2",
+  "detail": "—",
+  "match": "Leganés x Celta de Vigo II",
+  "ch": [
+   {
+    "n": "DAZN",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/esp.2|20270104|401883299|c",
+  "espn": "Leganés x RC Celta Fortuna"
+ },
+ {
+  "date": "2027-01-04",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Ceará x XV de Piracicaba",
+  "ch": [
+   {
+    "n": "Ulisses Costa TV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@UlissesCostaTV"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Remo x Água Santa",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "América-MG x Ferroviária",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Vila Nova x São José-SP",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "16:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Grêmio São-Carlense x Capitão Poço",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "16:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Terceiro Milênio x Tailândia-PA",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "16:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Juventude x Fluminense de Feira",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "16:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Centro Olímpico x Sampaio Corrêa-RJ",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
   "t": "17:00",
   "sport": "Futebol",
   "g": "M",
   "country": "Espanha",
   "league": "La Liga",
-  "detail": "Tabela oficial",
-  "match": "Real Betis x Alavés",
+  "detail": "—",
+  "match": "Real Bétis x Alavés",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
-    "y": "tv"
+    "n": "SportyNet (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   {
+    "n": "SportyNet",
+    "y": "free"
+   }
+  ],
+  "v": 2,
+  "espn": "Real Betis x Alavés",
+  "pl": "soccer/esp.1|20270104|401882756|c"
+ },
+ {
+  "date": "2027-01-04",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "LaLiga 2",
+  "detail": "—",
+  "match": "Eldense x Ceuta",
+  "ch": [
+   {
+    "n": "DAZN",
+    "y": "stream"
    }
   ],
   "v": 1,
-  "pl": "soccer/esp.1|20270104|401882756|c"
+  "pl": "soccer/esp.2|20270104|401883076|c",
+  "espn": "Eldense x Ceuta"
+ },
+ {
+  "date": "2027-01-04",
+  "t": "17:15",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Internacional x Independência-AC",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "18:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "XV de Jaú x Ji-Paraná-RO",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "18:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Osasco Sporting x Batalhão-TO",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "19:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "São Paulo x Quixadá",
+  "ch": [
+   {
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "19:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Retrô x Portuguesa",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "19:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Sfera x São Paulo-AP",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "19:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "CRB x Portuguesa Santista",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "19:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Taubaté x GAS-RR",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "21:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Fluminense x Fast Clube",
+  "ch": [
+   {
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
+  "t": "21:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Bahia x Fúria Novorizontino",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2027-01-04",
@@ -2544,16 +3612,26 @@
   "g": "M",
   "country": "Itália",
   "league": "Campeonato Italiano",
-  "detail": "Tabela oficial",
-  "match": "Genoa x Monza",
+  "detail": "—",
+  "match": "Venezia x Roma",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
-    "y": "tv"
+    "n": "SportyNet (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   {
+    "n": "SportyNet",
+    "y": "free"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
    }
   ],
-  "v": 1,
-  "pl": "soccer/ita.1|20270105|401875126|c"
+  "v": 2,
+  "espn": "Venezia x AS Roma",
+  "pl": "soccer/ita.1|20270105|401875099|c"
  },
  {
   "date": "2027-01-05",
@@ -2562,16 +3640,42 @@
   "g": "M",
   "country": "Itália",
   "league": "Campeonato Italiano",
-  "detail": "Tabela oficial",
-  "match": "Venezia x AS Roma",
+  "detail": "—",
+  "match": "Genoa x Monza",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
+    "n": "ESPN 4",
+    "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 2,
+  "espn": "Genoa x Monza",
+  "pl": "soccer/ita.1|20270105|401875126|c"
+ },
+ {
+  "date": "2027-01-05",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Cruzeiro x Treze",
+  "ch": [
+   {
+    "n": "R7",
+    "y": "tv"
+   },
+   {
+    "n": "Record Plus",
     "y": "tv"
    }
   ],
-  "v": 1,
-  "pl": "soccer/ita.1|20270105|401875099|c"
+  "v": 1
  },
  {
   "date": "2027-01-05",
@@ -2580,15 +3684,20 @@
   "g": "M",
   "country": "Inglaterra",
   "league": "Premier League",
-  "detail": "Tabela oficial",
+  "detail": "—",
   "match": "Arsenal x Brentford",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
+    "n": "ESPN",
     "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Arsenal x Brentford",
   "pl": "soccer/eng.1|20270105|401879177|c"
  },
  {
@@ -2598,15 +3707,20 @@
   "g": "M",
   "country": "Inglaterra",
   "league": "Premier League",
-  "detail": "Tabela oficial",
-  "match": "Brighton & Hove Albion x AFC Bournemouth",
+  "detail": "—",
+  "match": "Brighton x Bournemouth",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
+    "n": "ESPN 4",
     "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Brighton & Hove Albion x AFC Bournemouth",
   "pl": "soccer/eng.1|20270105|401879176|c"
  },
  {
@@ -2616,15 +3730,21 @@
   "g": "M",
   "country": "Inglaterra",
   "league": "Premier League",
-  "detail": "Tabela oficial",
+  "detail": "—",
   "match": "Everton x Aston Villa",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
-    "y": "tv"
+    "n": "ESPN Brasil (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@espnbrasil"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Everton x Aston Villa",
   "pl": "soccer/eng.1|20270105|401879174|c"
  },
  {
@@ -2634,15 +3754,16 @@
   "g": "M",
   "country": "Inglaterra",
   "league": "Premier League",
-  "detail": "Tabela oficial",
+  "detail": "—",
   "match": "Nottingham Forest x Hull City",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
-    "y": "tv"
+    "n": "Disney+",
+    "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Nottingham Forest x Hull City",
   "pl": "soccer/eng.1|20270105|401879169|c"
  },
  {
@@ -2652,16 +3773,40 @@
   "g": "M",
   "country": "Itália",
   "league": "Campeonato Italiano",
-  "detail": "Tabela oficial",
-  "match": "AC Milan x Fiorentina",
+  "detail": "—",
+  "match": "Milan x Fiorentina",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 2,
+  "espn": "AC Milan x Fiorentina",
+  "pl": "soccer/ita.1|20270105|401875034|c"
+ },
+ {
+  "date": "2027-01-05",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Espanha",
+  "league": "Copa do Rei",
+  "detail": "OF",
+  "match": "Rayo Majadahonda x Atlético de Madrid",
+  "ch": [
+   {
+    "n": "ESPN 2",
     "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
    }
   ],
   "v": 1,
-  "pl": "soccer/ita.1|20270105|401875034|c"
+  "pl": "soccer/esp.copa_del_rey|20270105|401945503|c",
+  "espn": "Rayo Majadahonda x Atlético Madrid"
  },
  {
   "date": "2027-01-05",
@@ -2670,16 +3815,58 @@
   "g": "M",
   "country": "Inglaterra",
   "league": "Premier League",
-  "detail": "Tabela oficial",
+  "detail": "—",
   "match": "Sunderland x Liverpool",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
-    "y": "tv"
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Sunderland x Liverpool",
   "pl": "soccer/eng.1|20270105|401878727|c"
+ },
+ {
+  "date": "2027-01-05",
+  "t": "17:15",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Santo André x Amadense-SE",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-05",
+  "t": "18:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Santa Cruz x FC Cascavel",
+  "ch": [
+   {
+    "n": "Ulisses Costa TV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@UlissesCostaTV"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2027-01-05",
@@ -2688,15 +3875,16 @@
   "g": "M",
   "country": "Brasil",
   "league": "Copa do Brasil",
-  "detail": "Tabela oficial",
-  "match": "CAPITÃO POÇO x ATLÉTICO PIAUIENSE",
+  "detail": "—",
+  "match": "Capitão Poço x Atlético-PI",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
+    "n": "Ge.Globo",
     "y": "tv"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "CAPITÃO POÇO x ATLÉTICO PIAUIENSE",
   "pl": "soccer/bra.copa_do_brazil|20270105|401941713|c"
  },
  {
@@ -2706,15 +3894,20 @@
   "g": "M",
   "country": "Brasil",
   "league": "Copa do Brasil",
-  "detail": "Tabela oficial",
-  "match": "Madureira x Serra",
+  "detail": "—",
+  "match": "Madureira x Serra-ES",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
+    "n": "SporTV",
     "y": "tv"
+   },
+   {
+    "n": "Premiere",
+    "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Madureira x Serra",
   "pl": "soccer/bra.copa_do_brazil|20270105|401941893|c"
  },
  {
@@ -2724,15 +3917,20 @@
   "g": "M",
   "country": "Brasil",
   "league": "Copa do Brasil",
-  "detail": "Tabela oficial",
-  "match": "Marcílio Dias x Primavera SP",
+  "detail": "—",
+  "match": "Marcílio Dias x Primavera-SP",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
+    "n": "ESPN 4",
     "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Marcílio Dias x Primavera SP",
   "pl": "soccer/bra.copa_do_brazil|20270105|401941714|c"
  },
  {
@@ -2742,16 +3940,36 @@
   "g": "M",
   "country": "Brasil",
   "league": "Copa do Brasil",
-  "detail": "Tabela oficial",
-  "match": "Uniáo TO x Sinop",
+  "detail": "—",
+  "match": "União-TO x Sport Sinop",
   "ch": [
    {
-    "n": "Transmissão a confirmar",
-    "y": "tv"
+    "n": "Cbf (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@cbf"
    }
   ],
-  "v": 1,
+  "v": 2,
+  "espn": "Uniáo TO x Sinop",
   "pl": "soccer/bra.copa_do_brazil|20270105|401941850|c"
+ },
+ {
+  "date": "2027-01-05",
+  "t": "21:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Palmeiras x Pinheiro-MA",
+  "ch": [
+   {
+    "n": "CazéTV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@CazeTV"
+   }
+  ],
+  "v": 1
  },
  {
   "date": "2027-01-05",
@@ -2828,6 +4046,29 @@
  {
   "date": "2027-01-05",
   "t": "21:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copa do Brasil",
+  "detail": "—",
+  "match": "Capivariano x Bataguassu",
+  "ch": [
+   {
+    "n": "ESPN",
+    "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
+   }
+  ],
+  "v": 2,
+  "espn": "Capivariano x BATAGUASSU",
+  "pl": "soccer/bra.copa_do_brazil|20270105|401941895|c"
+ },
+ {
+  "date": "2027-01-05",
+  "t": "21:30",
   "sport": "Basquete",
   "g": "M",
   "country": "EUA/Canadá",
@@ -2842,24 +4083,6 @@
   ],
   "v": 1,
   "pl": "basketball/nba|20270105|401910269|v"
- },
- {
-  "date": "2027-01-05",
-  "t": "21:30",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Brasil",
-  "league": "Copa do Brasil",
-  "detail": "Tabela oficial",
-  "match": "Capivariano x BATAGUASSU",
-  "ch": [
-   {
-    "n": "Transmissão a confirmar",
-    "y": "tv"
-   }
-  ],
-  "v": 1,
-  "pl": "soccer/bra.copa_do_brazil|20270105|401941895|c"
  },
  {
   "date": "2027-01-05",
@@ -2896,5 +4119,463 @@
   ],
   "v": 1,
   "pl": "basketball/nba|20270105|401910271|v"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "00:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Phoenix Suns x Denver Nuggets",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270105|401910272|v"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "00:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Detroit Pistons x Sacramento Kings",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270105|401910273|v"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "08:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Itália",
+  "league": "Campeonato Italiano",
+  "detail": "Tabela oficial",
+  "match": "Juventus x Torino",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ita.1|20270106|401875070|c"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "11:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Itália",
+  "league": "Campeonato Italiano",
+  "detail": "Tabela oficial",
+  "match": "Frosinone x Bologna",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ita.1|20270106|401875087|c"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "11:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Itália",
+  "league": "Campeonato Italiano",
+  "detail": "Tabela oficial",
+  "match": "Lecce x Parma",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ita.1|20270106|401875033|c"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "14:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Itália",
+  "league": "Campeonato Italiano",
+  "detail": "Tabela oficial",
+  "match": "Atalanta x Como",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ita.1|20270106|401874843|c"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "16:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Inglaterra",
+  "league": "Premier League",
+  "detail": "Tabela oficial",
+  "match": "Crystal Palace x Chelsea",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/eng.1|20270106|401879175|c"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "16:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Inglaterra",
+  "league": "Premier League",
+  "detail": "Tabela oficial",
+  "match": "Fulham x Tottenham Hotspur",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/eng.1|20270106|401879173|c"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "16:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Inglaterra",
+  "league": "Premier League",
+  "detail": "Tabela oficial",
+  "match": "Ipswich Town x Coventry City",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/eng.1|20270106|401879172|c"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "16:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Itália",
+  "league": "Campeonato Italiano",
+  "detail": "Tabela oficial",
+  "match": "Lazio x Internazionale",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ita.1|20270106|401874778|c"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "17:15",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Inglaterra",
+  "league": "Premier League",
+  "detail": "Tabela oficial",
+  "match": "Leeds United x Manchester City",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/eng.1|20270106|401879171|c"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "19:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copa do Brasil",
+  "detail": "Tabela oficial",
+  "match": "AGRO ESPORTE CLUB x Bare",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/bra.copa_do_brazil|20270106|401941896|c"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "19:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copa do Brasil",
+  "detail": "Tabela oficial",
+  "match": "Castanhal U20 x SÃO JOSÉ AP",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/bra.copa_do_brazil|20270106|401941899|c"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "19:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copa do Brasil",
+  "detail": "Tabela oficial",
+  "match": "CSE x Potiguar de Mossoro",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/bra.copa_do_brazil|20270106|401941897|c"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "19:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copa do Brasil",
+  "detail": "Tabela oficial",
+  "match": "Icasa x DECISÃO GOIANA FUTEBOL CLUBE",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/bra.copa_do_brazil|20270106|401941900|c"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "19:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copa do Brasil",
+  "detail": "Tabela oficial",
+  "match": "Jequié x North EC",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/bra.copa_do_brazil|20270106|401941851|c"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "19:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copa do Brasil",
+  "detail": "Tabela oficial",
+  "match": "Naviraiense x SÃO JOSEENSE",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/bra.copa_do_brazil|20270106|401941892|c"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "19:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copa do Brasil",
+  "detail": "Tabela oficial",
+  "match": "Paraná x Novo Hamburgo",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/bra.copa_do_brazil|20270106|401941849|c"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "19:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copa do Brasil",
+  "detail": "Tabela oficial",
+  "match": "Rondoniense x Rio Branco FC",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/bra.copa_do_brazil|20270106|401941901|c"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "19:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copa do Brasil",
+  "detail": "Tabela oficial",
+  "match": "Vitória-ES x Porta BA",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/bra.copa_do_brazil|20270106|401941904|c"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "21:30",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Utah Jazz x Brooklyn Nets",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270106|401910274|v"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "21:30",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Oklahoma City Thunder x Philadelphia 76ers",
+  "ch": [
+   {
+    "n": "ESPN",
+    "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
+   },
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270106|401910275|v"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "21:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copa do Brasil",
+  "detail": "Tabela oficial",
+  "match": "Bangu x UNIÃO SÃO JOÃO",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/bra.copa_do_brazil|20270106|401941891|c"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "22:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Portland Trail Blazers x New Orleans Pelicans",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270106|401910276|v"
+ },
+ {
+  "date": "2027-01-06",
+  "t": "22:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Indiana Pacers x San Antonio Spurs",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270106|401910277|v"
  }
 ]

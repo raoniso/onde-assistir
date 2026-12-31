@@ -2,15 +2,15 @@
  "fontes": {
   "espn_tabelas_por_liga": {
    "Champions League": 0,
-   "Copa do Brasil": 5,
+   "Copa do Brasil": 15,
    "Brasileirão Série A": 0,
    "Brasileirão Série B": 0,
    "Copa Libertadores": 0,
    "Copa Sul-Americana": 0,
-   "Premier League": 22,
+   "Premier League": 19,
    "La Liga": 10,
    "Bundesliga": 0,
-   "Campeonato Italiano": 13,
+   "Campeonato Italiano": 18,
    "Campeonato Francês": 9,
    "Amistoso": 0,
    "UEFA Nations League": 0,
@@ -22,16 +22,16 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 30/12 21:31 BRT — janela 2026-12-30 a 2027-01-05",
-   "  ✓ mantosdofutebol: 18 evento(s)",
-   "  ✓ goal (2º guia): 45 evento(s)",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 59 evento(s)",
-   "  ✓ ESPN NBA: 55 evento(s)",
+   "Coleta 31/12 05:03 BRT — janela 2026-12-31 a 2027-01-06",
+   "  ✓ mantosdofutebol: 145 evento(s)",
+   "  ✓ goal (2º guia): 35 evento(s)",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 71 evento(s)",
+   "  ✓ ESPN NBA: 53 evento(s)",
    "  ✓ ESPN NFL: 16 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 144 jogo(s) com endereço na ESPN, 4 sem",
+   "  ✓ placar: 164 jogo(s) com endereço na ESPN, 69 sem",
    "  ! data: 4 jogo(s) com a data divergente — Neom x Al Ahli: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12; Al Nassr x Al Hilal: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12; Burnley x Sheffield United: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12",
-   "TOTAL: 148 eventos → eventos.json",
+   "TOTAL: 233 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -41,9 +41,9 @@
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
     "dias": [
      {
-      "cabecalho": "Quarta – 30/12",
-      "data": "2026-12-30",
-      "jogos": 10
+      "cabecalho": "Quinta – 31/12",
+      "data": "2026-12-31",
+      "jogos": 2
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -59,14 +59,29 @@
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
      {
-      "cabecalho": "Quinta – 31/12",
-      "data": "2026-12-31",
-      "jogos": 2
-     },
-     {
       "cabecalho": "Sexta – 01/01",
       "data": "2027-01-01",
       "jogos": 6
+     },
+     {
+      "cabecalho": "Sábado – 02/01",
+      "data": "2027-01-02",
+      "jogos": 38
+     },
+     {
+      "cabecalho": "Domingo – 03/01",
+      "data": "2027-01-03",
+      "jogos": 52
+     },
+     {
+      "cabecalho": "Segunda – 04/01",
+      "data": "2027-01-04",
+      "jogos": 29
+     },
+     {
+      "cabecalho": "Terça – 05/01",
+      "data": "2027-01-05",
+      "jogos": 18
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -81,14 +96,9 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 443080,
-   "tabelas": 5,
+   "bytes": 400395,
+   "tabelas": 4,
    "dias": [
-    {
-     "titulo": "Jogos de quarta, 30 de dezembro de 2026",
-     "data": "2026-12-30",
-     "jogos": 10
-    },
     {
      "titulo": "Jogos de quinta, 31 de dezembro de 2026",
      "data": "2026-12-31",
@@ -107,44 +117,33 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 12,
+   "nos_dois": 31,
    "so_no_segundo": [
     "12-31 11:00 Neom x Al Ahli [Campeonato Saudita]",
     "12-31 13:30 Al Nassr x Al Hilal [Campeonato Saudita]",
     "12-31 14:30 Burnley x Sheffield United [Campeonato Inglês (segunda divisão)]",
-    "12-31 17:00 Leeds x Everton [Campeonato Inglês]",
-    "01-02 08:30 Cagliari x Genoa [Campeonato Italiano]",
-    "01-02 09:30 Brighton x Manchester United [Campeonato Inglês]",
-    "01-02 09:30 Dundee x Dundee United [Campeonato Escocês]",
-    "01-02 10:00 Rayo Vallecano x Atlético de Madrid [Campeonato Espanhol]",
-    "01-02 11:00 Torino x Venezia [Campeonato Italiano]",
-    "01-02 11:00 Fiorentina x Lazio [Campeonato Italiano]",
-    "01-02 11:55 Al Diriyah x Al Shabab [Campeonato Saudita]",
-    "01-02 12:00 Arsenal x Ipswich Town [Campeonato Inglês]",
-    "01-02 12:00 Liverpool x Coventry City [Campeonato Inglês]",
-    "01-02 12:00 Brentford x Crystal Palace [Campeonato Inglês]",
-    "01-02 12:00 Nottingham Forest x Fulham [Campeonato Inglês]"
+    "12-31 17:00 Leeds x Everton [Campeonato Inglês]"
    ],
    "horario_diferente": []
   },
   "horario_divergente": [],
   "nba_broadcasts": [
-   "Brooklyn Nets x Portland Trail Blazers :: NBA LEAGUE PASS | DAZN (YES) | KUNP 16 | BLAZERVISION | KUNP 16 | DAZN (YES) | BLAZERVISION",
-   "Philadelphia 76ers x Sacramento Kings :: NBA LEAGUE PASS",
-   "Houston Rockets x Los Angeles Lakers :: NBC | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET + | NBC | SPECTRUM SPORTS NET | SPECTRUM SPORTS NET +",
-   "New Orleans Pelicans x Detroit Pistons :: NBA LEAGUE PASS | GCSEN | PELICANS.COM | GCSEN | PELICANS.COM"
+   "Houston Rockets x Golden State Warriors :: NBA TV | NBA TV",
+   "San Antonio Spurs x Charlotte Hornets :: NBA TV | DAZN SAS | NBA TV | DAZN SAS",
+   "Milwaukee Bucks x Atlanta Hawks :: NBA LEAGUE PASS | MYMI | BUCKS APP | MYMI | BUCKS APP",
+   "LA Clippers x Cleveland Cavaliers :: NBA LEAGUE PASS | CLIPPERVISION | DAZN CLE | DAZN CLE | CLIPPERVISION"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-29": 48,
     "2026-12-30": 35,
     "2026-12-31": 10,
     "2027-01-01": 38,
     "2027-01-02": 68,
     "2027-01-03": 37,
     "2027-01-04": 10,
-    "2027-01-05": 26
+    "2027-01-05": 26,
+    "2027-01-06": 35
    },
    "data_divergente": [
     "Neom x Al Ahli: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12",
@@ -152,14 +151,70 @@
     "Burnley x Sheffield United: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12",
     "Leeds x Everton: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12"
    ],
-   "com": 144,
-   "sem": 4,
+   "com": 164,
+   "sem": 69,
    "da_memoria": 0,
    "sem_placar": [
-    "02/01 12:45 América-SP Sub-20 x Athletic Club-MG Sub-20 [Copinha]",
-    "02/01 15:00 Grêmio Sub-20 x Araucária Sub-20 [Copinha]",
-    "02/01 19:00 Atlético-MG Sub-20 x Ponte Preta Sub-20 [Copinha]",
-    "02/01 21:15 Francana Sub-20 x União-TO Sub-20 [Copinha]"
+    "02/01 11:00 São Joseense x FC Cascavel [Campeonato Paranaense]",
+    "02/01 12:45 América-SP x Athletic [Copinha]",
+    "02/01 15:00 Grêmio x Araucária [Copinha]",
+    "02/01 16:00 Paraná Clube x Paranavaí [Campeonato Paranaense]",
+    "02/01 16:30 Sport Recife x Decisão [Campeonato Pernambucano]",
+    "02/01 17:00 Anapolina x Agro [Campeonato Goiano]",
+    "02/01 17:00 Icasa x Maranguape [Campeonato Cearense]",
+    "02/01 19:00 Atlético-MG x Ponte Preta [Copinha]",
+    "02/01 21:15 Francana x União-TO [Copinha]",
+    "03/01 08:45 Real Soccer x Tirol [Copinha]",
+    "03/01 08:45 União Mogi x Barra [Copinha]",
+    "03/01 11:00 Corinthians x Cerrado [Copinha]",
+    "03/01 11:00 Vasco da Gama x Camaçariense [Copinha]",
+    "03/01 12:45 José Bonifácio x Olímpico [Copinha]",
+    "03/01 12:45 Meia Noite x CSE [Copinha]",
+    "03/01 12:45 Paulinense x São José-RS [Copinha]",
+    "03/01 12:45 Juventus da Mooca x Canaã [Copinha]",
+    "03/01 15:00 América-RJ x Guarani [Copinha]",
+    "03/01 15:00 Chapecoense x Bangu [Copinha]",
+    "03/01 15:00 Referência x Monte Roraima [Copinha]",
+    "03/01 15:00 Cuiabá x Coimbra [Copinha]",
+    "03/01 15:00 Comercial Tietê x Macapá [Copinha]",
+    "03/01 15:00 Avaí x Noroeste [Copinha]",
+    "03/01 15:00 Criciúma x EC São Bernardo [Copinha]",
+    "03/01 16:00 Votuporanguense x Paulistano-MT [Copinha]",
+    "03/01 16:00 Vitória x CSA [Copinha]",
+    "03/01 16:45 Coritiba x Botafogo-SP [Copinha]",
+    "03/01 17:15 Grêmio Prudente x Rio Branco-ES [Copinha]",
+    "03/01 17:15 América de Natal x Sertãozinho [Copinha]",
+    "03/01 17:15 Náutico x Ituano [Copinha]",
+    "03/01 17:45 Olímpia x Juventude Samas [Copinha]",
+    "03/01 18:15 Fortaleza x Mirassol [Copinha]",
+    "03/01 18:15 VOCEM x Fluminense-PI [Copinha]",
+    "03/01 18:45 Comercial-RP x Quinho FC [Copinha]",
+    "03/01 19:00 Santos x Itabaiana [Copinha]",
+    "03/01 19:00 I9 FC x União ABC-MS [Copinha]",
+    "03/01 20:00 Goiás x Red Bull Bragantino [Copinha]",
+    "03/01 21:00 Botafogo x Capivariano [Copinha]",
+    "03/01 21:15 União São João x Porto Vitória [Copinha]",
+    "04/01 08:45 Nacional-SP x Patriotas-PR [Copinha]",
+    "04/01 10:00 Ibrachina x Paysandu [Copinha]",
+    "04/01 11:00 Sport Recife x São Bernardo FC [Copinha]",
+    "04/01 12:45 Cosmopolitano x Madureira [Copinha]",
+    "04/01 12:45 Flamengo de Guarulhos x Campo Grande-MS [Copinha]",
+    "04/01 12:45 Itaquaquecetuba x Sobradinho [Copinha]",
+    "04/01 12:45 Atlético Guaratinguetá x Rio Grande-RN [Copinha]",
+    "04/01 13:15 Atlético-GO x Brasiliense [Copinha]",
+    "04/01 15:00 Ceará x XV de Piracicaba [Copinha]",
+    "04/01 15:00 Remo x Água Santa [Copinha]",
+    "04/01 15:00 América-MG x Ferroviária [Copinha]",
+    "04/01 15:00 Vila Nova x São José-SP [Copinha]",
+    "04/01 16:45 Grêmio São-Carlense x Capitão Poço [Copinha]",
+    "04/01 16:45 Terceiro Milênio x Tailândia-PA [Copinha]",
+    "04/01 16:45 Juventude x Fluminense de Feira [Copinha]",
+    "04/01 16:45 Centro Olímpico x Sampaio Corrêa-RJ [Copinha]",
+    "04/01 17:15 Internacional x Independência-AC [Copinha]",
+    "04/01 18:45 XV de Jaú x Ji-Paraná-RO [Copinha]",
+    "04/01 18:45 Osasco Sporting x Batalhão-TO [Copinha]",
+    "04/01 19:00 São Paulo x Quixadá [Copinha]",
+    "04/01 19:00 Retrô x Portuguesa [Copinha]"
    ]
   }
  },
