@@ -235,11 +235,6 @@
   "match": "Ipswich Town x Chelsea",
   "ch": [
    {
-    "n": "CazéTV (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@CazeTV"
-   },
-   {
     "n": "Disney+",
     "y": "stream"
    }
@@ -646,11 +641,11 @@
     "u": "https://www.youtube.com/@canalgoatbr"
    },
    {
-    "n": "Canal GOAT",
+    "n": "XSports",
     "y": "free"
    },
    {
-    "n": "XSports",
+    "n": "Canal GOAT",
     "y": "free"
    }
   ],
@@ -693,16 +688,16 @@
     "u": "https://www.youtube.com/@canalgoatbr"
    },
    {
+    "n": "XSports",
+    "y": "free"
+   },
+   {
     "n": "Canal GOAT",
     "y": "free"
    },
    {
     "n": "Bandsports",
     "y": "tv"
-   },
-   {
-    "n": "XSports",
-    "y": "free"
    }
   ],
   "v": 1,
