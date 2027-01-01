@@ -22,10 +22,9 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 01/01 00:51 BRT — janela 2027-01-01 a 2027-01-07",
-   "  ✓ mantosdofutebol: 139 evento(s)",
+   "Coleta 01/01 09:58 BRT — janela 2027-01-01 a 2027-01-07",
+   "  ✓ mantosdofutebol: 143 evento(s)",
    "  ✓ goal (2º guia): 55 evento(s)",
-   "  ↺ mantosdofutebol: a página não listou 2027-01-01 (lido em 31/12 19:43) — vale a última leitura",
    "  ✓ ESPN tabelas (futebol, 7 dias): 79 evento(s)",
    "  ✓ ESPN NBA: 53 evento(s)",
    "  ✓ ESPN NFL: 15 evento(s)",
@@ -41,9 +40,9 @@
     "url": "https://mantosdofutebol.com.br/guia-de-jogos-tv-hoje-ao-vivo/",
     "dias": [
      {
-      "cabecalho": "Quinta – 31/12",
-      "data": "2026-12-31",
-      "jogos": 2
+      "cabecalho": "Sexta – 01/01",
+      "data": "2027-01-01",
+      "jogos": 6
      }
     ],
     "jogos_sem_cabecalho": 0,
@@ -91,7 +90,7 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 477226,
+   "bytes": 477223,
    "tabelas": 4,
    "dias": [
     {
@@ -108,9 +107,7 @@
    "linhas_nao_lidas": []
   },
   "memoria": {
-   "mantos": [
-    "2027-01-01 (lido em 31/12 19:43)"
-   ],
+   "mantos": [],
    "goal": []
   },
   "guias": {
