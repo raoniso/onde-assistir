@@ -22,15 +22,16 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 01/01 09:58 BRT — janela 2027-01-01 a 2027-01-07",
+   "Coleta 01/01 17:55 BRT — janela 2027-01-01 a 2027-01-07",
    "  ✓ mantosdofutebol: 143 evento(s)",
-   "  ✓ goal (2º guia): 55 evento(s)",
+   "  ✓ goal (2º guia): 84 evento(s)",
    "  ✓ ESPN tabelas (futebol, 7 dias): 79 evento(s)",
+   "  ! horário: as fontes discordam em 2 jogo(s) — 04/01 Atlético-GO x Brasiliense: guia 13:15, 2º guia 08:45 → vale 13:15; 05/01 Venezia x Roma: guia 14:30, 2º guia 15:00, tabela 14:30 → vale 14:30",
    "  ✓ ESPN NBA: 53 evento(s)",
    "  ✓ ESPN NFL: 15 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 169 jogo(s) com endereço na ESPN, 69 sem",
-   "TOTAL: 238 eventos → eventos.json",
+   "  ✓ placar: 169 jogo(s) com endereço na ESPN, 75 sem",
+   "TOTAL: 244 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -90,8 +91,8 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 477223,
-   "tabelas": 4,
+   "bytes": 559194,
+   "tabelas": 5,
    "dias": [
     {
      "titulo": "Jogos de sábado, 2 de janeiro de 2027",
@@ -102,6 +103,16 @@
      "titulo": "Jogos de domingo, 3 de janeiro de 2027",
      "data": "2027-01-03",
      "jogos": 26
+    },
+    {
+     "titulo": "Jogos de segunda, 4 de janeiro de 2027",
+     "data": "2027-01-04",
+     "jogos": 13
+    },
+    {
+     "titulo": "Jogos de terça, 5 de janeiro de 2027",
+     "data": "2027-01-05",
+     "jogos": 16
     }
    ],
    "linhas_nao_lidas": []
@@ -111,11 +122,23 @@
    "goal": []
   },
   "guias": {
-   "nos_dois": 55,
-   "so_no_segundo": [],
-   "horario_diferente": []
+   "nos_dois": 78,
+   "so_no_segundo": [
+    "01-04 15:00 Sport Sub-20 x São BErnardo Sub-20 [Copinha]",
+    "01-04 20:00 Coritiba x Cianorte [Campeonato Paranaense]",
+    "01-05 15:00 Athletic Club-MG Sub-20 x Grêmio Sub-20 [Copinha]",
+    "01-05 18:45 União-TO Sub-20 x Atlético-MG Sub-20 [Copinha]",
+    "01-05 20:00 Athletico-PR x Azuriz [Campeonato Paranaense]",
+    "01-05 21:00 Horizonte x Ceará [Campeonato Cearense]"
+   ],
+   "horario_diferente": [
+    "2027-01-04 Atlético-GO x Brasiliense: principal 13:15 x segundo 08:45"
+   ]
   },
-  "horario_divergente": [],
+  "horario_divergente": [
+   "04/01 Atlético-GO x Brasiliense: guia 13:15, 2º guia 08:45 → vale 13:15",
+   "05/01 Venezia x Roma: guia 14:30, 2º guia 15:00, tabela 14:30 → vale 14:30"
+  ],
   "nba_broadcasts": [
    "San Antonio Spurs x Washington Wizards :: NBA TV | DAZN SAS | MNMT | NBA TV | DAZN SAS | MNMT",
    "Orlando Magic x Detroit Pistons :: (vazio)",
@@ -136,7 +159,7 @@
    },
    "data_divergente": [],
    "com": 169,
-   "sem": 69,
+   "sem": 75,
    "da_memoria": 0,
    "sem_placar": [
     "02/01 11:00 São Joseense x FC Cascavel [Campeonato Paranaense]",
@@ -190,15 +213,15 @@
     "04/01 15:00 Remo x Água Santa [Copinha]",
     "04/01 15:00 América-MG x Ferroviária [Copinha]",
     "04/01 15:00 Vila Nova x São José-SP [Copinha]",
+    "04/01 15:00 Sport Sub-20 x São BErnardo Sub-20 [Copinha]",
+    "04/01 16:45 Juventude x Fluminense de Feira [Copinha]",
     "04/01 16:45 Grêmio São-Carlense x Capitão Poço [Copinha]",
     "04/01 16:45 Terceiro Milênio x Tailândia-PA [Copinha]",
-    "04/01 16:45 Juventude x Fluminense de Feira [Copinha]",
     "04/01 16:45 Centro Olímpico x Sampaio Corrêa-RJ [Copinha]",
     "04/01 17:15 Internacional x Independência-AC [Copinha]",
     "04/01 18:45 XV de Jaú x Ji-Paraná-RO [Copinha]",
     "04/01 18:45 Osasco Sporting x Batalhão-TO [Copinha]",
-    "04/01 19:00 São Paulo x Quixadá [Copinha]",
-    "04/01 19:00 Retrô x Portuguesa [Copinha]"
+    "04/01 19:00 São Paulo x Quixadá [Copinha]"
    ]
   }
  },

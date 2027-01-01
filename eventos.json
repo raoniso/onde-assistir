@@ -2824,6 +2824,78 @@
   "t": "15:00",
   "sport": "Futebol",
   "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Ceará x XV de Piracicaba",
+  "ch": [
+   {
+    "n": "Ulisses Costa TV (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@UlissesCostaTV"
+   }
+  ],
+  "v": 2
+ },
+ {
+  "date": "2027-01-04",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Remo x Água Santa",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 2
+ },
+ {
+  "date": "2027-01-04",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "América-MG x Ferroviária",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 2
+ },
+ {
+  "date": "2027-01-04",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Vila Nova x São José-SP",
+  "ch": [
+   {
+    "n": "Paulistao (YouTube)",
+    "y": "free",
+    "u": "https://www.youtube.com/@paulistao"
+   }
+  ],
+  "v": 2
+ },
+ {
+  "date": "2027-01-04",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
   "country": "Espanha",
   "league": "LaLiga 2",
   "detail": "—",
@@ -2846,25 +2918,28 @@
   "country": "Brasil",
   "league": "Copinha",
   "detail": "—",
-  "match": "Ceará x XV de Piracicaba",
+  "match": "Sport Sub-20 x São BErnardo Sub-20",
   "ch": [
    {
-    "n": "Ulisses Costa TV (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@UlissesCostaTV"
+    "n": "Paulistão",
+    "y": "tv"
+   },
+   {
+    "n": "Ulisses Tv (YouTube)",
+    "y": "free"
    }
   ],
   "v": 1
  },
  {
   "date": "2027-01-04",
-  "t": "15:00",
+  "t": "16:45",
   "sport": "Futebol",
   "g": "M",
   "country": "Brasil",
   "league": "Copinha",
   "detail": "—",
-  "match": "Remo x Água Santa",
+  "match": "Juventude x Fluminense de Feira",
   "ch": [
    {
     "n": "Paulistao (YouTube)",
@@ -2872,43 +2947,7 @@
     "u": "https://www.youtube.com/@paulistao"
    }
   ],
-  "v": 1
- },
- {
-  "date": "2027-01-04",
-  "t": "15:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Brasil",
-  "league": "Copinha",
-  "detail": "—",
-  "match": "América-MG x Ferroviária",
-  "ch": [
-   {
-    "n": "Paulistao (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@paulistao"
-   }
-  ],
-  "v": 1
- },
- {
-  "date": "2027-01-04",
-  "t": "15:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Brasil",
-  "league": "Copinha",
-  "detail": "—",
-  "match": "Vila Nova x São José-SP",
-  "ch": [
-   {
-    "n": "Paulistao (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@paulistao"
-   }
-  ],
-  "v": 1
+  "v": 2
  },
  {
   "date": "2027-01-04",
@@ -2937,24 +2976,6 @@
   "league": "Copinha",
   "detail": "—",
   "match": "Terceiro Milênio x Tailândia-PA",
-  "ch": [
-   {
-    "n": "Paulistao (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@paulistao"
-   }
-  ],
-  "v": 1
- },
- {
-  "date": "2027-01-04",
-  "t": "16:45",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Brasil",
-  "league": "Copinha",
-  "detail": "—",
-  "match": "Juventude x Fluminense de Feira",
   "ch": [
    {
     "n": "Paulistao (YouTube)",
@@ -3041,7 +3062,7 @@
     "u": "https://www.youtube.com/@paulistao"
    }
   ],
-  "v": 1
+  "v": 2
  },
  {
   "date": "2027-01-04",
@@ -3095,7 +3116,7 @@
     "u": "https://www.youtube.com/@CazeTV"
    }
   ],
-  "v": 1
+  "v": 2
  },
  {
   "date": "2027-01-04",
@@ -3171,6 +3192,27 @@
  },
  {
   "date": "2027-01-04",
+  "t": "20:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Campeonato Paranaense",
+  "detail": "—",
+  "match": "Coritiba x Cianorte",
+  "ch": [
+   {
+    "n": "Fpf Tv",
+    "y": "tv"
+   },
+   {
+    "n": "Coxa Tv (YouTube)",
+    "y": "free"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-04",
   "t": "21:00",
   "sport": "Futebol",
   "g": "M",
@@ -3185,7 +3227,7 @@
     "u": "https://www.youtube.com/@CazeTV"
    }
   ],
-  "v": 1
+  "v": 2
  },
  {
   "date": "2027-01-04",
@@ -3203,7 +3245,7 @@
     "u": "https://www.youtube.com/@paulistao"
    }
   ],
-  "v": 1
+  "v": 2
  },
  {
   "date": "2027-01-04",
@@ -3409,6 +3451,23 @@
     "y": "tv"
    }
   ],
+  "v": 2
+ },
+ {
+  "date": "2027-01-05",
+  "t": "15:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "Athletic Club-MG Sub-20 x Grêmio Sub-20",
+  "ch": [
+   {
+    "n": "Paulistão (YouTube)",
+    "y": "free"
+   }
+  ],
   "v": 1
  },
  {
@@ -3538,7 +3597,7 @@
     "y": "stream"
    }
   ],
-  "v": 1,
+  "v": 2,
   "pl": "soccer/esp.copa_del_rey|20270105|401945503|c",
   "espn": "Rayo Majadahonda x Atlético Madrid"
  },
@@ -3598,6 +3657,23 @@
     "n": "Ulisses Costa TV (YouTube)",
     "y": "free",
     "u": "https://www.youtube.com/@UlissesCostaTV"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-05",
+  "t": "18:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copinha",
+  "detail": "—",
+  "match": "União-TO Sub-20 x Atlético-MG Sub-20",
+  "ch": [
+   {
+    "n": "Paulistão (YouTube)",
+    "y": "free"
    }
   ],
   "v": 1
@@ -3689,6 +3765,23 @@
  },
  {
   "date": "2027-01-05",
+  "t": "20:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Campeonato Paranaense",
+  "detail": "—",
+  "match": "Athletico-PR x Azuriz",
+  "ch": [
+   {
+    "n": "Fpf Tv (YouTube)",
+    "y": "free"
+   }
+  ],
+  "v": 1
+ },
+ {
+  "date": "2027-01-05",
   "t": "21:00",
   "sport": "Futebol",
   "g": "M",
@@ -3701,6 +3794,23 @@
     "n": "CazéTV (YouTube)",
     "y": "free",
     "u": "https://www.youtube.com/@CazeTV"
+   }
+  ],
+  "v": 2
+ },
+ {
+  "date": "2027-01-05",
+  "t": "21:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Campeonato Cearense",
+  "detail": "—",
+  "match": "Horizonte x Ceará",
+  "ch": [
+   {
+    "n": "Tv Ceará",
+    "y": "tv"
    }
   ],
   "v": 1
