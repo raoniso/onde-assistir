@@ -1,259 +1,5 @@
 [
  {
-  "date": "2026-12-31",
-  "t": "00:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Houston Rockets x Golden State Warriors",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261230|401910225|v"
- },
- {
-  "date": "2026-12-31",
-  "t": "10:10",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Mundial",
-  "league": "Liga Saudita",
-  "detail": "—",
-  "match": "Al-Ettifaq x Al-Fayha",
-  "ch": [
-   {
-    "n": "Canal GOAT (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@canalgoatbr"
-   }
-  ],
-  "v": 2,
-  "pl": "soccer/ksa.1|20261231|401900844|c",
-  "espn": "Al Ettifaq x Al Fayha"
- },
- {
-  "date": "2026-12-31",
-  "t": "14:00",
-  "sport": "Futebol",
-  "g": "M",
-  "country": "Mundial",
-  "league": "Liga Saudita",
-  "detail": "—",
-  "match": "Al-Ittihad x Al-Taawoun",
-  "ch": [
-   {
-    "n": "Canal GOAT (YouTube)",
-    "y": "free",
-    "u": "https://www.youtube.com/@canalgoatbr"
-   },
-   {
-    "n": "SporTV",
-    "y": "tv"
-   }
-  ],
-  "v": 2,
-  "pl": "soccer/ksa.1|20261231|401900843|c",
-  "espn": "Al Ittihad x Al Taawoun"
- },
- {
-  "date": "2026-12-31",
-  "t": "15:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "San Antonio Spurs x Charlotte Hornets",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261231|401910226|v"
- },
- {
-  "date": "2026-12-31",
-  "t": "17:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Milwaukee Bucks x Atlanta Hawks",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261231|401910227|v"
- },
- {
-  "date": "2026-12-31",
-  "t": "17:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "LA Clippers x Cleveland Cavaliers",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261231|401910228|v"
- },
- {
-  "date": "2026-12-31",
-  "t": "17:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Orlando Magic x Indiana Pacers",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261231|401910229|v"
- },
- {
-  "date": "2026-12-31",
-  "t": "18:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Denver Nuggets x Minnesota Timberwolves",
-  "ch": [
-   {
-    "n": "Prime Video",
-    "y": "stream"
-   },
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261231|401910230|v"
- },
- {
-  "date": "2026-12-31",
-  "t": "20:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Brooklyn Nets x Sacramento Kings",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261231|401910231|v"
- },
- {
-  "date": "2026-12-31",
-  "t": "22:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Los Angeles Lakers x New Orleans Pelicans",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261231|401910232|v"
- },
- {
-  "date": "2026-12-31",
-  "t": "22:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "Miami Heat x Oklahoma City Thunder",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261231|401910233|v"
- },
- {
-  "date": "2026-12-31",
-  "t": "22:15",
-  "sport": "Futebol Americano",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NFL",
-  "detail": "—",
-  "match": "Baltimore Ravens x Cincinnati Bengals",
-  "ch": [
-   {
-    "n": "SporTV",
-    "y": "tv"
-   },
-   {
-    "n": "Globoplay",
-    "y": "stream"
-   },
-   {
-    "n": "NFL Game Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "football/nfl|20261231|401873156|v"
- },
- {
-  "date": "2026-12-31",
-  "t": "23:00",
-  "sport": "Basquete",
-  "g": "M",
-  "country": "EUA/Canadá",
-  "league": "NBA",
-  "detail": "—",
-  "match": "New York Knicks x Phoenix Suns",
-  "ch": [
-   {
-    "n": "NBA League Pass",
-    "y": "stream"
-   }
-  ],
-  "v": 1,
-  "pl": "basketball/nba|20261231|401910234|v"
- },
- {
   "date": "2027-01-01",
   "t": "09:30",
   "sport": "Futebol",
@@ -289,10 +35,6 @@
    },
    {
     "n": "XSports",
-    "y": "free"
-   },
-   {
-    "n": "Canal GOAT",
     "y": "free"
    }
   ],
@@ -337,14 +79,6 @@
    {
     "n": "XSports",
     "y": "free"
-   },
-   {
-    "n": "Canal GOAT",
-    "y": "free"
-   },
-   {
-    "n": "Bandsports",
-    "y": "tv"
    }
   ],
   "v": 1,
@@ -4577,5 +4311,341 @@
   ],
   "v": 1,
   "pl": "basketball/nba|20270106|401910277|v"
+ },
+ {
+  "date": "2027-01-07",
+  "t": "00:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "New York Knicks x Golden State Warriors",
+  "ch": [
+   {
+    "n": "ESPN",
+    "y": "tv"
+   },
+   {
+    "n": "Disney+",
+    "y": "stream"
+   },
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270106|401910278|v"
+ },
+ {
+  "date": "2027-01-07",
+  "t": "14:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Itália",
+  "league": "Campeonato Italiano",
+  "detail": "Tabela oficial",
+  "match": "Sassuolo x Udinese",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ita.1|20270107|401874999|c"
+ },
+ {
+  "date": "2027-01-07",
+  "t": "16:45",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Itália",
+  "league": "Campeonato Italiano",
+  "detail": "Tabela oficial",
+  "match": "Napoli x Cagliari",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/ita.1|20270107|401874787|c"
+ },
+ {
+  "date": "2027-01-07",
+  "t": "17:00",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Inglaterra",
+  "league": "Premier League",
+  "detail": "Tabela oficial",
+  "match": "Manchester United x Newcastle United",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/eng.1|20270107|401879170|c"
+ },
+ {
+  "date": "2027-01-07",
+  "t": "19:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copa do Brasil",
+  "detail": "Tabela oficial",
+  "match": "CAMETÁ x Oratorio",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/bra.copa_do_brazil|20270107|401941898|c"
+ },
+ {
+  "date": "2027-01-07",
+  "t": "19:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copa do Brasil",
+  "detail": "Tabela oficial",
+  "match": "Sobradinho x Anapolina",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/bra.copa_do_brazil|20270107|401941894|c"
+ },
+ {
+  "date": "2027-01-07",
+  "t": "19:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copa do Brasil",
+  "detail": "Tabela oficial",
+  "match": "URT x Boavista",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/bra.copa_do_brazil|20270107|401941890|c"
+ },
+ {
+  "date": "2027-01-07",
+  "t": "21:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Indiana Pacers x Atlanta Hawks",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270107|401910279|v"
+ },
+ {
+  "date": "2027-01-07",
+  "t": "21:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Denver Nuggets x Charlotte Hornets",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270107|401910280|v"
+ },
+ {
+  "date": "2027-01-07",
+  "t": "21:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Cleveland Cavaliers x Orlando Magic",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270107|401910281|v"
+ },
+ {
+  "date": "2027-01-07",
+  "t": "21:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Oklahoma City Thunder x Washington Wizards",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270107|401910282|v"
+ },
+ {
+  "date": "2027-01-07",
+  "t": "21:30",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Miami Heat x Brooklyn Nets",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270107|401910283|v"
+ },
+ {
+  "date": "2027-01-07",
+  "t": "21:30",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Minnesota Timberwolves x Toronto Raptors",
+  "ch": [
+   {
+    "n": "Prime Video",
+    "y": "stream"
+   },
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270107|401910284|v"
+ },
+ {
+  "date": "2027-01-07",
+  "t": "21:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copa do Brasil",
+  "detail": "Tabela oficial",
+  "match": "Ji-Paraná FC x Galvez",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/bra.copa_do_brazil|20270107|401941903|c"
+ },
+ {
+  "date": "2027-01-07",
+  "t": "21:30",
+  "sport": "Futebol",
+  "g": "M",
+  "country": "Brasil",
+  "league": "Copa do Brasil",
+  "detail": "Tabela oficial",
+  "match": "Luverdense x Gurupi",
+  "ch": [
+   {
+    "n": "Transmissão a confirmar",
+    "y": "tv"
+   }
+  ],
+  "v": 1,
+  "pl": "soccer/bra.copa_do_brazil|20270107|401941902|c"
+ },
+ {
+  "date": "2027-01-07",
+  "t": "22:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Portland Trail Blazers x Dallas Mavericks",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270107|401910285|v"
+ },
+ {
+  "date": "2027-01-07",
+  "t": "22:00",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "LA Clippers x Milwaukee Bucks",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270107|401910286|v"
+ },
+ {
+  "date": "2027-01-07",
+  "t": "22:30",
+  "sport": "Basquete",
+  "g": "M",
+  "country": "EUA/Canadá",
+  "league": "NBA",
+  "detail": "—",
+  "match": "Memphis Grizzlies x Houston Rockets",
+  "ch": [
+   {
+    "n": "NBA League Pass",
+    "y": "stream"
+   }
+  ],
+  "v": 1,
+  "pl": "basketball/nba|20270107|401910287|v"
  }
 ]

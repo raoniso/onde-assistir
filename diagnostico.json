@@ -2,15 +2,15 @@
  "fontes": {
   "espn_tabelas_por_liga": {
    "Champions League": 0,
-   "Copa do Brasil": 15,
+   "Copa do Brasil": 20,
    "Brasileirão Série A": 0,
    "Brasileirão Série B": 0,
    "Copa Libertadores": 0,
    "Copa Sul-Americana": 0,
-   "Premier League": 19,
+   "Premier League": 20,
    "La Liga": 10,
    "Bundesliga": 0,
-   "Campeonato Italiano": 18,
+   "Campeonato Italiano": 20,
    "Campeonato Francês": 9,
    "Amistoso": 0,
    "UEFA Nations League": 0,
@@ -22,16 +22,16 @@
    "WTA": 0
   },
   "log": [
-   "Coleta 31/12 19:43 BRT — janela 2026-12-31 a 2027-01-06",
-   "  ✓ mantosdofutebol: 145 evento(s)",
-   "  ✓ goal (2º guia): 61 evento(s)",
-   "  ✓ ESPN tabelas (futebol, 7 dias): 71 evento(s)",
+   "Coleta 01/01 00:51 BRT — janela 2027-01-01 a 2027-01-07",
+   "  ✓ mantosdofutebol: 139 evento(s)",
+   "  ✓ goal (2º guia): 55 evento(s)",
+   "  ↺ mantosdofutebol: a página não listou 2027-01-01 (lido em 31/12 19:43) — vale a última leitura",
+   "  ✓ ESPN tabelas (futebol, 7 dias): 79 evento(s)",
    "  ✓ ESPN NBA: 53 evento(s)",
-   "  ✓ ESPN NFL: 16 evento(s)",
+   "  ✓ ESPN NFL: 15 evento(s)",
    "  ✓ ESPN tênis: 0 evento(s)",
-   "  ✓ placar: 164 jogo(s) com endereço na ESPN, 69 sem",
-   "  ! data: 4 jogo(s) com a data divergente — Neom x Al Ahli: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12; Al Nassr x Al Hilal: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12; Burnley x Sheffield United: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12",
-   "TOTAL: 233 eventos → eventos.json",
+   "  ✓ placar: 169 jogo(s) com endereço na ESPN, 69 sem",
+   "TOTAL: 238 eventos → eventos.json",
    "index.html gerado a partir de onde-assistir.html."
   ]
  },
@@ -58,11 +58,6 @@
    {
     "url": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "dias": [
-     {
-      "cabecalho": "Sexta – 01/01",
-      "data": "2027-01-01",
-      "jogos": 6
-     },
      {
       "cabecalho": "Sábado – 02/01",
       "data": "2027-01-02",
@@ -96,14 +91,9 @@
   ],
   "goal": {
    "http": 200,
-   "bytes": 491914,
-   "tabelas": 5,
+   "bytes": 477226,
+   "tabelas": 4,
    "dias": [
-    {
-     "titulo": "Jogos de quinta, 31 de dezembro de 2026",
-     "data": "2026-12-31",
-     "jogos": 6
-    },
     {
      "titulo": "Jogos de sábado, 2 de janeiro de 2027",
      "data": "2027-01-02",
@@ -118,45 +108,37 @@
    "linhas_nao_lidas": []
   },
   "memoria": {
-   "mantos": [],
+   "mantos": [
+    "2027-01-01 (lido em 31/12 19:43)"
+   ],
    "goal": []
   },
   "guias": {
-   "nos_dois": 57,
-   "so_no_segundo": [
-    "12-31 11:00 Neom x Al Ahli [Campeonato Saudita]",
-    "12-31 13:30 Al Nassr x Al Hilal [Campeonato Saudita]",
-    "12-31 14:30 Burnley x Sheffield United [Campeonato Inglês (segunda divisão)]",
-    "12-31 17:00 Leeds x Everton [Campeonato Inglês]"
-   ],
+   "nos_dois": 55,
+   "so_no_segundo": [],
    "horario_diferente": []
   },
   "horario_divergente": [],
   "nba_broadcasts": [
-   "Houston Rockets x Golden State Warriors :: NBA TV | NBA TV",
-   "San Antonio Spurs x Charlotte Hornets :: NBA TV | DAZN SAS | NBA TV | DAZN SAS",
-   "Milwaukee Bucks x Atlanta Hawks :: NBA LEAGUE PASS | MYMI | BUCKS APP | MYMI | BUCKS APP",
-   "LA Clippers x Cleveland Cavaliers :: NBA LEAGUE PASS | CLIPPERVISION | DAZN CLE | DAZN CLE | CLIPPERVISION"
+   "San Antonio Spurs x Washington Wizards :: NBA TV | DAZN SAS | MNMT | NBA TV | DAZN SAS | MNMT",
+   "Orlando Magic x Detroit Pistons :: (vazio)",
+   "LA Clippers x Toronto Raptors :: NBA LEAGUE PASS | CLIPPERVISION | CLIPPERVISION",
+   "Philadelphia 76ers x Milwaukee Bucks :: NBA LEAGUE PASS | MYMI | BUCKS APP | MYMI | BUCKS APP"
   ],
   "espn_faltas": [],
   "placar": {
    "lista_geral": {
-    "2026-12-30": 35,
     "2026-12-31": 10,
     "2027-01-01": 38,
     "2027-01-02": 68,
     "2027-01-03": 37,
     "2027-01-04": 10,
     "2027-01-05": 26,
-    "2027-01-06": 36
+    "2027-01-06": 36,
+    "2027-01-07": 19
    },
-   "data_divergente": [
-    "Neom x Al Ahli: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12",
-    "Al Nassr x Al Hilal: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12",
-    "Burnley x Sheffield United: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12",
-    "Leeds x Everton: listado em 31/12 e em 01/01; a ESPN confirma 01/01 → sai o de 31/12"
-   ],
-   "com": 164,
+   "data_divergente": [],
+   "com": 169,
    "sem": 69,
    "da_memoria": 0,
    "sem_placar": [
