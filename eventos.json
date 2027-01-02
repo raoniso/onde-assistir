@@ -793,9 +793,13 @@
   "match": "Sport Recife x Decisão",
   "ch": [
    {
-    "n": "TVFPFPE (YouTube)",
+    "n": "Tvpernambuco (YouTube)",
     "y": "free",
-    "u": "https://www.youtube.com/@TVFPFPE"
+    "u": "https://www.youtube.com/@tvpernambuco"
+   },
+   {
+    "n": "Tv Pernambucano",
+    "y": "tv"
    }
   ],
   "v": 1
